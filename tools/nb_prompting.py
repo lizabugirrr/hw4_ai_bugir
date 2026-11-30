@@ -6,7 +6,10 @@ write("02_prompting.ipynb", [
     (M, "# 02 · Prompting strategies: Gemma-3-4B vs MamayLM-4B\n\nAll numbers are accuracy on the same fixed validation "
         "split (458 problems from train.csv). Strategies: zero-shot, chain-of-thought (the organisers' reference setup), "
         "few-shot (3 problems of the same skill from the train side), plan-then-solve, tool use (the model writes Python "
-        "which we execute; `pot` with 3 generic demonstrations, `pot0` without), and self-consistency (majority of 8 samples)."),
+        "which we execute; `pot` with 3 generic demonstrations, `pot0` without), tool use with retrieved demonstrations "
+        "(`potfs`: 3 verified Qwen3 programs for train-side problems of the same skill) and self-consistency (`pot_sc5`: "
+        "majority of 5 samples at T=0.7).\n\nAll runs here: 4-bit GGUF (Q4_K_M) via llama.cpp on a laptop GPU, greedy "
+        "decoding unless stated."),
     (C, HEADER + '''
 from hw4.evaluate import typical_error_share
 from hw4.runs import load_preds
@@ -20,7 +23,7 @@ for m in sorted(RUNS.glob("*/metrics.json")):
                  "backend": cfg.get("backend", "vllm"), "val_acc": met["val_acc"], "no_answer": met.get("val_none"),
                  "minutes": met.get("val_min")})
 res = pd.DataFrame(rows)
-base = res[~res.model.str.contains("weights|/", regex=True)]
+base = res[res.model.isin(["gemma", "mamay"])]
 base.sort_values("val_acc", ascending=False)'''),
     (C, '''tab = base.assign(strategy=base.strategy + np.where(base.n > 1, "_sc" + base.n.astype(str), "")) \\
           .pivot_table(index="strategy", columns="model", values="val_acc").round(3)
@@ -34,10 +37,10 @@ tab'''),
     p = load_preds(run, "val")
     return p.groupby("skill").correct.mean()
 
-show = [r for r in ["gemma_cot", "mamay_cot", "gemma_pot", "mamay_pot"] if (RUNS / r / "val_preds.parquet").exists()]
+show = [r for r in ["gemma_cot", "mamay_cot", "gemma_pot", "mamay_pot", "gemma_potfs", "mamay_potfs"] if (RUNS / r / "val_preds.parquet").exists()]
 ps = pd.DataFrame({r: per_skill(r) for r in show})
 ps = ps.loc[ps.min(axis=1).sort_values().index]
-fig, ax = plt.subplots(figsize=(6, 9))
+fig, ax = plt.subplots(figsize=(8, 9))
 sns.heatmap(ps, annot=True, fmt=".2f", cmap="RdYlGn", vmin=0.3, vmax=1, cbar=False, ax=ax)
 ax.set_title("val accuracy per skill"); plt.tight_layout(); plt.savefig(IMG / "per_skill.png", dpi=130); plt.show()'''),
     (M, "## Typical errors\nFor each wrong prediction: does the wrong value equal one of the problem's `typical_errors` "

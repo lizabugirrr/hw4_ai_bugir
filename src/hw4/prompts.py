@@ -5,10 +5,15 @@ cot        - Ukrainian chain of thought ending with 'Відповідь: <чис
 fewshot    - cot + k solved examples of the same skill from the TRAIN side of the split
 plan       - plan-then-solve: write the plan first, then compute step by step
 pot        - tool use: the model writes Python that stores the result in `answer`; we execute it
+potfs      - tool use + k verified teacher programs (Qwen3, checked against the answer) for problems of the
+             same skill from the TRAIN side; demos file: env HW4_POT_DEMOS (default runs/data_qwen_pot_train/sft.jsonl)
 """
 from __future__ import annotations
 
+import json
+import os
 import zlib
+from functools import lru_cache
 
 import pandas as pd
 
@@ -54,6 +59,28 @@ def _fewshot_turns(row, pool: pd.DataFrame, k: int, seed: int) -> list[dict]:
     return turns
 
 
+@lru_cache(maxsize=1)
+def _pot_demos() -> pd.DataFrame:
+    path = os.environ.get("HW4_POT_DEMOS", "runs/data_qwen_pot_train/sft.jsonl")
+    rows = [json.loads(line) for line in open(path, encoding="utf-8")]
+    df = pd.DataFrame({"id": [r["id"] for r in rows], "skill": [r["skill"] for r in rows],
+                       "prompt": [r["prompt"][-1]["content"].split("\n\n", 1)[-1] for r in rows],
+                       "code": [r["completion"][0]["content"] for r in rows]})
+    return df.drop_duplicates("id")  # one verified program per problem
+
+
+def _potfs_turns(row, pool: pd.DataFrame | None, k: int, seed: int) -> list[dict]:
+    demos = _pot_demos()
+    if pool is not None:  # only problems of the train side of the split (never val/test)
+        demos = demos[demos["id"].isin(set(pool["id"]))]
+    same = demos[(demos["skill"] == row["skill"]) & (demos["id"] != row["id"])]
+    ex = same.sample(min(k, len(same)), random_state=seed + zlib.crc32(row["id"].encode()) % 1000)
+    turns = []
+    for e in ex.itertuples():
+        turns += [{"role": "user", "content": e.prompt}, {"role": "assistant", "content": e.code}]
+    return turns
+
+
 def build(strategy: str, row, pool: pd.DataFrame | None = None, k: int = 3, seed: int = 0) -> list[dict]:
     """Chat messages for one problem. Gemma has no system role: the system text goes into the first user turn."""
     base = "plan" if strategy == "plan" else ("pot" if strategy.startswith("pot") else
@@ -63,6 +90,8 @@ def build(strategy: str, row, pool: pd.DataFrame | None = None, k: int = 3, seed
     if strategy == "fewshot":
         assert pool is not None, "fewshot needs the train-side pool"
         turns = _fewshot_turns(row, pool, k, seed)
+    elif strategy == "potfs":
+        turns = _potfs_turns(row, pool, k, seed)
     elif strategy == "pot":
         for q, code in POT_SHOTS:
             turns += [{"role": "user", "content": TEMPLATES["pot"].format(skill_title="", statement=q)},
@@ -72,4 +101,4 @@ def build(strategy: str, row, pool: pd.DataFrame | None = None, k: int = 3, seed
     return msgs
 
 
-STRATEGIES = ["zeroshot", "cot", "fewshot", "plan", "pot", "pot0"]
+STRATEGIES = ["zeroshot", "cot", "fewshot", "plan", "pot", "pot0", "potfs"]

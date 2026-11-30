@@ -36,10 +36,8 @@ and EDA live in `notebooks/` of the repository; the code is the `hw4` package (`
 |---|---|---|
 | 1 · Teacher data | Qwen3-8B writes Python solutions for the train side and for my synthetic problems; only solutions that reproduce the reference answer are kept | `data_qwen8b_*` |
 | 2 · SFT MamayLM | LoRA SFT on the verified solutions (tool-use format) | `sft_mamay_pot` |
-| 3 · Hugging Face | adapter + model card (data, setup, val accuracy vs the base model) | `lizabugir/…` |
 | 4 · SFT Gemma | the same recipe on Gemma-3-4B-it | `sft_gemma_pot` |
 | 5 · Ablations | without synthetic problems; CoT targets instead of code | `sft_mamay_pot_trainonly`, `sft_mamay_cot` |
-| 6 · Self-consistency | majority vote over 8 samples of the fine-tuned model | `colab_sft_mamay_pot_sc8` |
 | 7 · DPO | preference tuning on the model's own mistakes, typical misconceptions as rejected answers | `dpo_mamay_pot` |
 | 8 · GRPO (bonus) | RL with a verifiable reward: executed code == answer | `grpo_mamay_pot` |
 
@@ -243,41 +241,34 @@ for e in ex:
 only on the answer tokens. The prompt is exactly the one used at inference (`pot0`), so train and test match.
 
 **Evaluation.** The base model and the fine-tuned model are evaluated with the same prompt on the same val split in
-bf16 with vLLM; the merged model is also exported to a 4-bit GGUF so it can be compared on the laptop under the same
-quantisation as the prompting experiments."""),
+the same quantisation as all prompting experiments: the merged model is exported to a 4-bit GGUF (Q4_K_M) and served
+by llama.cpp (`hw4.serve`). *Why not vLLM:* on the L4 runtime vLLM 0.11 produced garbled text for every Gemma 3
+model, even the untouched base MamayLM (0.28 val accuracy instead of 0.79), so those numbers were discarded. The base
+models' numbers come from the same llama.cpp setup on the laptop (`runs/mamay_pot0`, `runs/gemma_pot0`)."""),
     (C, """from hw4 import train_utils, sft
 print(train_utils.LORA_TARGETS)
 show(train_utils.lora_config)
 show(sft.read_jsonl)"""),
     (C, """stage(
     '!python -m hw4.sft --model mamay --data {R}/data_qwen8b_pot_train/sft.jsonl {R}/data_qwen8b_pot_synth/sft.jsonl --name sft_mamay_pot',
-    'python -m hw4.infer --model mamay --strategy pot0 --fallback cot --splits val test --name colab_mamay_pot0',
-    '!python -m hw4.infer --model {W}/sft_mamay_pot --strategy pot0 --fallback cot --splits val test --name colab_sft_mamay_pot',
+    'python -m hw4.merge --run sft_mamay_pot',
     'python -m hw4.export_gguf --merged {W}/sft_mamay_pot --out {R}/gguf/sft_mamay_pot-Q4_K_M.gguf',
+    'python -m hw4.serve --gguf {R}/gguf/sft_mamay_pot-Q4_K_M.gguf -- python -m hw4.infer --backend llamacpp --model sft_mamay_pot --strategy pot0 --fallback cot --splits val test --name q4_sft_mamay_pot',
 )"""),
     (C, """loss_curve('sft_mamay_pot')
-display(acc_table(['colab_mamay_pot0', 'colab_sft_mamay_pot']))
-per_skill(['colab_mamay_pot0', 'colab_sft_mamay_pot']).style.background_gradient(cmap='RdYlGn', vmin=0.5, vmax=1)"""),
-
-    (M, """## 3 · Publish the adapter on Hugging Face
-The model card (written by `hw4.hub`) states the base model, how the training data was made (teacher, verification,
-synthetic generators), the training setup and the val accuracy of the base model vs this adapter."""),
-    (C, f"""if os.environ.get('HF_TOKEN'):
-    stage('python -m hw4.hub --run sft_mamay_pot --eval-run colab_sft_mamay_pot --base-eval-run colab_mamay_pot0 '
-          '--repo {HF_REPO}')
-    display(Markdown('Published: https://huggingface.co/{HF_REPO}'))
-else:
-    print('HF_TOKEN not set — skipped')"""),
+display(acc_table(['q4_sft_mamay_pot']))
+per_skill(['q4_sft_mamay_pot']).style.background_gradient(cmap='RdYlGn', vmin=0.5, vmax=1)"""),
 
     (M, """## 4 · The same recipe on Gemma-3-4B-it
 Same data, same hyper-parameters — shows whether the Ukrainian continued pre-training of MamayLM still matters after
 fine-tuning."""),
     (C, """stage(
     'python -m hw4.sft --model gemma --data {R}/data_qwen8b_pot_train/sft.jsonl {R}/data_qwen8b_pot_synth/sft.jsonl --name sft_gemma_pot',
-    'python -m hw4.infer --model gemma --strategy pot0 --fallback cot --splits val test --name colab_gemma_pot0',
-    'python -m hw4.infer --model {W}/sft_gemma_pot --strategy pot0 --fallback cot --splits val test --name colab_sft_gemma_pot',
+    'python -m hw4.merge --run sft_gemma_pot',
+    'python -m hw4.export_gguf --merged {W}/sft_gemma_pot --out {R}/gguf/sft_gemma_pot-Q4_K_M.gguf',
+    'python -m hw4.serve --gguf {R}/gguf/sft_gemma_pot-Q4_K_M.gguf -- python -m hw4.infer --backend llamacpp --model sft_gemma_pot --strategy pot0 --fallback cot --splits val test --name q4_sft_gemma_pot',
 )
-display(acc_table(['colab_gemma_pot0', 'colab_sft_gemma_pot', 'colab_mamay_pot0', 'colab_sft_mamay_pot']))"""),
+display(acc_table(['q4_sft_gemma_pot', 'q4_sft_mamay_pot']))"""),
 
     (M, """## 5 · Ablations
 * **Synthetic data:** the same SFT with the train-side solutions only — the measured effect of my synthetic problems.
@@ -285,21 +276,15 @@ display(acc_table(['colab_gemma_pot0', 'colab_sft_gemma_pot', 'colab_mamay_pot0'
   or the fine-tuning itself?"""),
     (C, """stage(
     'python -m hw4.sft --model mamay --data {R}/data_qwen8b_pot_train/sft.jsonl --name sft_mamay_pot_trainonly',
-    'python -m hw4.infer --model {W}/sft_mamay_pot_trainonly --strategy pot0 --fallback cot --name colab_sft_mamay_pot_trainonly',
+    'python -m hw4.merge --run sft_mamay_pot_trainonly',
+    'python -m hw4.export_gguf --merged {W}/sft_mamay_pot_trainonly --out {R}/gguf/sft_mamay_pot_trainonly-Q4_K_M.gguf',
+    'python -m hw4.serve --gguf {R}/gguf/sft_mamay_pot_trainonly-Q4_K_M.gguf -- python -m hw4.infer --backend llamacpp --model sft_mamay_pot_trainonly --strategy pot0 --fallback cot --splits val --name q4_sft_mamay_pot_trainonly',
     'python -m hw4.sft --model mamay --data {R}/data_qwen8b_cot_train/sft.jsonl --name sft_mamay_cot',
-    'python -m hw4.infer --model mamay --strategy cot --name colab_mamay_cot',
-    'python -m hw4.infer --model {W}/sft_mamay_cot --strategy cot --name colab_sft_mamay_cot',
+    'python -m hw4.merge --run sft_mamay_cot',
+    'python -m hw4.export_gguf --merged {W}/sft_mamay_cot --out {R}/gguf/sft_mamay_cot-Q4_K_M.gguf',
+    'python -m hw4.serve --gguf {R}/gguf/sft_mamay_cot-Q4_K_M.gguf -- python -m hw4.infer --backend llamacpp --model sft_mamay_cot --strategy cot --splits val --name q4_sft_mamay_cot',
 )
-display(acc_table(['colab_mamay_cot', 'colab_sft_mamay_cot', 'colab_mamay_pot0',
-                   'colab_sft_mamay_pot_trainonly', 'colab_sft_mamay_pot']))"""),
-
-    (M, """## 6 · Self-consistency on the fine-tuned model
-8 samples at temperature 0.7, majority vote over the normalised answers (programs that crash do not vote)."""),
-    (C, """from hw4 import infer
-show(infer.vote)
-stage('python -m hw4.infer --model {W}/sft_mamay_pot --strategy pot0 --n 8 --temperature 0.7 --fallback cot '
-      '--splits val test --name colab_sft_mamay_pot_sc8')
-display(acc_table(['colab_sft_mamay_pot', 'colab_sft_mamay_pot_sc8']))"""),
+display(acc_table(['q4_sft_mamay_cot', 'q4_sft_mamay_pot_trainonly', 'q4_sft_mamay_pot']))"""),
 
     (M, """## 7 · DPO on the model's own mistakes
 The SFT model samples 8 programs per train-side problem. A pair = (a correct sample — or the verified teacher solution —,
@@ -308,15 +293,17 @@ misconception) are used first, as the assignment suggests. LoRA DPO (β = 0.1) o
     (C, """from hw4 import dpo
 show(dpo.make_pairs)"""),
     (C, """stage(
-    'python -m hw4.infer --model {W}/sft_mamay_pot --strategy pot0 --splits train --n 8 --temperature 0.8 --save-all --name samples_sft_mamay_train',
+    'python -m hw4.serve --gguf {R}/gguf/sft_mamay_pot-Q4_K_M.gguf -- python -m hw4.infer --backend llamacpp --model sft_mamay_pot --strategy pot0 --splits train --n 8 --temperature 0.8 --save-all --name samples_sft_mamay_train',
+    'python -m hw4.merge --run sft_mamay_pot',
     'python -m hw4.dpo --model {W}/sft_mamay_pot --samples samples_sft_mamay_train --teacher-data {R}/data_qwen8b_pot_train/sft.jsonl --name dpo_mamay_pot',
-    'python -m hw4.infer --model {W}/dpo_mamay_pot --strategy pot0 --fallback cot --splits val test --name colab_dpo_mamay_pot',
+    'python -m hw4.merge --run dpo_mamay_pot',
     'python -m hw4.export_gguf --merged {W}/dpo_mamay_pot --out {R}/gguf/dpo_mamay_pot-Q4_K_M.gguf',
+    'python -m hw4.serve --gguf {R}/gguf/dpo_mamay_pot-Q4_K_M.gguf -- python -m hw4.infer --backend llamacpp --model dpo_mamay_pot --strategy pot0 --fallback cot --splits val test --name q4_dpo_mamay_pot',
 )
 p = f'{RUNS}/dpo_mamay_pot/pairs.csv'
 if os.path.exists(p):
     pr = pd.read_csv(p); print(len(pr), 'pairs;', int(pr.rejected_typical.sum()), 'rejected answers are typical misconceptions')
-display(acc_table(['colab_sft_mamay_pot', 'colab_dpo_mamay_pot']))"""),
+display(acc_table(['q4_sft_mamay_pot', 'q4_dpo_mamay_pot']))"""),
 
     (M, """## 8 · Bonus: GRPO with a verifiable reward
 Reinforcement learning on the SFT model: 8 programs per problem, reward 1 if executing the program gives the reference
@@ -324,21 +311,23 @@ answer (+0.1 for a well-formed code block), group-relative advantages, no KL ter
     (C, """from hw4 import grpo
 show(grpo.reward_correct)"""),
     (C, """stage(
-    'python -m hw4.grpo --model {W}/sft_mamay_pot --synth {R}/data_synth/problems.jsonl --max-steps 200 --name grpo_mamay_pot',
-    'python -m hw4.infer --model {W}/grpo_mamay_pot --strategy pot0 --fallback cot --splits val test --name colab_grpo_mamay_pot',
+    'python -m hw4.merge --run sft_mamay_pot',
+    'python -m hw4.grpo --model {W}/sft_mamay_pot --synth {R}/data_synth/problems.jsonl --max-steps 120 --no-vllm --name grpo_mamay_pot',
+    'python -m hw4.merge --run grpo_mamay_pot',
     'python -m hw4.export_gguf --merged {W}/grpo_mamay_pot --out {R}/gguf/grpo_mamay_pot-Q4_K_M.gguf',
+    'python -m hw4.serve --gguf {R}/gguf/grpo_mamay_pot-Q4_K_M.gguf -- python -m hw4.infer --backend llamacpp --model grpo_mamay_pot --strategy pot0 --fallback cot --splits val test --name q4_grpo_mamay_pot',
 )
 m = metrics('grpo_mamay_pot')
 if m:
     r = [(e['step'], e['reward']) for e in m['log'] if 'reward' in e]
     if r:
         plt.figure(figsize=(6, 3)); plt.plot(*zip(*r)); plt.xlabel('step'); plt.ylabel('mean reward'); plt.show()
-display(acc_table(['colab_sft_mamay_pot', 'colab_grpo_mamay_pot']))"""),
+display(acc_table(['q4_sft_mamay_pot', 'q4_grpo_mamay_pot']))"""),
 
     (M, """## Summary
-All val accuracies (bf16, vLLM, 458 problems; ±2 pp is within noise). Test predictions of the runs with `test`
-in their splits are in `MyDrive/hw4/runs/<run>/test_preds.parquet`; 4-bit GGUFs for the laptop in `runs/gguf/`."""),
-    (C, """allr = acc_table(sorted(os.path.basename(os.path.dirname(m)) for m in glob.glob(f'{RUNS}/colab_*/metrics.json')))
+All val accuracies (4-bit GGUF via llama.cpp, 458 problems; ±1–2 pp is within noise). Test predictions of the runs with `test`
+in their splits are in `MyDrive/hw4/runs/<run>/test_preds.parquet`; 4-bit GGUFs in `runs/gguf/`."""),
+    (C, """allr = acc_table(sorted(os.path.basename(os.path.dirname(m)) for m in glob.glob(f'{RUNS}/q4_*/metrics.json')))
 if len(allr):
     display(allr.sort_values('val acc', ascending=False).reset_index(drop=True))
     allr.sort_values('val acc').plot.barh(x='run', y='val acc', figsize=(7, 4), legend=False, xlim=(0.5, 1))

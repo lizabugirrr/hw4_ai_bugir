@@ -1,0 +1,4 @@
+file,run,val_acc,public_lb,date
+mamay_pot.csv,mamay_pot,0.9039,0.87546,2026-11-29
+mamay_potfs.csv,mamay_potfs,0.9803,0.96722,2026-11-30
+local_sft_mamay_pot.csv,local_sft_mamay_pot,0.9956,0.98689,2026-11-30
