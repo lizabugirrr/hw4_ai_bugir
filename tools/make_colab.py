@@ -263,6 +263,30 @@ show(sft.read_jsonl)"""),
 display(acc_table(['q4_sft_mamay_pot']))
 per_skill(['q4_sft_mamay_pot']).style.background_gradient(cmap='RdYlGn', vmin=0.5, vmax=1)"""),
 
+    (M, """## 2b · Fixing one learned bad habit (F-REDUCE)
+**Error analysis of `sft_mamay_pot`.** For "by which largest number can the fraction a/b be reduced?" the model writes
+`Fraction('a/b')` and then `gcd(fraction.numerator, fraction.denominator)`. `Fraction` reduces itself, so the answer is
+always 1 (2 of 2 errors on val; the same pattern on 47 test rows; 0.89 on fresh synthetic F-REDUCE problems). The cause
+is in the teacher data: every teacher solution for this question type also built a `Fraction` first (and then, unlike
+the student, took the gcd of the original numbers).
+
+**Fix.** New teacher data for F-REDUCE only (Qwen3-4B on the laptop, `hw4.teacher --skills F-REDUCE --teacher-prompt
+pot0h`): the *teacher* sees a one-sentence note that `Fraction` reduces itself, the saved prompt is the student's plain
+`pot0` prompt. Problems: the train-side F-REDUCE problems and 277 new synthetic ones (`hw4.synth --seed 2024`, none
+equal to train/test or to my synthetic evaluation set). Verified as before. With `--override`, these rows replace all
+F-REDUCE rows of the earlier data; everything else and all hyper-parameters are unchanged.
+
+Upload first: `data_qwen_freduce_train/sft.jsonl`, `data_qwen_freduce_synth/sft.jsonl` into `MyDrive/hw4/runs/`.
+Run only the setup cells and this cell (≈ 50 min on A100)."""),
+    (C, """stage(
+    '!python -m hw4.sft --model mamay --data {R}/data_qwen8b_pot_train/sft.jsonl {R}/data_qwen8b_pot_synth/sft.jsonl --override {R}/data_qwen_freduce_train/sft.jsonl {R}/data_qwen_freduce_synth/sft.jsonl --name sft_mamay_pot_v2',
+    '!python -m hw4.merge --run sft_mamay_pot_v2 --unless-exists {R}/gguf/sft_mamay_pot_v2-Q4_K_M.gguf',
+    '!python -m hw4.export_gguf --merged {W}/sft_mamay_pot_v2 --out {R}/gguf/sft_mamay_pot_v2-Q4_K_M.gguf',
+    'python -m hw4.serve --gguf {R}/gguf/sft_mamay_pot_v2-Q4_K_M.gguf -- python -m hw4.infer --backend llamacpp --model sft_mamay_pot_v2 --strategy pot0 --fallback cot --splits val test --name q4_sft_mamay_pot_v2',
+)
+display(acc_table(['q4_sft_mamay_pot', 'q4_sft_mamay_pot_v2']))
+per_skill(['q4_sft_mamay_pot', 'q4_sft_mamay_pot_v2']).head(8)"""),
+
     (M, """## 4 · The same recipe on Gemma-3-4B-it
 Same data, same hyper-parameters — shows whether the Ukrainian continued pre-training of MamayLM still matters after
 fine-tuning."""),

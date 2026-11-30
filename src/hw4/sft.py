@@ -18,10 +18,14 @@ from .runs import RUNS
 from .train_utils import WEIGHTS, bf16_ok, make_config, warmup, load_student, lora_config, save_adapter_and_merged
 
 
-def read_jsonl(paths: list[str], max_per_skill: int | None, seed: int) -> list[dict]:
+def read_jsonl(paths: list[str], max_per_skill: int | None, seed: int, override: list[str] | None = None) -> list[dict]:
     rows = []
     for p in paths:
         rows += [json.loads(l) for l in open(p)]
+    if override:  # the skills present in the override files replace those skills' rows of the main data
+        new = [json.loads(l) for p in override for l in open(p)]
+        skills = {r["skill"] for r in new}
+        rows = [r for r in rows if r["skill"] not in skills] + new
     random.Random(seed).shuffle(rows)
     if max_per_skill:
         cnt, kept = Counter(), []
@@ -49,9 +53,11 @@ def main():
     ap.add_argument("--backend", choices=["peft", "unsloth"], default="peft",
                     help="unsloth: 4-bit QLoRA in fp16 for T4 (no bf16); peft: bf16 LoRA for L4/A100")
     ap.add_argument("--seed", type=int, default=0)
+    ap.add_argument("--override", nargs="+", default=None,
+                    help="sft.jsonl files whose skills replace the same skills in --data (cleaner data for a skill)")
     a = ap.parse_args()
 
-    rows = read_jsonl(a.data, a.max_per_skill, a.seed)
+    rows = read_jsonl(a.data, a.max_per_skill, a.seed, a.override)
     if a.backend == "unsloth":
         return train_unsloth(a, rows)
     from datasets import Dataset

@@ -1,0 +1,10 @@
+{
+ "problems": 39,
+ "kept": 39,
+ "solved": 1.0,
+ "teacher_pass_rate": 0.8846153846153848,
+ "minutes": 2.6,
+ "per_skill_solved": {
+  "F-REDUCE": 1.0
+ }
+}

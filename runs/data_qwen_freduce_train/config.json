@@ -1,0 +1,23 @@
+{
+ "teacher": "Qwen/Qwen3-8B",
+ "source": "train",
+ "style": "pot",
+ "name": "data_qwen_freduce_train",
+ "n": 6,
+ "keep": 1,
+ "per_skill": null,
+ "temperature": 0.7,
+ "max_tokens": 1024,
+ "dtype": "auto",
+ "tp": 1,
+ "backend": "llamacpp",
+ "server": "http://127.0.0.1:8080",
+ "workers": 8,
+ "seed": 0,
+ "skills": [
+  "F-REDUCE"
+ ],
+ "reject": "Fraction\\(",
+ "reject_if": "\u043d\u0430\u0439\u0431\u0456\u043b\u044c\u0448\u0435",
+ "teacher_prompt": "pot0h"
+}

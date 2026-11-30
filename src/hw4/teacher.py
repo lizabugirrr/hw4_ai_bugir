@@ -60,27 +60,36 @@ def main():
     ap.add_argument("--server", default="http://127.0.0.1:8080")
     ap.add_argument("--workers", type=int, default=8)
     ap.add_argument("--seed", type=int, default=0)
+    ap.add_argument("--skills", nargs="+", default=None, help="only these skills")
+    ap.add_argument("--reject", default=None,
+                    help="regex; verified solutions whose code matches it are not kept (e.g. a habit not to teach)")
+    ap.add_argument("--reject-if", default=None, help="regex on the statement: apply --reject only to these problems")
+    ap.add_argument("--teacher-prompt", default=None,
+                    help="prompt strategy shown to the teacher (e.g. pot0h); the saved prompt is always the student's")
     a = ap.parse_args()
     assert a.source not in ("val", "test"), "teacher data must not touch val/test"
 
     df = load_problems(a.source)
+    if a.skills:
+        df = df[df["skill"].isin(a.skills)]
     if a.per_skill:
         df = df.sample(frac=1, random_state=a.seed).groupby("skill").head(a.per_skill)
     df = df.reset_index(drop=True)
     strategy = "pot0" if a.style == "pot" else "cot"
-    prompts = [build(strategy, r) for _, r in df.iterrows()]
+    prompts = [build(strategy, r) for _, r in df.iterrows()]  # what the student will see
+    asked = [build(a.teacher_prompt, r) for _, r in df.iterrows()] if a.teacher_prompt else prompts
 
     t0 = time.time()
     if a.backend == "llamacpp":  # laptop: Qwen3 GGUF in llama-server, thinking off via the chat template
         from .infer import generate_llamacpp
-        texts = generate_llamacpp(prompts, a.server, a.n, a.temperature, a.max_tokens, a.seed, a.workers,
+        texts = generate_llamacpp(asked, a.server, a.n, a.temperature, a.max_tokens, a.seed, a.workers,
                                   extra={"chat_template_kwargs": {"enable_thinking": False}})
     else:
         from vllm import LLM, SamplingParams
         llm = LLM(model=a.teacher, dtype=a.dtype, tensor_parallel_size=a.tp, max_model_len=4096,
                   gpu_memory_utilization=0.90, max_num_seqs=64, seed=a.seed)
         sp = SamplingParams(n=a.n, temperature=a.temperature, top_p=0.95, max_tokens=a.max_tokens, seed=a.seed)
-        outs = llm.chat(prompts, sp, use_tqdm=True, chat_template_kwargs={"enable_thinking": False})
+        outs = llm.chat(asked, sp, use_tqdm=True, chat_template_kwargs={"enable_thinking": False})
         texts = [[c.text for c in o.outputs] for o in outs]
 
     flat = [t for ts in texts for t in ts]
@@ -92,7 +101,8 @@ def main():
             if kept >= a.keep or canonical(v, r["statement"]) != r["answer"]:
                 continue
             c = clean_pot(t) if a.style == "pot" else clean_cot(t, r["answer"])
-            if not c or c in seen:
+            rejectable = a.reject and (not a.reject_if or re.search(a.reject_if, r["statement"]))
+            if not c or c in seen or (rejectable and re.search(a.reject, c)):
                 continue
             seen.add(c)
             kept += 1
