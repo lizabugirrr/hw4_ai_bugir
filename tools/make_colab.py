@@ -96,7 +96,10 @@ if not os.path.exists(f'{DATA}/train.csv'):
         subprocess.run(f'kaggle competitions download -c {COMP} -p {D}/data', shell=True, check=True)
     shutil.unpack_archive(cache, DATA)
 import kagglehub
-os.environ['HW4_MODEL_GEMMA'] = kagglehub.model_download('google/gemma-3/transformers/gemma-3-4b-it')
+try:   # only the Gemma stages need it; on some Colab runtimes kagglehub's model mount answers 403
+    os.environ['HW4_MODEL_GEMMA'] = kagglehub.model_download('google/gemma-3/transformers/gemma-3-4b-it')
+except Exception as e:
+    print('Gemma from Kaggle Models skipped (needed only for stage 4):', str(e)[:100])
 os.environ.update(HW4_DATA=DATA, HW4_RUNS=RUNS, HW4_WEIGHTS=W)
 try:
     os.environ['HF_TOKEN'] = userdata.get('HF_TOKEN')
