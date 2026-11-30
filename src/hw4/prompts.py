@@ -36,6 +36,11 @@ TEMPLATES = {
             "Відповідь дай одним блоком ```python ... ```."),
 }
 
+# tool-use tip (pot0h, F-REDUCE only): Fraction reduces itself, which made the fine-tuned model answer 1 for
+# "by which largest number can a/b be reduced" on val; the tip names library behaviour, not a solution
+FRACTION_TIP = ("Пам'ятай: Fraction(a, b) сам скорочує дріб. Якщо питають, на яке число можна скоротити "
+                "дріб a/b, обчислюй math.gcd(a, b) з чисел умови.")
+
 # hand-written demonstrations of the *format* of a code answer (generic problems, not from the data)
 POT_SHOTS = [
     ("Обчисли: 12,5 - 3,75", "```python\nfrom fractions import Fraction\nanswer = Fraction('12.5') - Fraction('3.75')\n```"),
@@ -96,9 +101,11 @@ def build(strategy: str, row, pool: pd.DataFrame | None = None, k: int = 3, seed
         for q, code in POT_SHOTS:
             turns += [{"role": "user", "content": TEMPLATES["pot"].format(skill_title="", statement=q)},
                       {"role": "assistant", "content": code}]
+    if strategy == "pot0h" and row["skill"] == "F-REDUCE":  # the only skill that asks for the gcd of a/b
+        user += "\n" + FRACTION_TIP
     msgs = turns + [{"role": "user", "content": user}]
     msgs[0] = {"role": "user", "content": SYSTEM + "\n\n" + msgs[0]["content"]}
     return msgs
 
 
-STRATEGIES = ["zeroshot", "cot", "fewshot", "plan", "pot", "pot0", "potfs"]
+STRATEGIES = ["zeroshot", "cot", "fewshot", "plan", "pot", "pot0", "pot0h", "potfs"]
