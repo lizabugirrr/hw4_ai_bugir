@@ -59,7 +59,7 @@ def start(gguf: str, port: int, slots: int, ctx: int) -> subprocess.Popen:
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--gguf", required=True)
-    ap.add_argument("--port", type=int, default=8080)
+    ap.add_argument("--port", type=int, default=8099, help="not 8080: Colab's own server uses it")
     ap.add_argument("--slots", type=int, default=32, help="parallel sequences (batched decoding)")
     ap.add_argument("--ctx-per-slot", type=int, default=2048)
     ap.add_argument("cmd", nargs=argparse.REMAINDER, help="-- command [;; command ...]")

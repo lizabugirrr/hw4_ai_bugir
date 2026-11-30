@@ -16,7 +16,11 @@ from .train_utils import WEIGHTS, local_dir
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--run", required=True)
+    ap.add_argument("--unless-exists", default=None, help="skip when this file exists (e.g. the run's GGUF)")
     a = ap.parse_args()
+    if a.unless_exists and Path(a.unless_exists).exists():
+        print("skip merge, exists:", a.unless_exists)
+        return
     out = WEIGHTS / a.run
     if (out / "config.json").exists():
         print("already merged:", out)
