@@ -41,6 +41,14 @@ TEMPLATES = {
 FRACTION_TIP = ("Пам'ятай: Fraction(a, b) сам скорочує дріб. Якщо питають, на яке число можна скоротити "
                 "дріб a/b, обчислюй math.gcd(a, b) з чисел умови.")
 
+# stronger version (pot0h2): on fresh synthetic F-REDUCE problems the model still wrote Fraction('18/22') first
+FRACTION_TIP2 = ("Не створюй Fraction для дробу з умови: Fraction('a/b') одразу скорочується, і НСД стане 1. "
+                 "Якщо питають, на яке найбільше число можна скоротити дріб a/b, пиши answer = math.gcd(a, b) "
+                 "з чисел a і b з умови.")
+
+# pot0h3: hand-written demo of the code format for the gcd question (fraction 21/49 occurs in no data file)
+GCD_DEMO = ("На яке найбільше число можна скоротити дріб 21/49?", "```python\nimport math\nanswer = math.gcd(21, 49)\n```")
+
 # hand-written demonstrations of the *format* of a code answer (generic problems, not from the data)
 POT_SHOTS = [
     ("Обчисли: 12,5 - 3,75", "```python\nfrom fractions import Fraction\nanswer = Fraction('12.5') - Fraction('3.75')\n```"),
@@ -101,11 +109,15 @@ def build(strategy: str, row, pool: pd.DataFrame | None = None, k: int = 3, seed
         for q, code in POT_SHOTS:
             turns += [{"role": "user", "content": TEMPLATES["pot"].format(skill_title="", statement=q)},
                       {"role": "assistant", "content": code}]
-    if strategy == "pot0h" and row["skill"] == "F-REDUCE":  # the only skill that asks for the gcd of a/b
+    if strategy == "pot0h3" and row["skill"] == "F-REDUCE":
+        turns = [{"role": "user", "content": TEMPLATES["pot"].format(skill_title=row["skill_title"], statement=GCD_DEMO[0])},
+                 {"role": "assistant", "content": GCD_DEMO[1]}]
         user += "\n" + FRACTION_TIP
+    if strategy in ("pot0h", "pot0h2") and row["skill"] == "F-REDUCE":  # the only skill asking for gcd of a/b
+        user += "\n" + (FRACTION_TIP if strategy == "pot0h" else FRACTION_TIP2)
     msgs = turns + [{"role": "user", "content": user}]
     msgs[0] = {"role": "user", "content": SYSTEM + "\n\n" + msgs[0]["content"]}
     return msgs
 
 
-STRATEGIES = ["zeroshot", "cot", "fewshot", "plan", "pot", "pot0", "pot0h", "potfs"]
+STRATEGIES = ["zeroshot", "cot", "fewshot", "plan", "pot", "pot0", "pot0h", "pot0h2", "pot0h3", "potfs"]
