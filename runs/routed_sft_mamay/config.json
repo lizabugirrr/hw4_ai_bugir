@@ -1,0 +1,13 @@
+{
+ "synth": "runs/data_synth_eval/eval60.jsonl",
+ "a": [
+  "synth60_sft_mamay_pot",
+  "local_sft_mamay_pot"
+ ],
+ "b": [
+  "synth60_sft_mamay_pot_v2",
+  "q4_sft_mamay_pot_v2"
+ ],
+ "name": "routed_sft_mamay",
+ "strategy": "pot0 (per-skill model routing)"
+}
