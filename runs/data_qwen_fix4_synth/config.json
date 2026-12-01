@@ -1,0 +1,26 @@
+{
+ "teacher": "Qwen/Qwen3-8B",
+ "source": "runs/data_synth_fix/problems.jsonl",
+ "style": "pot",
+ "name": "data_qwen_fix4_synth",
+ "n": 3,
+ "keep": 1,
+ "per_skill": null,
+ "temperature": 0.7,
+ "max_tokens": 1024,
+ "dtype": "auto",
+ "tp": 1,
+ "backend": "llamacpp",
+ "server": "http://127.0.0.1:8080",
+ "workers": 8,
+ "seed": 0,
+ "skills": [
+  "N-ROUND",
+  "P-PCT",
+  "U-LEN",
+  "U-TIME"
+ ],
+ "reject": "\\bround\\(",
+ "reject_if": "\u041e\u043a\u0440\u0443\u0433\u043b\u0438",
+ "teacher_prompt": "pot0t"
+}

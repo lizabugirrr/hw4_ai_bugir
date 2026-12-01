@@ -1,0 +1,966 @@
+{"id": "syn006600", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 358832 до тисяч.", "answer": "359000", "steps": []}
+{"id": "syn006601", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 912953 до тисяч.", "answer": "913000", "steps": []}
+{"id": "syn006602", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 755603 до десятків.", "answer": "755600", "steps": []}
+{"id": "syn006603", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 740237 до десятків.", "answer": "740240", "steps": []}
+{"id": "syn006604", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 110223 до десятків.", "answer": "110220", "steps": []}
+{"id": "syn006605", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 145647 до тисяч.", "answer": "146000", "steps": []}
+{"id": "syn006606", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 467990 до десятків.", "answer": "467990", "steps": []}
+{"id": "syn006607", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 994163 до десятків.", "answer": "994160", "steps": []}
+{"id": "syn006608", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 26095 до сотень.", "answer": "26100", "steps": []}
+{"id": "syn006609", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 322961 до тисяч.", "answer": "323000", "steps": []}
+{"id": "syn006610", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 97612 до десятків.", "answer": "97610", "steps": []}
+{"id": "syn006611", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 162710 до десятків.", "answer": "162710", "steps": []}
+{"id": "syn006612", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 89124 до сотень.", "answer": "89100", "steps": []}
+{"id": "syn006613", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 548145 до десятків.", "answer": "548150", "steps": []}
+{"id": "syn006614", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 728333 до десятків.", "answer": "728330", "steps": []}
+{"id": "syn006615", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 679632 до десятків.", "answer": "679630", "steps": []}
+{"id": "syn006616", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 373839 до сотень.", "answer": "373800", "steps": []}
+{"id": "syn006617", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 994016 до десятків.", "answer": "994020", "steps": []}
+{"id": "syn006618", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 870668 до десятків.", "answer": "870670", "steps": []}
+{"id": "syn006619", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 715796 до тисяч.", "answer": "716000", "steps": []}
+{"id": "syn006620", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 516428 до тисяч.", "answer": "516000", "steps": []}
+{"id": "syn006621", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 765193 до десятків.", "answer": "765190", "steps": []}
+{"id": "syn006622", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 142073 до тисяч.", "answer": "142000", "steps": []}
+{"id": "syn006623", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 934128 до сотень.", "answer": "934100", "steps": []}
+{"id": "syn006624", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 898312 до десятків.", "answer": "898310", "steps": []}
+{"id": "syn006625", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 78373 до сотень.", "answer": "78400", "steps": []}
+{"id": "syn006626", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 894430 до десятків.", "answer": "894430", "steps": []}
+{"id": "syn006627", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 615855 до сотень.", "answer": "615900", "steps": []}
+{"id": "syn006628", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 598885 до сотень.", "answer": "598900", "steps": []}
+{"id": "syn006629", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 778730 до десятків.", "answer": "778730", "steps": []}
+{"id": "syn006630", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 491959 до десятків.", "answer": "491960", "steps": []}
+{"id": "syn006631", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 793813 до тисяч.", "answer": "794000", "steps": []}
+{"id": "syn006632", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 74601 до десятків.", "answer": "74600", "steps": []}
+{"id": "syn006633", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 965968 до тисяч.", "answer": "966000", "steps": []}
+{"id": "syn006634", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 876022 до десятків.", "answer": "876020", "steps": []}
+{"id": "syn006635", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 280407 до сотень.", "answer": "280400", "steps": []}
+{"id": "syn006636", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 887762 до десятків.", "answer": "887760", "steps": []}
+{"id": "syn006637", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 280157 до сотень.", "answer": "280200", "steps": []}
+{"id": "syn006638", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 967582 до сотень.", "answer": "967600", "steps": []}
+{"id": "syn006639", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 600716 до тисяч.", "answer": "601000", "steps": []}
+{"id": "syn006640", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 532343 до десятків.", "answer": "532340", "steps": []}
+{"id": "syn006641", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 180633 до сотень.", "answer": "180600", "steps": []}
+{"id": "syn006642", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 630639 до сотень.", "answer": "630600", "steps": []}
+{"id": "syn006643", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 422680 до сотень.", "answer": "422700", "steps": []}
+{"id": "syn006644", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 552874 до сотень.", "answer": "552900", "steps": []}
+{"id": "syn006645", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 325449 до тисяч.", "answer": "325000", "steps": []}
+{"id": "syn006646", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 995975 до тисяч.", "answer": "996000", "steps": []}
+{"id": "syn006647", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 834124 до десятків.", "answer": "834120", "steps": []}
+{"id": "syn006648", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 77582 до десятків.", "answer": "77580", "steps": []}
+{"id": "syn006649", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 929067 до десятків.", "answer": "929070", "steps": []}
+{"id": "syn006650", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 135980 до десятків.", "answer": "135980", "steps": []}
+{"id": "syn006651", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 782939 до сотень.", "answer": "782900", "steps": []}
+{"id": "syn006652", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 559605 до сотень.", "answer": "559600", "steps": []}
+{"id": "syn006653", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 889472 до десятків.", "answer": "889470", "steps": []}
+{"id": "syn006654", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 131033 до сотень.", "answer": "131000", "steps": []}
+{"id": "syn006655", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 458959 до сотень.", "answer": "459000", "steps": []}
+{"id": "syn006656", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 999382 до сотень.", "answer": "999400", "steps": []}
+{"id": "syn006657", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 177598 до тисяч.", "answer": "178000", "steps": []}
+{"id": "syn006658", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 405386 до тисяч.", "answer": "405000", "steps": []}
+{"id": "syn006659", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 23284 до сотень.", "answer": "23300", "steps": []}
+{"id": "syn006660", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 821175 до десятків.", "answer": "821180", "steps": []}
+{"id": "syn006661", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 156435 до тисяч.", "answer": "156000", "steps": []}
+{"id": "syn006662", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 462056 до тисяч.", "answer": "462000", "steps": []}
+{"id": "syn006663", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 640852 до десятків.", "answer": "640850", "steps": []}
+{"id": "syn006664", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 607454 до десятків.", "answer": "607450", "steps": []}
+{"id": "syn006665", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 308225 до тисяч.", "answer": "308000", "steps": []}
+{"id": "syn006666", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 667990 до десятків.", "answer": "667990", "steps": []}
+{"id": "syn006667", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 624504 до сотень.", "answer": "624500", "steps": []}
+{"id": "syn006668", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 697270 до сотень.", "answer": "697300", "steps": []}
+{"id": "syn006669", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 697191 до тисяч.", "answer": "697000", "steps": []}
+{"id": "syn006670", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 161754 до сотень.", "answer": "161800", "steps": []}
+{"id": "syn006671", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 260258 до тисяч.", "answer": "260000", "steps": []}
+{"id": "syn006672", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 732183 до сотень.", "answer": "732200", "steps": []}
+{"id": "syn006673", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 154866 до десятків.", "answer": "154870", "steps": []}
+{"id": "syn006674", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 830757 до сотень.", "answer": "830800", "steps": []}
+{"id": "syn006675", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 58450 до тисяч.", "answer": "58000", "steps": []}
+{"id": "syn006676", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 372407 до сотень.", "answer": "372400", "steps": []}
+{"id": "syn006677", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 63853 до сотень.", "answer": "63900", "steps": []}
+{"id": "syn006678", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 768391 до десятків.", "answer": "768390", "steps": []}
+{"id": "syn006679", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 723363 до сотень.", "answer": "723400", "steps": []}
+{"id": "syn006680", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 604244 до тисяч.", "answer": "604000", "steps": []}
+{"id": "syn006681", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 801490 до тисяч.", "answer": "801000", "steps": []}
+{"id": "syn006682", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 569828 до десятків.", "answer": "569830", "steps": []}
+{"id": "syn006683", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 77686 до сотень.", "answer": "77700", "steps": []}
+{"id": "syn006684", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 876516 до десятків.", "answer": "876520", "steps": []}
+{"id": "syn006685", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 90288 до сотень.", "answer": "90300", "steps": []}
+{"id": "syn006686", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 218832 до сотень.", "answer": "218800", "steps": []}
+{"id": "syn006687", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 823259 до сотень.", "answer": "823300", "steps": []}
+{"id": "syn006688", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 392139 до сотень.", "answer": "392100", "steps": []}
+{"id": "syn006689", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 116865 до сотень.", "answer": "116900", "steps": []}
+{"id": "syn006690", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 625219 до тисяч.", "answer": "625000", "steps": []}
+{"id": "syn006691", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 306041 до сотень.", "answer": "306000", "steps": []}
+{"id": "syn006692", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 848431 до десятків.", "answer": "848430", "steps": []}
+{"id": "syn006693", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 852606 до десятків.", "answer": "852610", "steps": []}
+{"id": "syn006694", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 325810 до десятків.", "answer": "325810", "steps": []}
+{"id": "syn006695", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 335271 до тисяч.", "answer": "335000", "steps": []}
+{"id": "syn006696", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 593304 до сотень.", "answer": "593300", "steps": []}
+{"id": "syn006697", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 834978 до десятків.", "answer": "834980", "steps": []}
+{"id": "syn006698", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 873689 до десятків.", "answer": "873690", "steps": []}
+{"id": "syn006699", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 774193 до тисяч.", "answer": "774000", "steps": []}
+{"id": "syn006700", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 423827 до сотень.", "answer": "423800", "steps": []}
+{"id": "syn006701", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 93377 до сотень.", "answer": "93400", "steps": []}
+{"id": "syn006702", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 78293 до сотень.", "answer": "78300", "steps": []}
+{"id": "syn006703", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 886773 до тисяч.", "answer": "887000", "steps": []}
+{"id": "syn006704", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 499578 до тисяч.", "answer": "500000", "steps": []}
+{"id": "syn006705", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 460471 до тисяч.", "answer": "460000", "steps": []}
+{"id": "syn006706", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 804197 до сотень.", "answer": "804200", "steps": []}
+{"id": "syn006707", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 798132 до десятків.", "answer": "798130", "steps": []}
+{"id": "syn006708", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 990809 до десятків.", "answer": "990810", "steps": []}
+{"id": "syn006709", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 917883 до десятків.", "answer": "917880", "steps": []}
+{"id": "syn006710", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 322188 до тисяч.", "answer": "322000", "steps": []}
+{"id": "syn006711", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 213446 до десятків.", "answer": "213450", "steps": []}
+{"id": "syn006712", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 95570 до тисяч.", "answer": "96000", "steps": []}
+{"id": "syn006713", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 785467 до десятків.", "answer": "785470", "steps": []}
+{"id": "syn006714", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 97485 до сотень.", "answer": "97500", "steps": []}
+{"id": "syn006715", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 518436 до тисяч.", "answer": "518000", "steps": []}
+{"id": "syn006716", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 215753 до сотень.", "answer": "215800", "steps": []}
+{"id": "syn006717", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 357285 до десятків.", "answer": "357290", "steps": []}
+{"id": "syn006718", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 414912 до сотень.", "answer": "414900", "steps": []}
+{"id": "syn006719", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 655143 до десятків.", "answer": "655140", "steps": []}
+{"id": "syn006720", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 577398 до тисяч.", "answer": "577000", "steps": []}
+{"id": "syn006721", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 37935 до тисяч.", "answer": "38000", "steps": []}
+{"id": "syn006722", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 862046 до десятків.", "answer": "862050", "steps": []}
+{"id": "syn006723", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 869104 до тисяч.", "answer": "869000", "steps": []}
+{"id": "syn006724", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 653569 до десятків.", "answer": "653570", "steps": []}
+{"id": "syn006725", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 440835 до десятків.", "answer": "440840", "steps": []}
+{"id": "syn006726", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 128764 до десятків.", "answer": "128760", "steps": []}
+{"id": "syn006727", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 629427 до десятків.", "answer": "629430", "steps": []}
+{"id": "syn006728", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 304798 до тисяч.", "answer": "305000", "steps": []}
+{"id": "syn006729", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 436737 до сотень.", "answer": "436700", "steps": []}
+{"id": "syn006730", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 939222 до десятків.", "answer": "939220", "steps": []}
+{"id": "syn006731", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 37281 до десятків.", "answer": "37280", "steps": []}
+{"id": "syn006732", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 108619 до десятків.", "answer": "108620", "steps": []}
+{"id": "syn006733", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 960850 до сотень.", "answer": "960900", "steps": []}
+{"id": "syn006734", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 278584 до десятків.", "answer": "278580", "steps": []}
+{"id": "syn006735", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 26719 до сотень.", "answer": "26700", "steps": []}
+{"id": "syn006736", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 223521 до сотень.", "answer": "223500", "steps": []}
+{"id": "syn006737", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 635187 до сотень.", "answer": "635200", "steps": []}
+{"id": "syn006738", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 296601 до сотень.", "answer": "296600", "steps": []}
+{"id": "syn006739", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 948898 до десятків.", "answer": "948900", "steps": []}
+{"id": "syn006740", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 331884 до десятків.", "answer": "331880", "steps": []}
+{"id": "syn006741", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 732548 до тисяч.", "answer": "733000", "steps": []}
+{"id": "syn006742", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 712512 до сотень.", "answer": "712500", "steps": []}
+{"id": "syn006743", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 332981 до тисяч.", "answer": "333000", "steps": []}
+{"id": "syn006744", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 427716 до десятків.", "answer": "427720", "steps": []}
+{"id": "syn006745", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 650655 до десятків.", "answer": "650660", "steps": []}
+{"id": "syn006746", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 734150 до тисяч.", "answer": "734000", "steps": []}
+{"id": "syn006747", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 736793 до тисяч.", "answer": "737000", "steps": []}
+{"id": "syn006748", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 791732 до тисяч.", "answer": "792000", "steps": []}
+{"id": "syn006749", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 174306 до десятків.", "answer": "174310", "steps": []}
+{"id": "syn006750", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 995632 до сотень.", "answer": "995600", "steps": []}
+{"id": "syn006751", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 321400 до тисяч.", "answer": "321000", "steps": []}
+{"id": "syn006752", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 673659 до сотень.", "answer": "673700", "steps": []}
+{"id": "syn006753", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 623114 до десятків.", "answer": "623110", "steps": []}
+{"id": "syn006754", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 633520 до сотень.", "answer": "633500", "steps": []}
+{"id": "syn006755", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 562708 до десятків.", "answer": "562710", "steps": []}
+{"id": "syn006756", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 250522 до тисяч.", "answer": "251000", "steps": []}
+{"id": "syn006757", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 833052 до тисяч.", "answer": "833000", "steps": []}
+{"id": "syn006758", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 246380 до десятків.", "answer": "246380", "steps": []}
+{"id": "syn006759", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 724174 до сотень.", "answer": "724200", "steps": []}
+{"id": "syn006760", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 398401 до десятків.", "answer": "398400", "steps": []}
+{"id": "syn006761", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 232457 до тисяч.", "answer": "232000", "steps": []}
+{"id": "syn006762", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 44323 до десятків.", "answer": "44320", "steps": []}
+{"id": "syn006763", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 510907 до тисяч.", "answer": "511000", "steps": []}
+{"id": "syn006764", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 582761 до десятків.", "answer": "582760", "steps": []}
+{"id": "syn006765", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 18000 до сотень.", "answer": "18000", "steps": []}
+{"id": "syn006766", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 826606 до тисяч.", "answer": "827000", "steps": []}
+{"id": "syn006767", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 400087 до тисяч.", "answer": "400000", "steps": []}
+{"id": "syn006768", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 979989 до десятків.", "answer": "979990", "steps": []}
+{"id": "syn006769", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 631600 до тисяч.", "answer": "632000", "steps": []}
+{"id": "syn006770", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 401193 до тисяч.", "answer": "401000", "steps": []}
+{"id": "syn006771", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 715372 до десятків.", "answer": "715370", "steps": []}
+{"id": "syn006772", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 163531 до тисяч.", "answer": "164000", "steps": []}
+{"id": "syn006773", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 172854 до тисяч.", "answer": "173000", "steps": []}
+{"id": "syn006774", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 954342 до десятків.", "answer": "954340", "steps": []}
+{"id": "syn006775", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 461631 до десятків.", "answer": "461630", "steps": []}
+{"id": "syn006776", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 136678 до тисяч.", "answer": "137000", "steps": []}
+{"id": "syn006777", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 679897 до сотень.", "answer": "679900", "steps": []}
+{"id": "syn006778", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 406055 до сотень.", "answer": "406100", "steps": []}
+{"id": "syn006779", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 931420 до десятків.", "answer": "931420", "steps": []}
+{"id": "syn006780", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 902068 до сотень.", "answer": "902100", "steps": []}
+{"id": "syn006781", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 993028 до сотень.", "answer": "993000", "steps": []}
+{"id": "syn006782", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 430031 до тисяч.", "answer": "430000", "steps": []}
+{"id": "syn006783", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 497413 до тисяч.", "answer": "497000", "steps": []}
+{"id": "syn006784", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 643599 до тисяч.", "answer": "644000", "steps": []}
+{"id": "syn006785", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 513003 до сотень.", "answer": "513000", "steps": []}
+{"id": "syn006786", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 614150 до десятків.", "answer": "614150", "steps": []}
+{"id": "syn006787", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 431776 до тисяч.", "answer": "432000", "steps": []}
+{"id": "syn006788", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 763747 до тисяч.", "answer": "764000", "steps": []}
+{"id": "syn006789", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 40413 до десятків.", "answer": "40410", "steps": []}
+{"id": "syn006790", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 174803 до сотень.", "answer": "174800", "steps": []}
+{"id": "syn006791", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 444042 до десятків.", "answer": "444040", "steps": []}
+{"id": "syn006792", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 72223 до тисяч.", "answer": "72000", "steps": []}
+{"id": "syn006793", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 560063 до десятків.", "answer": "560060", "steps": []}
+{"id": "syn006794", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 625820 до десятків.", "answer": "625820", "steps": []}
+{"id": "syn006795", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 772029 до сотень.", "answer": "772000", "steps": []}
+{"id": "syn006796", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 740165 до десятків.", "answer": "740170", "steps": []}
+{"id": "syn006797", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 397720 до сотень.", "answer": "397700", "steps": []}
+{"id": "syn006798", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 746401 до десятків.", "answer": "746400", "steps": []}
+{"id": "syn006799", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 57316 до тисяч.", "answer": "57000", "steps": []}
+{"id": "syn006800", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 584761 до сотень.", "answer": "584800", "steps": []}
+{"id": "syn006801", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 224122 до тисяч.", "answer": "224000", "steps": []}
+{"id": "syn006802", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 788036 до десятків.", "answer": "788040", "steps": []}
+{"id": "syn006803", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 17459 до тисяч.", "answer": "17000", "steps": []}
+{"id": "syn006804", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 899376 до сотень.", "answer": "899400", "steps": []}
+{"id": "syn006805", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 998125 до сотень.", "answer": "998100", "steps": []}
+{"id": "syn006806", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 520059 до тисяч.", "answer": "520000", "steps": []}
+{"id": "syn006807", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 759173 до тисяч.", "answer": "759000", "steps": []}
+{"id": "syn006808", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 379139 до тисяч.", "answer": "379000", "steps": []}
+{"id": "syn006809", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 33225 до десятків.", "answer": "33230", "steps": []}
+{"id": "syn006810", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 230909 до сотень.", "answer": "230900", "steps": []}
+{"id": "syn006811", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 421661 до тисяч.", "answer": "422000", "steps": []}
+{"id": "syn006812", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 24253 до сотень.", "answer": "24300", "steps": []}
+{"id": "syn006813", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 256111 до десятків.", "answer": "256110", "steps": []}
+{"id": "syn006814", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 457385 до сотень.", "answer": "457400", "steps": []}
+{"id": "syn006815", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 389030 до десятків.", "answer": "389030", "steps": []}
+{"id": "syn006816", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 4251 до тисяч.", "answer": "4000", "steps": []}
+{"id": "syn006817", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 876047 до сотень.", "answer": "876000", "steps": []}
+{"id": "syn006818", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 567012 до тисяч.", "answer": "567000", "steps": []}
+{"id": "syn006819", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 275427 до сотень.", "answer": "275400", "steps": []}
+{"id": "syn006820", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 441225 до сотень.", "answer": "441200", "steps": []}
+{"id": "syn006821", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 698836 до сотень.", "answer": "698800", "steps": []}
+{"id": "syn006822", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 801329 до сотень.", "answer": "801300", "steps": []}
+{"id": "syn006823", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 144279 до тисяч.", "answer": "144000", "steps": []}
+{"id": "syn006824", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 418402 до сотень.", "answer": "418400", "steps": []}
+{"id": "syn006825", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 587289 до десятків.", "answer": "587290", "steps": []}
+{"id": "syn006826", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 755241 до десятків.", "answer": "755240", "steps": []}
+{"id": "syn006827", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 347913 до десятків.", "answer": "347910", "steps": []}
+{"id": "syn006828", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 577103 до тисяч.", "answer": "577000", "steps": []}
+{"id": "syn006829", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 866003 до тисяч.", "answer": "866000", "steps": []}
+{"id": "syn006830", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 337713 до тисяч.", "answer": "338000", "steps": []}
+{"id": "syn006831", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 23229 до десятків.", "answer": "23230", "steps": []}
+{"id": "syn006832", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 285247 до сотень.", "answer": "285200", "steps": []}
+{"id": "syn006833", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 192701 до тисяч.", "answer": "193000", "steps": []}
+{"id": "syn006834", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 630697 до тисяч.", "answer": "631000", "steps": []}
+{"id": "syn006835", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 123713 до десятків.", "answer": "123710", "steps": []}
+{"id": "syn006836", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 402123 до тисяч.", "answer": "402000", "steps": []}
+{"id": "syn006837", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 391166 до тисяч.", "answer": "391000", "steps": []}
+{"id": "syn006838", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 910979 до тисяч.", "answer": "911000", "steps": []}
+{"id": "syn006839", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 745900 до десятків.", "answer": "745900", "steps": []}
+{"id": "syn006840", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 736742 до десятків.", "answer": "736740", "steps": []}
+{"id": "syn006841", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 152915 до сотень.", "answer": "152900", "steps": []}
+{"id": "syn006842", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 506925 до сотень.", "answer": "506900", "steps": []}
+{"id": "syn006843", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 425162 до десятків.", "answer": "425160", "steps": []}
+{"id": "syn006844", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 941568 до сотень.", "answer": "941600", "steps": []}
+{"id": "syn006845", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 446390 до десятків.", "answer": "446390", "steps": []}
+{"id": "syn006846", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 528865 до десятків.", "answer": "528870", "steps": []}
+{"id": "syn006847", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 498918 до десятків.", "answer": "498920", "steps": []}
+{"id": "syn006848", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 851957 до десятків.", "answer": "851960", "steps": []}
+{"id": "syn006849", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 213204 до тисяч.", "answer": "213000", "steps": []}
+{"id": "syn006850", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 564893 до десятків.", "answer": "564890", "steps": []}
+{"id": "syn006851", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 462798 до сотень.", "answer": "462800", "steps": []}
+{"id": "syn006852", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 683335 до десятків.", "answer": "683340", "steps": []}
+{"id": "syn006853", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 190453 до тисяч.", "answer": "190000", "steps": []}
+{"id": "syn006854", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 101755 до десятків.", "answer": "101760", "steps": []}
+{"id": "syn006855", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 597181 до сотень.", "answer": "597200", "steps": []}
+{"id": "syn006856", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 320446 до сотень.", "answer": "320400", "steps": []}
+{"id": "syn006857", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 540480 до сотень.", "answer": "540500", "steps": []}
+{"id": "syn006858", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 320983 до сотень.", "answer": "321000", "steps": []}
+{"id": "syn006859", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 668709 до тисяч.", "answer": "669000", "steps": []}
+{"id": "syn006860", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 645749 до тисяч.", "answer": "646000", "steps": []}
+{"id": "syn006861", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 396922 до сотень.", "answer": "396900", "steps": []}
+{"id": "syn006862", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 670140 до тисяч.", "answer": "670000", "steps": []}
+{"id": "syn006863", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 382402 до сотень.", "answer": "382400", "steps": []}
+{"id": "syn006864", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 52948 до тисяч.", "answer": "53000", "steps": []}
+{"id": "syn006865", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 170403 до тисяч.", "answer": "170000", "steps": []}
+{"id": "syn006866", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 947062 до тисяч.", "answer": "947000", "steps": []}
+{"id": "syn006867", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 391077 до десятків.", "answer": "391080", "steps": []}
+{"id": "syn006868", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 23405 до тисяч.", "answer": "23000", "steps": []}
+{"id": "syn006869", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 390564 до десятків.", "answer": "390560", "steps": []}
+{"id": "syn006870", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 52782 до тисяч.", "answer": "53000", "steps": []}
+{"id": "syn006871", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 538357 до сотень.", "answer": "538400", "steps": []}
+{"id": "syn006872", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 252148 до тисяч.", "answer": "252000", "steps": []}
+{"id": "syn006873", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 790434 до сотень.", "answer": "790400", "steps": []}
+{"id": "syn006874", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 463017 до десятків.", "answer": "463020", "steps": []}
+{"id": "syn006875", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 506219 до тисяч.", "answer": "506000", "steps": []}
+{"id": "syn006876", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 312634 до тисяч.", "answer": "313000", "steps": []}
+{"id": "syn006877", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 969779 до сотень.", "answer": "969800", "steps": []}
+{"id": "syn006878", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 632542 до тисяч.", "answer": "633000", "steps": []}
+{"id": "syn006879", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 570282 до сотень.", "answer": "570300", "steps": []}
+{"id": "syn006880", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 145527 до сотень.", "answer": "145500", "steps": []}
+{"id": "syn006881", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 670463 до тисяч.", "answer": "670000", "steps": []}
+{"id": "syn006882", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 770274 до десятків.", "answer": "770270", "steps": []}
+{"id": "syn006883", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 194293 до десятків.", "answer": "194290", "steps": []}
+{"id": "syn006884", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 71052 до тисяч.", "answer": "71000", "steps": []}
+{"id": "syn006885", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 670628 до десятків.", "answer": "670630", "steps": []}
+{"id": "syn006886", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 679915 до десятків.", "answer": "679920", "steps": []}
+{"id": "syn006887", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 977112 до тисяч.", "answer": "977000", "steps": []}
+{"id": "syn006888", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 869240 до сотень.", "answer": "869200", "steps": []}
+{"id": "syn006889", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 904667 до сотень.", "answer": "904700", "steps": []}
+{"id": "syn006890", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 512693 до сотень.", "answer": "512700", "steps": []}
+{"id": "syn006891", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 704905 до десятків.", "answer": "704910", "steps": []}
+{"id": "syn006892", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 776418 до сотень.", "answer": "776400", "steps": []}
+{"id": "syn006893", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 972490 до десятків.", "answer": "972490", "steps": []}
+{"id": "syn006894", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 283089 до сотень.", "answer": "283100", "steps": []}
+{"id": "syn006895", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 880114 до тисяч.", "answer": "880000", "steps": []}
+{"id": "syn006896", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 926843 до сотень.", "answer": "926800", "steps": []}
+{"id": "syn006897", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 370083 до десятків.", "answer": "370080", "steps": []}
+{"id": "syn006898", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 175553 до тисяч.", "answer": "176000", "steps": []}
+{"id": "syn006899", "skill": "N-ROUND", "skill_title": "Округлення натуральних чисел", "statement": "Округли число 723934 до сотень.", "answer": "723900", "steps": []}
+{"id": "syn006900", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди 70% від числа 1100.", "answer": "770", "steps": []}
+{"id": "syn006901", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди число, якщо його 10% становлять 66.", "answer": "660", "steps": []}
+{"id": "syn006902", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди число, якщо його 90% становлять 801.", "answer": "890", "steps": []}
+{"id": "syn006903", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Довжина маршруту 232 км. Туристи вже пройшли 50% маршруту. Скільки кілометрів вони пройшли?", "answer": "116", "steps": []}
+{"id": "syn006904", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди 10% від числа 560.", "answer": "56", "steps": []}
+{"id": "syn006905", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди 30% від числа 370.", "answer": "111", "steps": []}
+{"id": "syn006906", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди 30% від числа 400.", "answer": "120", "steps": []}
+{"id": "syn006907", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди число, якщо його 40% становлять 188.", "answer": "470", "steps": []}
+{"id": "syn006908", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Довжина маршруту 188 км. Туристи вже пройшли 50% маршруту. Скільки кілометрів вони пройшли?", "answer": "94", "steps": []}
+{"id": "syn006909", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Туристи пройшли 10% маршруту, і це 103 км. Яка довжина всього маршруту в кілометрах?", "answer": "1030", "steps": []}
+{"id": "syn006913", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди 70% від числа 740.", "answer": "518", "steps": []}
+{"id": "syn006914", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди 20% від числа 525.", "answer": "105", "steps": []}
+{"id": "syn006915", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Туристи пройшли 20% маршруту, і це 39 км. Яка довжина всього маршруту в кілометрах?", "answer": "195", "steps": []}
+{"id": "syn006916", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди 75% від числа 256.", "answer": "192", "steps": []}
+{"id": "syn006917", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди число, якщо його 60% становлять 147.", "answer": "245", "steps": []}
+{"id": "syn006918", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Туристи пройшли 30% маршруту, і це 24 км. Яка довжина всього маршруту в кілометрах?", "answer": "80", "steps": []}
+{"id": "syn006920", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди 80% від числа 20.", "answer": "16", "steps": []}
+{"id": "syn006921", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Довжина маршруту 192 км. Туристи вже пройшли 50% маршруту. Скільки кілометрів вони пройшли?", "answer": "96", "steps": []}
+{"id": "syn006922", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди 40% від числа 85.", "answer": "34", "steps": []}
+{"id": "syn006923", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Туристи пройшли 60% маршруту, і це 174 км. Яка довжина всього маршруту в кілометрах?", "answer": "290", "steps": []}
+{"id": "syn006924", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди 75% від числа 148.", "answer": "111", "steps": []}
+{"id": "syn006926", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди 30% від числа 580.", "answer": "174", "steps": []}
+{"id": "syn006927", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди 20% від числа 475.", "answer": "95", "steps": []}
+{"id": "syn006928", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Туристи пройшли 75% маршруту, і це 45 км. Яка довжина всього маршруту в кілометрах?", "answer": "60", "steps": []}
+{"id": "syn006929", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди число, якщо його 25% становлять 44.", "answer": "176", "steps": []}
+{"id": "syn006930", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Туристи пройшли 70% маршруту, і це 105 км. Яка довжина всього маршруту в кілометрах?", "answer": "150", "steps": []}
+{"id": "syn006931", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди число, якщо його 20% становлять 22.", "answer": "110", "steps": []}
+{"id": "syn006932", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди число, якщо його 60% становлять 201.", "answer": "335", "steps": []}
+{"id": "syn006933", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Довжина маршруту 65 км. Туристи вже пройшли 20% маршруту. Скільки кілометрів вони пройшли?", "answer": "13", "steps": []}
+{"id": "syn006934", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Довжина маршруту 144 км. Туристи вже пройшли 25% маршруту. Скільки кілометрів вони пройшли?", "answer": "36", "steps": []}
+{"id": "syn006935", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Довжина маршруту 316 км. Туристи вже пройшли 75% маршруту. Скільки кілометрів вони пройшли?", "answer": "237", "steps": []}
+{"id": "syn006936", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Довжина маршруту 36 км. Туристи вже пройшли 25% маршруту. Скільки кілометрів вони пройшли?", "answer": "9", "steps": []}
+{"id": "syn006937", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Туристи пройшли 90% маршруту, і це 387 км. Яка довжина всього маршруту в кілометрах?", "answer": "430", "steps": []}
+{"id": "syn006940", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди число, якщо його 75% становлять 243.", "answer": "324", "steps": []}
+{"id": "syn006941", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Довжина маршруту 300 км. Туристи вже пройшли 80% маршруту. Скільки кілометрів вони пройшли?", "answer": "240", "steps": []}
+{"id": "syn006942", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Довжина маршруту 30 км. Туристи вже пройшли 50% маршруту. Скільки кілометрів вони пройшли?", "answer": "15", "steps": []}
+{"id": "syn006943", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди 90% від числа 980.", "answer": "882", "steps": []}
+{"id": "syn006944", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Довжина маршруту 230 км. Туристи вже пройшли 20% маршруту. Скільки кілометрів вони пройшли?", "answer": "46", "steps": []}
+{"id": "syn006945", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Туристи пройшли 70% маршруту, і це 259 км. Яка довжина всього маршруту в кілометрах?", "answer": "370", "steps": []}
+{"id": "syn006948", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди 10% від числа 240.", "answer": "24", "steps": []}
+{"id": "syn006949", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди 75% від числа 332.", "answer": "249", "steps": []}
+{"id": "syn006950", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди число, якщо його 10% становлять 50.", "answer": "500", "steps": []}
+{"id": "syn006951", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Довжина маршруту 396 км. Туристи вже пройшли 75% маршруту. Скільки кілометрів вони пройшли?", "answer": "297", "steps": []}
+{"id": "syn006952", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Туристи пройшли 10% маршруту, і це 44 км. Яка довжина всього маршруту в кілометрах?", "answer": "440", "steps": []}
+{"id": "syn006953", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди число, якщо його 90% становлять 837.", "answer": "930", "steps": []}
+{"id": "syn006954", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди 70% від числа 230.", "answer": "161", "steps": []}
+{"id": "syn006955", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди число, якщо його 30% становлять 153.", "answer": "510", "steps": []}
+{"id": "syn006956", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди число, якщо його 30% становлять 18.", "answer": "60", "steps": []}
+{"id": "syn006957", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Туристи пройшли 80% маршруту, і це 308 км. Яка довжина всього маршруту в кілометрах?", "answer": "385", "steps": []}
+{"id": "syn006958", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди число, якщо його 75% становлять 207.", "answer": "276", "steps": []}
+{"id": "syn006959", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Туристи пройшли 60% маршруту, і це 69 км. Яка довжина всього маршруту в кілометрах?", "answer": "115", "steps": []}
+{"id": "syn006960", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди 10% від числа 390.", "answer": "39", "steps": []}
+{"id": "syn006961", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди число, якщо його 75% становлять 99.", "answer": "132", "steps": []}
+{"id": "syn006962", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди 80% від числа 15.", "answer": "12", "steps": []}
+{"id": "syn006963", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Туристи пройшли 70% маршруту, і це 336 км. Яка довжина всього маршруту в кілометрах?", "answer": "480", "steps": []}
+{"id": "syn006964", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди число, якщо його 40% становлять 124.", "answer": "310", "steps": []}
+{"id": "syn006965", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Туристи пройшли 80% маршруту, і це 132 км. Яка довжина всього маршруту в кілометрах?", "answer": "165", "steps": []}
+{"id": "syn006966", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди число, якщо його 25% становлять 18.", "answer": "72", "steps": []}
+{"id": "syn006967", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди 70% від числа 900.", "answer": "630", "steps": []}
+{"id": "syn006968", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Туристи пройшли 70% маршруту, і це 168 км. Яка довжина всього маршруту в кілометрах?", "answer": "240", "steps": []}
+{"id": "syn006969", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Туристи пройшли 80% маршруту, і це 452 км. Яка довжина всього маршруту в кілометрах?", "answer": "565", "steps": []}
+{"id": "syn006970", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Туристи пройшли 80% маршруту, і це 480 км. Яка довжина всього маршруту в кілометрах?", "answer": "600", "steps": []}
+{"id": "syn006972", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди число, якщо його 60% становлять 306.", "answer": "510", "steps": []}
+{"id": "syn006973", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Довжина маршруту 545 км. Туристи вже пройшли 20% маршруту. Скільки кілометрів вони пройшли?", "answer": "109", "steps": []}
+{"id": "syn006974", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди 10% від числа 90.", "answer": "9", "steps": []}
+{"id": "syn006975", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Туристи пройшли 60% маршруту, і це 24 км. Яка довжина всього маршруту в кілометрах?", "answer": "40", "steps": []}
+{"id": "syn006976", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Туристи пройшли 80% маршруту, і це 244 км. Яка довжина всього маршруту в кілометрах?", "answer": "305", "steps": []}
+{"id": "syn006977", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди число, якщо його 90% становлять 378.", "answer": "420", "steps": []}
+{"id": "syn006978", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Довжина маршруту 106 км. Туристи вже пройшли 50% маршруту. Скільки кілометрів вони пройшли?", "answer": "53", "steps": []}
+{"id": "syn006979", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Туристи пройшли 60% маршруту, і це 201 км. Яка довжина всього маршруту в кілометрах?", "answer": "335", "steps": []}
+{"id": "syn006981", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Туристи пройшли 50% маршруту, і це 4 км. Яка довжина всього маршруту в кілометрах?", "answer": "8", "steps": []}
+{"id": "syn006982", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Туристи пройшли 10% маршруту, і це 107 км. Яка довжина всього маршруту в кілометрах?", "answer": "1070", "steps": []}
+{"id": "syn006983", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди 25% від числа 412.", "answer": "103", "steps": []}
+{"id": "syn006984", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди число, якщо його 80% становлять 100.", "answer": "125", "steps": []}
+{"id": "syn006985", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди число, якщо його 30% становлять 360.", "answer": "1200", "steps": []}
+{"id": "syn006987", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди 90% від числа 630.", "answer": "567", "steps": []}
+{"id": "syn006988", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди число, якщо його 25% становлять 118.", "answer": "472", "steps": []}
+{"id": "syn006989", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди 30% від числа 1050.", "answer": "315", "steps": []}
+{"id": "syn006990", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди 25% від числа 184.", "answer": "46", "steps": []}
+{"id": "syn006991", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди 40% від числа 580.", "answer": "232", "steps": []}
+{"id": "syn006992", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди число, якщо його 60% становлять 141.", "answer": "235", "steps": []}
+{"id": "syn006993", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди 50% від числа 46.", "answer": "23", "steps": []}
+{"id": "syn006994", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Туристи пройшли 60% маршруту, і це 105 км. Яка довжина всього маршруту в кілометрах?", "answer": "175", "steps": []}
+{"id": "syn006995", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди число, якщо його 80% становлять 228.", "answer": "285", "steps": []}
+{"id": "syn006996", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Довжина маршруту 860 км. Туристи вже пройшли 90% маршруту. Скільки кілометрів вони пройшли?", "answer": "774", "steps": []}
+{"id": "syn006997", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Довжина маршруту 22 км. Туристи вже пройшли 50% маршруту. Скільки кілометрів вони пройшли?", "answer": "11", "steps": []}
+{"id": "syn006999", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Довжина маршруту 1070 км. Туристи вже пройшли 10% маршруту. Скільки кілометрів вони пройшли?", "answer": "107", "steps": []}
+{"id": "syn007001", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Довжина маршруту 830 км. Туристи вже пройшли 90% маршруту. Скільки кілометрів вони пройшли?", "answer": "747", "steps": []}
+{"id": "syn007002", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди число, якщо його 90% становлять 144.", "answer": "160", "steps": []}
+{"id": "syn007004", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Довжина маршруту 325 км. Туристи вже пройшли 80% маршруту. Скільки кілометрів вони пройшли?", "answer": "260", "steps": []}
+{"id": "syn007005", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Туристи пройшли 30% маршруту, і це 114 км. Яка довжина всього маршруту в кілометрах?", "answer": "380", "steps": []}
+{"id": "syn007006", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди 10% від числа 770.", "answer": "77", "steps": []}
+{"id": "syn007007", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Довжина маршруту 370 км. Туристи вже пройшли 40% маршруту. Скільки кілометрів вони пройшли?", "answer": "148", "steps": []}
+{"id": "syn007008", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Туристи пройшли 20% маршруту, і це 36 км. Яка довжина всього маршруту в кілометрах?", "answer": "180", "steps": []}
+{"id": "syn007009", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Довжина маршруту 1070 км. Туристи вже пройшли 90% маршруту. Скільки кілометрів вони пройшли?", "answer": "963", "steps": []}
+{"id": "syn007010", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди 70% від числа 800.", "answer": "560", "steps": []}
+{"id": "syn007011", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди 20% від числа 570.", "answer": "114", "steps": []}
+{"id": "syn007012", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди 30% від числа 850.", "answer": "255", "steps": []}
+{"id": "syn007013", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди 25% від числа 248.", "answer": "62", "steps": []}
+{"id": "syn007014", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди число, якщо його 50% становлять 57.", "answer": "114", "steps": []}
+{"id": "syn007015", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди 90% від числа 190.", "answer": "171", "steps": []}
+{"id": "syn007016", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Довжина маршруту 1090 км. Туристи вже пройшли 90% маршруту. Скільки кілометрів вони пройшли?", "answer": "981", "steps": []}
+{"id": "syn007017", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Довжина маршруту 190 км. Туристи вже пройшли 60% маршруту. Скільки кілометрів вони пройшли?", "answer": "114", "steps": []}
+{"id": "syn007019", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди 75% від числа 8.", "answer": "6", "steps": []}
+{"id": "syn007020", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Довжина маршруту 590 км. Туристи вже пройшли 40% маршруту. Скільки кілометрів вони пройшли?", "answer": "236", "steps": []}
+{"id": "syn007022", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди 20% від числа 240.", "answer": "48", "steps": []}
+{"id": "syn007023", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Довжина маршруту 228 км. Туристи вже пройшли 25% маршруту. Скільки кілометрів вони пройшли?", "answer": "57", "steps": []}
+{"id": "syn007024", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Довжина маршруту 325 км. Туристи вже пройшли 60% маршруту. Скільки кілометрів вони пройшли?", "answer": "195", "steps": []}
+{"id": "syn007025", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Довжина маршруту 168 км. Туристи вже пройшли 25% маршруту. Скільки кілометрів вони пройшли?", "answer": "42", "steps": []}
+{"id": "syn007026", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди число, якщо його 80% становлять 368.", "answer": "460", "steps": []}
+{"id": "syn007027", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Довжина маршруту 850 км. Туристи вже пройшли 30% маршруту. Скільки кілометрів вони пройшли?", "answer": "255", "steps": []}
+{"id": "syn007028", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди 25% від числа 320.", "answer": "80", "steps": []}
+{"id": "syn007029", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Довжина маршруту 470 км. Туристи вже пройшли 10% маршруту. Скільки кілометрів вони пройшли?", "answer": "47", "steps": []}
+{"id": "syn007030", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди 30% від числа 540.", "answer": "162", "steps": []}
+{"id": "syn007031", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди число, якщо його 10% становлять 21.", "answer": "210", "steps": []}
+{"id": "syn007032", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди число, якщо його 90% становлять 387.", "answer": "430", "steps": []}
+{"id": "syn007033", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Довжина маршруту 220 км. Туристи вже пройшли 10% маршруту. Скільки кілометрів вони пройшли?", "answer": "22", "steps": []}
+{"id": "syn007034", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Довжина маршруту 580 км. Туристи вже пройшли 20% маршруту. Скільки кілометрів вони пройшли?", "answer": "116", "steps": []}
+{"id": "syn007035", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Туристи пройшли 75% маршруту, і це 57 км. Яка довжина всього маршруту в кілометрах?", "answer": "76", "steps": []}
+{"id": "syn007036", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Довжина маршруту 175 км. Туристи вже пройшли 60% маршруту. Скільки кілометрів вони пройшли?", "answer": "105", "steps": []}
+{"id": "syn007038", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Туристи пройшли 50% маршруту, і це 2 км. Яка довжина всього маршруту в кілометрах?", "answer": "4", "steps": []}
+{"id": "syn007039", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди 60% від числа 270.", "answer": "162", "steps": []}
+{"id": "syn007040", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Довжина маршруту 310 км. Туристи вже пройшли 90% маршруту. Скільки кілометрів вони пройшли?", "answer": "279", "steps": []}
+{"id": "syn007041", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди 10% від числа 320.", "answer": "32", "steps": []}
+{"id": "syn007042", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди 70% від числа 820.", "answer": "574", "steps": []}
+{"id": "syn007043", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Довжина маршруту 180 км. Туристи вже пройшли 60% маршруту. Скільки кілометрів вони пройшли?", "answer": "108", "steps": []}
+{"id": "syn007044", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди 70% від числа 1070.", "answer": "749", "steps": []}
+{"id": "syn007045", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди число, якщо його 50% становлять 55.", "answer": "110", "steps": []}
+{"id": "syn007046", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди число, якщо його 90% становлять 450.", "answer": "500", "steps": []}
+{"id": "syn007047", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди 25% від числа 272.", "answer": "68", "steps": []}
+{"id": "syn007048", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Довжина маршруту 930 км. Туристи вже пройшли 30% маршруту. Скільки кілометрів вони пройшли?", "answer": "279", "steps": []}
+{"id": "syn007049", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди число, якщо його 80% становлять 156.", "answer": "195", "steps": []}
+{"id": "syn007050", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди 80% від числа 510.", "answer": "408", "steps": []}
+{"id": "syn007051", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди 25% від числа 112.", "answer": "28", "steps": []}
+{"id": "syn007052", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди число, якщо його 40% становлять 36.", "answer": "90", "steps": []}
+{"id": "syn007053", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди число, якщо його 10% становлять 25.", "answer": "250", "steps": []}
+{"id": "syn007054", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Туристи пройшли 25% маршруту, і це 11 км. Яка довжина всього маршруту в кілометрах?", "answer": "44", "steps": []}
+{"id": "syn007056", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди число, якщо його 25% становлять 88.", "answer": "352", "steps": []}
+{"id": "syn007057", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Довжина маршруту 60 км. Туристи вже пройшли 10% маршруту. Скільки кілометрів вони пройшли?", "answer": "6", "steps": []}
+{"id": "syn007058", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Туристи пройшли 75% маршруту, і це 24 км. Яка довжина всього маршруту в кілометрах?", "answer": "32", "steps": []}
+{"id": "syn007059", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди число, якщо його 40% становлять 22.", "answer": "55", "steps": []}
+{"id": "syn007060", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Туристи пройшли 60% маршруту, і це 123 км. Яка довжина всього маршруту в кілометрах?", "answer": "205", "steps": []}
+{"id": "syn007061", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди число, якщо його 70% становлять 217.", "answer": "310", "steps": []}
+{"id": "syn007062", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Туристи пройшли 25% маршруту, і це 90 км. Яка довжина всього маршруту в кілометрах?", "answer": "360", "steps": []}
+{"id": "syn007063", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди число, якщо його 25% становлять 57.", "answer": "228", "steps": []}
+{"id": "syn007064", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Довжина маршруту 200 км. Туристи вже пройшли 30% маршруту. Скільки кілометрів вони пройшли?", "answer": "60", "steps": []}
+{"id": "syn007065", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди 25% від числа 128.", "answer": "32", "steps": []}
+{"id": "syn007066", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Довжина маршруту 870 км. Туристи вже пройшли 30% маршруту. Скільки кілометрів вони пройшли?", "answer": "261", "steps": []}
+{"id": "syn007067", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди 70% від числа 970.", "answer": "679", "steps": []}
+{"id": "syn007070", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди число, якщо його 60% становлять 324.", "answer": "540", "steps": []}
+{"id": "syn007071", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Довжина маршруту 600 км. Туристи вже пройшли 80% маршруту. Скільки кілометрів вони пройшли?", "answer": "480", "steps": []}
+{"id": "syn007075", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди 20% від числа 580.", "answer": "116", "steps": []}
+{"id": "syn007076", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди число, якщо його 70% становлять 294.", "answer": "420", "steps": []}
+{"id": "syn007077", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Довжина маршруту 455 км. Туристи вже пройшли 60% маршруту. Скільки кілометрів вони пройшли?", "answer": "273", "steps": []}
+{"id": "syn007078", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди 75% від числа 428.", "answer": "321", "steps": []}
+{"id": "syn007079", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Довжина маршруту 415 км. Туристи вже пройшли 20% маршруту. Скільки кілометрів вони пройшли?", "answer": "83", "steps": []}
+{"id": "syn007080", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Довжина маршруту 222 км. Туристи вже пройшли 50% маршруту. Скільки кілометрів вони пройшли?", "answer": "111", "steps": []}
+{"id": "syn007081", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Довжина маршруту 95 км. Туристи вже пройшли 60% маршруту. Скільки кілометрів вони пройшли?", "answer": "57", "steps": []}
+{"id": "syn007082", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Довжина маршруту 1000 км. Туристи вже пройшли 30% маршруту. Скільки кілометрів вони пройшли?", "answer": "300", "steps": []}
+{"id": "syn007084", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди число, якщо його 30% становлять 39.", "answer": "130", "steps": []}
+{"id": "syn007085", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Туристи пройшли 10% маршруту, і це 117 км. Яка довжина всього маршруту в кілометрах?", "answer": "1170", "steps": []}
+{"id": "syn007087", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Туристи пройшли 25% маршруту, і це 82 км. Яка довжина всього маршруту в кілометрах?", "answer": "328", "steps": []}
+{"id": "syn007088", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди число, якщо його 20% становлять 101.", "answer": "505", "steps": []}
+{"id": "syn007089", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди число, якщо його 10% становлять 89.", "answer": "890", "steps": []}
+{"id": "syn007090", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди 30% від числа 790.", "answer": "237", "steps": []}
+{"id": "syn007091", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди 50% від числа 232.", "answer": "116", "steps": []}
+{"id": "syn007092", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Туристи пройшли 60% маршруту, і це 102 км. Яка довжина всього маршруту в кілометрах?", "answer": "170", "steps": []}
+{"id": "syn007093", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Довжина маршруту 130 км. Туристи вже пройшли 20% маршруту. Скільки кілометрів вони пройшли?", "answer": "26", "steps": []}
+{"id": "syn007094", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Туристи пройшли 70% маршруту, і це 357 км. Яка довжина всього маршруту в кілометрах?", "answer": "510", "steps": []}
+{"id": "syn007095", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди число, якщо його 60% становлять 156.", "answer": "260", "steps": []}
+{"id": "syn007096", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди число, якщо його 25% становлять 97.", "answer": "388", "steps": []}
+{"id": "syn007097", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди 30% від числа 900.", "answer": "270", "steps": []}
+{"id": "syn007098", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Довжина маршруту 420 км. Туристи вже пройшли 40% маршруту. Скільки кілометрів вони пройшли?", "answer": "168", "steps": []}
+{"id": "syn007099", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Довжина маршруту 570 км. Туристи вже пройшли 70% маршруту. Скільки кілометрів вони пройшли?", "answer": "399", "steps": []}
+{"id": "syn007100", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди число, якщо його 10% становлять 99.", "answer": "990", "steps": []}
+{"id": "syn007101", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди число, якщо його 70% становлять 819.", "answer": "1170", "steps": []}
+{"id": "syn007102", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Туристи пройшли 80% маршруту, і це 360 км. Яка довжина всього маршруту в кілометрах?", "answer": "450", "steps": []}
+{"id": "syn007103", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Туристи пройшли 60% маршруту, і це 342 км. Яка довжина всього маршруту в кілометрах?", "answer": "570", "steps": []}
+{"id": "syn007104", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Туристи пройшли 90% маршруту, і це 1080 км. Яка довжина всього маршруту в кілометрах?", "answer": "1200", "steps": []}
+{"id": "syn007105", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди число, якщо його 25% становлять 67.", "answer": "268", "steps": []}
+{"id": "syn007106", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Довжина маршруту 1150 км. Туристи вже пройшли 10% маршруту. Скільки кілометрів вони пройшли?", "answer": "115", "steps": []}
+{"id": "syn007107", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди число, якщо його 60% становлять 342.", "answer": "570", "steps": []}
+{"id": "syn007108", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди число, якщо його 20% становлять 16.", "answer": "80", "steps": []}
+{"id": "syn007109", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Туристи пройшли 60% маршруту, і це 291 км. Яка довжина всього маршруту в кілометрах?", "answer": "485", "steps": []}
+{"id": "syn007110", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Туристи пройшли 70% маршруту, і це 623 км. Яка довжина всього маршруту в кілометрах?", "answer": "890", "steps": []}
+{"id": "syn007111", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди 75% від числа 160.", "answer": "120", "steps": []}
+{"id": "syn007112", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Довжина маршруту 158 км. Туристи вже пройшли 50% маршруту. Скільки кілометрів вони пройшли?", "answer": "79", "steps": []}
+{"id": "syn007113", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди число, якщо його 30% становлять 123.", "answer": "410", "steps": []}
+{"id": "syn007114", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди число, якщо його 75% становлять 291.", "answer": "388", "steps": []}
+{"id": "syn007115", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Туристи пройшли 40% маршруту, і це 130 км. Яка довжина всього маршруту в кілометрах?", "answer": "325", "steps": []}
+{"id": "syn007116", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди число, якщо його 80% становлять 300.", "answer": "375", "steps": []}
+{"id": "syn007117", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Довжина маршруту 1040 км. Туристи вже пройшли 30% маршруту. Скільки кілометрів вони пройшли?", "answer": "312", "steps": []}
+{"id": "syn007118", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди число, якщо його 50% становлять 48.", "answer": "96", "steps": []}
+{"id": "syn007120", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди 75% від числа 440.", "answer": "330", "steps": []}
+{"id": "syn007121", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди число, якщо його 80% становлять 88.", "answer": "110", "steps": []}
+{"id": "syn007122", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Довжина маршруту 235 км. Туристи вже пройшли 80% маршруту. Скільки кілометрів вони пройшли?", "answer": "188", "steps": []}
+{"id": "syn007124", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Довжина маршруту 40 км. Туристи вже пройшли 75% маршруту. Скільки кілометрів вони пройшли?", "answer": "30", "steps": []}
+{"id": "syn007125", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди 10% від числа 600.", "answer": "60", "steps": []}
+{"id": "syn007126", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди число, якщо його 80% становлять 208.", "answer": "260", "steps": []}
+{"id": "syn007127", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди число, якщо його 70% становлять 203.", "answer": "290", "steps": []}
+{"id": "syn007128", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди 30% від числа 40.", "answer": "12", "steps": []}
+{"id": "syn007129", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди 40% від числа 250.", "answer": "100", "steps": []}
+{"id": "syn007131", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди 60% від числа 235.", "answer": "141", "steps": []}
+{"id": "syn007132", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди число, якщо його 80% становлять 352.", "answer": "440", "steps": []}
+{"id": "syn007133", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди 10% від числа 550.", "answer": "55", "steps": []}
+{"id": "syn007134", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Туристи пройшли 60% маршруту, і це 153 км. Яка довжина всього маршруту в кілометрах?", "answer": "255", "steps": []}
+{"id": "syn007135", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Туристи пройшли 10% маршруту, і це 77 км. Яка довжина всього маршруту в кілометрах?", "answer": "770", "steps": []}
+{"id": "syn007136", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Туристи пройшли 40% маршруту, і це 48 км. Яка довжина всього маршруту в кілометрах?", "answer": "120", "steps": []}
+{"id": "syn007137", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Довжина маршруту 375 км. Туристи вже пройшли 60% маршруту. Скільки кілометрів вони пройшли?", "answer": "225", "steps": []}
+{"id": "syn007138", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Довжина маршруту 430 км. Туристи вже пройшли 40% маршруту. Скільки кілометрів вони пройшли?", "answer": "172", "steps": []}
+{"id": "syn007139", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Туристи пройшли 10% маршруту, і це 109 км. Яка довжина всього маршруту в кілометрах?", "answer": "1090", "steps": []}
+{"id": "syn007140", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди число, якщо його 50% становлять 52.", "answer": "104", "steps": []}
+{"id": "syn007141", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Туристи пройшли 70% маршруту, і це 140 км. Яка довжина всього маршруту в кілометрах?", "answer": "200", "steps": []}
+{"id": "syn007142", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди число, якщо його 10% становлять 98.", "answer": "980", "steps": []}
+{"id": "syn007143", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Довжина маршруту 348 км. Туристи вже пройшли 75% маршруту. Скільки кілометрів вони пройшли?", "answer": "261", "steps": []}
+{"id": "syn007144", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Туристи пройшли 30% маршруту, і це 126 км. Яка довжина всього маршруту в кілометрах?", "answer": "420", "steps": []}
+{"id": "syn007145", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди 80% від числа 410.", "answer": "328", "steps": []}
+{"id": "syn007146", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Туристи пройшли 40% маршруту, і це 18 км. Яка довжина всього маршруту в кілометрах?", "answer": "45", "steps": []}
+{"id": "syn007148", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Довжина маршруту 810 км. Туристи вже пройшли 30% маршруту. Скільки кілометрів вони пройшли?", "answer": "243", "steps": []}
+{"id": "syn007149", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Туристи пройшли 10% маршруту, і це 112 км. Яка довжина всього маршруту в кілометрах?", "answer": "1120", "steps": []}
+{"id": "syn007150", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди 40% від числа 65.", "answer": "26", "steps": []}
+{"id": "syn007151", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди 30% від числа 1100.", "answer": "330", "steps": []}
+{"id": "syn007152", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди 70% від числа 290.", "answer": "203", "steps": []}
+{"id": "syn007153", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди 20% від числа 330.", "answer": "66", "steps": []}
+{"id": "syn007154", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Туристи пройшли 20% маршруту, і це 78 км. Яка довжина всього маршруту в кілометрах?", "answer": "390", "steps": []}
+{"id": "syn007155", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Туристи пройшли 10% маршруту, і це 108 км. Яка довжина всього маршруту в кілометрах?", "answer": "1080", "steps": []}
+{"id": "syn007156", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Довжина маршруту 400 км. Туристи вже пройшли 90% маршруту. Скільки кілометрів вони пройшли?", "answer": "360", "steps": []}
+{"id": "syn007157", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди 60% від числа 325.", "answer": "195", "steps": []}
+{"id": "syn007158", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Довжина маршруту 436 км. Туристи вже пройшли 75% маршруту. Скільки кілометрів вони пройшли?", "answer": "327", "steps": []}
+{"id": "syn007160", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди число, якщо його 80% становлять 392.", "answer": "490", "steps": []}
+{"id": "syn007161", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Довжина маршруту 780 км. Туристи вже пройшли 70% маршруту. Скільки кілометрів вони пройшли?", "answer": "546", "steps": []}
+{"id": "syn007164", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди число, якщо його 30% становлять 45.", "answer": "150", "steps": []}
+{"id": "syn007166", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Туристи пройшли 20% маршруту, і це 18 км. Яка довжина всього маршруту в кілометрах?", "answer": "90", "steps": []}
+{"id": "syn007168", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди число, якщо його 60% становлять 162.", "answer": "270", "steps": []}
+{"id": "syn007170", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Туристи пройшли 25% маршруту, і це 113 км. Яка довжина всього маршруту в кілометрах?", "answer": "452", "steps": []}
+{"id": "syn007171", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди число, якщо його 90% становлять 180.", "answer": "200", "steps": []}
+{"id": "syn007172", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди число, якщо його 50% становлять 44.", "answer": "88", "steps": []}
+{"id": "syn007173", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Довжина маршруту 105 км. Туристи вже пройшли 20% маршруту. Скільки кілометрів вони пройшли?", "answer": "21", "steps": []}
+{"id": "syn007174", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Довжина маршруту 40 км. Туристи вже пройшли 70% маршруту. Скільки кілометрів вони пройшли?", "answer": "28", "steps": []}
+{"id": "syn007175", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Довжина маршруту 125 км. Туристи вже пройшли 40% маршруту. Скільки кілометрів вони пройшли?", "answer": "50", "steps": []}
+{"id": "syn007176", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди 90% від числа 950.", "answer": "855", "steps": []}
+{"id": "syn007177", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди число, якщо його 10% становлять 44.", "answer": "440", "steps": []}
+{"id": "syn007178", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Довжина маршруту 680 км. Туристи вже пройшли 90% маршруту. Скільки кілометрів вони пройшли?", "answer": "612", "steps": []}
+{"id": "syn007179", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди 10% від числа 760.", "answer": "76", "steps": []}
+{"id": "syn007180", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Туристи пройшли 25% маршруту, і це 27 км. Яка довжина всього маршруту в кілометрах?", "answer": "108", "steps": []}
+{"id": "syn007183", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Туристи пройшли 50% маршруту, і це 10 км. Яка довжина всього маршруту в кілометрах?", "answer": "20", "steps": []}
+{"id": "syn007184", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди 80% від числа 195.", "answer": "156", "steps": []}
+{"id": "syn007185", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Туристи пройшли 70% маршруту, і це 693 км. Яка довжина всього маршруту в кілометрах?", "answer": "990", "steps": []}
+{"id": "syn007186", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди 80% від числа 375.", "answer": "300", "steps": []}
+{"id": "syn007188", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Довжина маршруту 420 км. Туристи вже пройшли 25% маршруту. Скільки кілометрів вони пройшли?", "answer": "105", "steps": []}
+{"id": "syn007189", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Довжина маршруту 540 км. Туристи вже пройшли 80% маршруту. Скільки кілометрів вони пройшли?", "answer": "432", "steps": []}
+{"id": "syn007191", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Довжина маршруту 148 км. Туристи вже пройшли 25% маршруту. Скільки кілометрів вони пройшли?", "answer": "37", "steps": []}
+{"id": "syn007192", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди 30% від числа 100.", "answer": "30", "steps": []}
+{"id": "syn007193", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди число, якщо його 20% становлять 38.", "answer": "190", "steps": []}
+{"id": "syn007194", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди 70% від числа 1160.", "answer": "812", "steps": []}
+{"id": "syn007195", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Туристи пройшли 80% маршруту, і це 188 км. Яка довжина всього маршруту в кілометрах?", "answer": "235", "steps": []}
+{"id": "syn007196", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Довжина маршруту 30 км. Туристи вже пройшли 60% маршруту. Скільки кілометрів вони пройшли?", "answer": "18", "steps": []}
+{"id": "syn007197", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди число, якщо його 80% становлять 196.", "answer": "245", "steps": []}
+{"id": "syn007198", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди 20% від числа 250.", "answer": "50", "steps": []}
+{"id": "syn007199", "skill": "P-PCT", "skill_title": "Відсотки", "statement": "Знайди число, якщо його 40% становлять 132.", "answer": "330", "steps": []}
+{"id": "syn007200", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 42 м у сантиметри.", "answer": "4200", "steps": []}
+{"id": "syn007201", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 50 дм у сантиметри.", "answer": "500", "steps": []}
+{"id": "syn007203", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 23 м у сантиметри.", "answer": "2300", "steps": []}
+{"id": "syn007204", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 59 дм у міліметри.", "answer": "5900", "steps": []}
+{"id": "syn007205", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 35 см у міліметри.", "answer": "350", "steps": []}
+{"id": "syn007206", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в сантиметрах: 41 дм 2 см.", "answer": "412", "steps": []}
+{"id": "syn007208", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в дециметрах: 43 м 2 дм.", "answer": "432", "steps": []}
+{"id": "syn007211", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 41000 мм у метри.", "answer": "41", "steps": []}
+{"id": "syn007212", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 27 км у сантиметри.", "answer": "2700000", "steps": []}
+{"id": "syn007213", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в дециметрах: 59 м 4 дм.", "answer": "594", "steps": []}
+{"id": "syn007214", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в сантиметрах: 40 дм 9 см.", "answer": "409", "steps": []}
+{"id": "syn007215", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 310 мм у сантиметри.", "answer": "31", "steps": []}
+{"id": "syn007216", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 42000000 мм у кілометри.", "answer": "42", "steps": []}
+{"id": "syn007217", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 26 см у міліметри.", "answer": "260", "steps": []}
+{"id": "syn007218", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 40 м у сантиметри.", "answer": "4000", "steps": []}
+{"id": "syn007219", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 20000000 мм у кілометри.", "answer": "20", "steps": []}
+{"id": "syn007220", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в міліметрах: 7 см 5 мм.", "answer": "75", "steps": []}
+{"id": "syn007222", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 330 мм у сантиметри.", "answer": "33", "steps": []}
+{"id": "syn007225", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 5500 мм у дециметри.", "answer": "55", "steps": []}
+{"id": "syn007227", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 23 км у метри.", "answer": "23000", "steps": []}
+{"id": "syn007228", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в сантиметрах: 59 дм 9 см.", "answer": "599", "steps": []}
+{"id": "syn007231", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 29000 м у кілометри.", "answer": "29", "steps": []}
+{"id": "syn007232", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 53000000 мм у кілометри.", "answer": "53", "steps": []}
+{"id": "syn007234", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в сантиметрах: 25 дм 5 см.", "answer": "255", "steps": []}
+{"id": "syn007236", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 55 км у метри.", "answer": "55000", "steps": []}
+{"id": "syn007237", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 57 см у міліметри.", "answer": "570", "steps": []}
+{"id": "syn007238", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 3600000 см у кілометри.", "answer": "36", "steps": []}
+{"id": "syn007239", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в сантиметрах: 16 дм 5 см.", "answer": "165", "steps": []}
+{"id": "syn007241", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в сантиметрах: 13 дм 3 см.", "answer": "133", "steps": []}
+{"id": "syn007242", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 45 м у сантиметри.", "answer": "4500", "steps": []}
+{"id": "syn007243", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в сантиметрах: 28 дм 6 см.", "answer": "286", "steps": []}
+{"id": "syn007244", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 590000 дм у кілометри.", "answer": "59", "steps": []}
+{"id": "syn007245", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в міліметрах: 59 см 3 мм.", "answer": "593", "steps": []}
+{"id": "syn007246", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 55000 мм у метри.", "answer": "55", "steps": []}
+{"id": "syn007247", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в метрах: 12 км 303 м.", "answer": "12303", "steps": []}
+{"id": "syn007249", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 6 дм у міліметри.", "answer": "600", "steps": []}
+{"id": "syn007250", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 28 дм у міліметри.", "answer": "2800", "steps": []}
+{"id": "syn007251", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в сантиметрах: 42 дм 5 см.", "answer": "425", "steps": []}
+{"id": "syn007252", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 3700 мм у дециметри.", "answer": "37", "steps": []}
+{"id": "syn007254", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 20 км у дециметри.", "answer": "200000", "steps": []}
+{"id": "syn007255", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в дециметрах: 32 м 9 дм.", "answer": "329", "steps": []}
+{"id": "syn007256", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в міліметрах: 45 см 8 мм.", "answer": "458", "steps": []}
+{"id": "syn007258", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 2900000 см у кілометри.", "answer": "29", "steps": []}
+{"id": "syn007259", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 22 м у міліметри.", "answer": "22000", "steps": []}
+{"id": "syn007262", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 42 м у дециметри.", "answer": "420", "steps": []}
+{"id": "syn007264", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в метрах: 55 км 747 м.", "answer": "55747", "steps": []}
+{"id": "syn007266", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в сантиметрах: 15 дм 4 см.", "answer": "154", "steps": []}
+{"id": "syn007268", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в метрах: 35 км 19 м.", "answer": "35019", "steps": []}
+{"id": "syn007269", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в метрах: 34 км 148 м.", "answer": "34148", "steps": []}
+{"id": "syn007271", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 43 см у міліметри.", "answer": "430", "steps": []}
+{"id": "syn007272", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в метрах: 33 км 555 м.", "answer": "33555", "steps": []}
+{"id": "syn007273", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в сантиметрах: 16 дм 1 см.", "answer": "161", "steps": []}
+{"id": "syn007276", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 57 дм у міліметри.", "answer": "5700", "steps": []}
+{"id": "syn007277", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 3600 см у метри.", "answer": "36", "steps": []}
+{"id": "syn007278", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в дециметрах: 38 м 3 дм.", "answer": "383", "steps": []}
+{"id": "syn007279", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в дециметрах: 17 м 7 дм.", "answer": "177", "steps": []}
+{"id": "syn007281", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в дециметрах: 30 м 5 дм.", "answer": "305", "steps": []}
+{"id": "syn007282", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в сантиметрах: 38 дм 2 см.", "answer": "382", "steps": []}
+{"id": "syn007283", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 4400 мм у дециметри.", "answer": "44", "steps": []}
+{"id": "syn007284", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 49 см у міліметри.", "answer": "490", "steps": []}
+{"id": "syn007285", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 28 дм у сантиметри.", "answer": "280", "steps": []}
+{"id": "syn007286", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в метрах: 38 км 910 м.", "answer": "38910", "steps": []}
+{"id": "syn007287", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 350 мм у сантиметри.", "answer": "35", "steps": []}
+{"id": "syn007288", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 440000 дм у кілометри.", "answer": "44", "steps": []}
+{"id": "syn007289", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в міліметрах: 27 см 1 мм.", "answer": "271", "steps": []}
+{"id": "syn007291", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 1600000 см у кілометри.", "answer": "16", "steps": []}
+{"id": "syn007292", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 540 см у дециметри.", "answer": "54", "steps": []}
+{"id": "syn007294", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 58 м у міліметри.", "answer": "58000", "steps": []}
+{"id": "syn007295", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в міліметрах: 20 см 3 мм.", "answer": "203", "steps": []}
+{"id": "syn007296", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 28 м у сантиметри.", "answer": "2800", "steps": []}
+{"id": "syn007297", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в сантиметрах: 12 дм 3 см.", "answer": "123", "steps": []}
+{"id": "syn007299", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в метрах: 42 км 215 м.", "answer": "42215", "steps": []}
+{"id": "syn007301", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 51 км у міліметри.", "answer": "51000000", "steps": []}
+{"id": "syn007304", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 31 км у сантиметри.", "answer": "3100000", "steps": []}
+{"id": "syn007307", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 4700 мм у дециметри.", "answer": "47", "steps": []}
+{"id": "syn007308", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в метрах: 57 км 664 м.", "answer": "57664", "steps": []}
+{"id": "syn007309", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в міліметрах: 43 см 8 мм.", "answer": "438", "steps": []}
+{"id": "syn007311", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 51000000 мм у кілометри.", "answer": "51", "steps": []}
+{"id": "syn007312", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 38 км у метри.", "answer": "38000", "steps": []}
+{"id": "syn007314", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в міліметрах: 5 см 2 мм.", "answer": "52", "steps": []}
+{"id": "syn007315", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в сантиметрах: 30 дм 3 см.", "answer": "303", "steps": []}
+{"id": "syn007316", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в міліметрах: 44 см 6 мм.", "answer": "446", "steps": []}
+{"id": "syn007317", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в метрах: 19 км 779 м.", "answer": "19779", "steps": []}
+{"id": "syn007318", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в міліметрах: 18 см 5 мм.", "answer": "185", "steps": []}
+{"id": "syn007321", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 34000 мм у метри.", "answer": "34", "steps": []}
+{"id": "syn007322", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в сантиметрах: 15 дм 2 см.", "answer": "152", "steps": []}
+{"id": "syn007323", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в міліметрах: 51 см 7 мм.", "answer": "517", "steps": []}
+{"id": "syn007324", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в дециметрах: 32 м 5 дм.", "answer": "325", "steps": []}
+{"id": "syn007325", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 49 м у міліметри.", "answer": "49000", "steps": []}
+{"id": "syn007326", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 46 м у дециметри.", "answer": "460", "steps": []}
+{"id": "syn007327", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в міліметрах: 42 см 3 мм.", "answer": "423", "steps": []}
+{"id": "syn007329", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 520000 дм у кілометри.", "answer": "52", "steps": []}
+{"id": "syn007330", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в міліметрах: 59 см 4 мм.", "answer": "594", "steps": []}
+{"id": "syn007331", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в міліметрах: 51 см 9 мм.", "answer": "519", "steps": []}
+{"id": "syn007332", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в дециметрах: 38 м 6 дм.", "answer": "386", "steps": []}
+{"id": "syn007333", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 2300 см у метри.", "answer": "23", "steps": []}
+{"id": "syn007334", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 1700000 см у кілометри.", "answer": "17", "steps": []}
+{"id": "syn007337", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 45 м у дециметри.", "answer": "450", "steps": []}
+{"id": "syn007338", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в дециметрах: 19 м 6 дм.", "answer": "196", "steps": []}
+{"id": "syn007339", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 31 дм у міліметри.", "answer": "3100", "steps": []}
+{"id": "syn007340", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 24 дм у сантиметри.", "answer": "240", "steps": []}
+{"id": "syn007341", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 580 мм у сантиметри.", "answer": "58", "steps": []}
+{"id": "syn007342", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в дециметрах: 42 м 8 дм.", "answer": "428", "steps": []}
+{"id": "syn007343", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в міліметрах: 20 см 1 мм.", "answer": "201", "steps": []}
+{"id": "syn007345", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 33 км у сантиметри.", "answer": "3300000", "steps": []}
+{"id": "syn007346", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 1600 мм у дециметри.", "answer": "16", "steps": []}
+{"id": "syn007347", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 5100 см у метри.", "answer": "51", "steps": []}
+{"id": "syn007348", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в міліметрах: 55 см 3 мм.", "answer": "553", "steps": []}
+{"id": "syn007349", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 28000 мм у метри.", "answer": "28", "steps": []}
+{"id": "syn007350", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 220 см у дециметри.", "answer": "22", "steps": []}
+{"id": "syn007353", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 59 км у дециметри.", "answer": "590000", "steps": []}
+{"id": "syn007354", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 21 м у міліметри.", "answer": "21000", "steps": []}
+{"id": "syn007355", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в метрах: 28 км 722 м.", "answer": "28722", "steps": []}
+{"id": "syn007358", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 5900 см у метри.", "answer": "59", "steps": []}
+{"id": "syn007361", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в метрах: 14 км 956 м.", "answer": "14956", "steps": []}
+{"id": "syn007362", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в метрах: 9 км 123 м.", "answer": "9123", "steps": []}
+{"id": "syn007363", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в метрах: 16 км 689 м.", "answer": "16689", "steps": []}
+{"id": "syn007364", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в сантиметрах: 46 дм 5 см.", "answer": "465", "steps": []}
+{"id": "syn007365", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 7 км у метри.", "answer": "7000", "steps": []}
+{"id": "syn007366", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в дециметрах: 30 м 1 дм.", "answer": "301", "steps": []}
+{"id": "syn007367", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в міліметрах: 3 см 8 мм.", "answer": "38", "steps": []}
+{"id": "syn007369", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 7000 мм у метри.", "answer": "7", "steps": []}
+{"id": "syn007371", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 30 м у міліметри.", "answer": "30000", "steps": []}
+{"id": "syn007372", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 23 м у міліметри.", "answer": "23000", "steps": []}
+{"id": "syn007373", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в метрах: 39 км 32 м.", "answer": "39032", "steps": []}
+{"id": "syn007374", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в дециметрах: 15 м 5 дм.", "answer": "155", "steps": []}
+{"id": "syn007375", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 9 м у міліметри.", "answer": "9000", "steps": []}
+{"id": "syn007376", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в сантиметрах: 19 дм 9 см.", "answer": "199", "steps": []}
+{"id": "syn007377", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в сантиметрах: 59 дм 1 см.", "answer": "591", "steps": []}
+{"id": "syn007378", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в метрах: 14 км 851 м.", "answer": "14851", "steps": []}
+{"id": "syn007379", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 170 дм у метри.", "answer": "17", "steps": []}
+{"id": "syn007380", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в метрах: 17 км 952 м.", "answer": "17952", "steps": []}
+{"id": "syn007382", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 39 м у дециметри.", "answer": "390", "steps": []}
+{"id": "syn007383", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 3200 мм у дециметри.", "answer": "32", "steps": []}
+{"id": "syn007385", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 1900 см у метри.", "answer": "19", "steps": []}
+{"id": "syn007386", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в сантиметрах: 14 дм 6 см.", "answer": "146", "steps": []}
+{"id": "syn007387", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в сантиметрах: 16 дм 9 см.", "answer": "169", "steps": []}
+{"id": "syn007388", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 38 м у дециметри.", "answer": "380", "steps": []}
+{"id": "syn007389", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в сантиметрах: 24 дм 4 см.", "answer": "244", "steps": []}
+{"id": "syn007390", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в дециметрах: 36 м 4 дм.", "answer": "364", "steps": []}
+{"id": "syn007392", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в сантиметрах: 31 дм 4 см.", "answer": "314", "steps": []}
+{"id": "syn007393", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в дециметрах: 58 м 9 дм.", "answer": "589", "steps": []}
+{"id": "syn007394", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 30 см у дециметри.", "answer": "3", "steps": []}
+{"id": "syn007397", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в дециметрах: 25 м 2 дм.", "answer": "252", "steps": []}
+{"id": "syn007398", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в сантиметрах: 28 дм 1 см.", "answer": "281", "steps": []}
+{"id": "syn007399", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в сантиметрах: 31 дм 6 см.", "answer": "316", "steps": []}
+{"id": "syn007402", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 530000 дм у кілометри.", "answer": "53", "steps": []}
+{"id": "syn007405", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в дециметрах: 7 м 4 дм.", "answer": "74", "steps": []}
+{"id": "syn007406", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 150000 дм у кілометри.", "answer": "15", "steps": []}
+{"id": "syn007407", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в дециметрах: 25 м 4 дм.", "answer": "254", "steps": []}
+{"id": "syn007408", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в метрах: 48 км 746 м.", "answer": "48746", "steps": []}
+{"id": "syn007410", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в метрах: 16 км 675 м.", "answer": "16675", "steps": []}
+{"id": "syn007411", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 20 м у сантиметри.", "answer": "2000", "steps": []}
+{"id": "syn007412", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 8000 м у кілометри.", "answer": "8", "steps": []}
+{"id": "syn007413", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 15 см у міліметри.", "answer": "150", "steps": []}
+{"id": "syn007414", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 4200 мм у дециметри.", "answer": "42", "steps": []}
+{"id": "syn007416", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 410 см у дециметри.", "answer": "41", "steps": []}
+{"id": "syn007417", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 5400 мм у дециметри.", "answer": "54", "steps": []}
+{"id": "syn007418", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 15 км у метри.", "answer": "15000", "steps": []}
+{"id": "syn007421", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в сантиметрах: 39 дм 7 см.", "answer": "397", "steps": []}
+{"id": "syn007422", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в міліметрах: 33 см 8 мм.", "answer": "338", "steps": []}
+{"id": "syn007424", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 1900 мм у дециметри.", "answer": "19", "steps": []}
+{"id": "syn007425", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в метрах: 45 км 183 м.", "answer": "45183", "steps": []}
+{"id": "syn007427", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 270000 дм у кілометри.", "answer": "27", "steps": []}
+{"id": "syn007429", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в дециметрах: 9 м 8 дм.", "answer": "98", "steps": []}
+{"id": "syn007431", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 35 м у сантиметри.", "answer": "3500", "steps": []}
+{"id": "syn007432", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 180000 дм у кілометри.", "answer": "18", "steps": []}
+{"id": "syn007435", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 800000 см у кілометри.", "answer": "8", "steps": []}
+{"id": "syn007436", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в метрах: 48 км 235 м.", "answer": "48235", "steps": []}
+{"id": "syn007437", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в сантиметрах: 45 дм 7 см.", "answer": "457", "steps": []}
+{"id": "syn007438", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 520 см у дециметри.", "answer": "52", "steps": []}
+{"id": "syn007439", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 230 дм у метри.", "answer": "23", "steps": []}
+{"id": "syn007442", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в метрах: 14 км 113 м.", "answer": "14113", "steps": []}
+{"id": "syn007443", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в метрах: 28 км 645 м.", "answer": "28645", "steps": []}
+{"id": "syn007444", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в метрах: 22 км 277 м.", "answer": "22277", "steps": []}
+{"id": "syn007445", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 52 м у дециметри.", "answer": "520", "steps": []}
+{"id": "syn007447", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в сантиметрах: 38 дм 5 см.", "answer": "385", "steps": []}
+{"id": "syn007448", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 390 дм у метри.", "answer": "39", "steps": []}
+{"id": "syn007449", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в міліметрах: 11 см 7 мм.", "answer": "117", "steps": []}
+{"id": "syn007451", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в метрах: 4 км 632 м.", "answer": "4632", "steps": []}
+{"id": "syn007452", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в сантиметрах: 42 дм 4 см.", "answer": "424", "steps": []}
+{"id": "syn007453", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в метрах: 26 км 211 м.", "answer": "26211", "steps": []}
+{"id": "syn007454", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в дециметрах: 40 м 9 дм.", "answer": "409", "steps": []}
+{"id": "syn007456", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в метрах: 49 км 167 м.", "answer": "49167", "steps": []}
+{"id": "syn007457", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в сантиметрах: 54 дм 4 см.", "answer": "544", "steps": []}
+{"id": "syn007459", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в метрах: 17 км 744 м.", "answer": "17744", "steps": []}
+{"id": "syn007460", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 30 дм у сантиметри.", "answer": "300", "steps": []}
+{"id": "syn007461", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в сантиметрах: 51 дм 6 см.", "answer": "516", "steps": []}
+{"id": "syn007462", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 57 м у міліметри.", "answer": "57000", "steps": []}
+{"id": "syn007464", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в міліметрах: 32 см 6 мм.", "answer": "326", "steps": []}
+{"id": "syn007466", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в метрах: 57 км 783 м.", "answer": "57783", "steps": []}
+{"id": "syn007467", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в метрах: 20 км 582 м.", "answer": "20582", "steps": []}
+{"id": "syn007468", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в міліметрах: 59 см 6 мм.", "answer": "596", "steps": []}
+{"id": "syn007469", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 8 км у дециметри.", "answer": "80000", "steps": []}
+{"id": "syn007470", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 1100000 см у кілометри.", "answer": "11", "steps": []}
+{"id": "syn007471", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 4500 см у метри.", "answer": "45", "steps": []}
+{"id": "syn007472", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 3 км у метри.", "answer": "3000", "steps": []}
+{"id": "syn007474", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в міліметрах: 37 см 5 мм.", "answer": "375", "steps": []}
+{"id": "syn007477", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 32000 м у кілометри.", "answer": "32", "steps": []}
+{"id": "syn007478", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в міліметрах: 58 см 1 мм.", "answer": "581", "steps": []}
+{"id": "syn007480", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в міліметрах: 47 см 8 мм.", "answer": "478", "steps": []}
+{"id": "syn007481", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 120 см у дециметри.", "answer": "12", "steps": []}
+{"id": "syn007483", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в міліметрах: 24 см 4 мм.", "answer": "244", "steps": []}
+{"id": "syn007486", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в міліметрах: 5 см 6 мм.", "answer": "56", "steps": []}
+{"id": "syn007488", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 400000 см у кілометри.", "answer": "4", "steps": []}
+{"id": "syn007490", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 16000 м у кілометри.", "answer": "16", "steps": []}
+{"id": "syn007492", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в метрах: 23 км 740 м.", "answer": "23740", "steps": []}
+{"id": "syn007493", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 57 км у метри.", "answer": "57000", "steps": []}
+{"id": "syn007494", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в міліметрах: 28 см 6 мм.", "answer": "286", "steps": []}
+{"id": "syn007497", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 54 дм у міліметри.", "answer": "5400", "steps": []}
+{"id": "syn007498", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Переведи 43 км у сантиметри.", "answer": "4300000", "steps": []}
+{"id": "syn007499", "skill": "U-LEN", "skill_title": "Одиниці довжини: від міліметра до кілометра", "statement": "Запиши в дециметрах: 37 м 1 дм.", "answer": "371", "steps": []}
+{"id": "syn007800", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в секундах: 60 хв 56 с.", "answer": "3656", "steps": []}
+{"id": "syn007802", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в секундах: 48 хв 48 с.", "answer": "2928", "steps": []}
+{"id": "syn007803", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в хвилинах: 8 год 16 хв.", "answer": "496", "steps": []}
+{"id": "syn007804", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Переведи 2160000 с у доби.", "answer": "25", "steps": []}
+{"id": "syn007805", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в секундах: 7 хв 33 с.", "answer": "453", "steps": []}
+{"id": "syn007807", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в секундах: 56 хв 15 с.", "answer": "3375", "steps": []}
+{"id": "syn007808", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Переведи 9 доби у секунди.", "answer": "777600", "steps": []}
+{"id": "syn007809", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в хвилинах: 27 год 44 хв.", "answer": "1664", "steps": []}
+{"id": "syn007811", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в секундах: 59 хв 38 с.", "answer": "3578", "steps": []}
+{"id": "syn007812", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Переведи 16 доби у години.", "answer": "384", "steps": []}
+{"id": "syn007813", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Переведи 576 год у доби.", "answer": "24", "steps": []}
+{"id": "syn007814", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в секундах: 18 хв 30 с.", "answer": "1110", "steps": []}
+{"id": "syn007816", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в секундах: 45 хв 3 с.", "answer": "2703", "steps": []}
+{"id": "syn007817", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Переведи 39 доби у секунди.", "answer": "3369600", "steps": []}
+{"id": "syn007818", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Переведи 60 год у секунди.", "answer": "216000", "steps": []}
+{"id": "syn007819", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в годинах: 2 доби 16 год.", "answer": "64", "steps": []}
+{"id": "syn007822", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в хвилинах: 26 год 37 хв.", "answer": "1597", "steps": []}
+{"id": "syn007826", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в годинах: 10 доби 18 год.", "answer": "258", "steps": []}
+{"id": "syn007829", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в годинах: 30 доби 13 год.", "answer": "733", "steps": []}
+{"id": "syn007831", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Переведи 28 доби у хвилини.", "answer": "40320", "steps": []}
+{"id": "syn007834", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в хвилинах: 57 год 15 хв.", "answer": "3435", "steps": []}
+{"id": "syn007835", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в секундах: 10 хв 39 с.", "answer": "639", "steps": []}
+{"id": "syn007836", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Переведи 49 год у секунди.", "answer": "176400", "steps": []}
+{"id": "syn007839", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Переведи 51 год у хвилини.", "answer": "3060", "steps": []}
+{"id": "syn007840", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Переведи 19 доби у хвилини.", "answer": "27360", "steps": []}
+{"id": "syn007841", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в хвилинах: 34 год 4 хв.", "answer": "2044", "steps": []}
+{"id": "syn007842", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в хвилинах: 30 год 54 хв.", "answer": "1854", "steps": []}
+{"id": "syn007844", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в секундах: 10 хв 31 с.", "answer": "631", "steps": []}
+{"id": "syn007845", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в хвилинах: 35 год 17 хв.", "answer": "2117", "steps": []}
+{"id": "syn007850", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в секундах: 15 хв 27 с.", "answer": "927", "steps": []}
+{"id": "syn007851", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в хвилинах: 51 год 2 хв.", "answer": "3062", "steps": []}
+{"id": "syn007852", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в хвилинах: 18 год 24 хв.", "answer": "1104", "steps": []}
+{"id": "syn007853", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в секундах: 43 хв 15 с.", "answer": "2595", "steps": []}
+{"id": "syn007859", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в хвилинах: 39 год 43 хв.", "answer": "2383", "steps": []}
+{"id": "syn007861", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Переведи 83520 хв у доби.", "answer": "58", "steps": []}
+{"id": "syn007863", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Переведи 24 год у хвилини.", "answer": "1440", "steps": []}
+{"id": "syn007864", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в хвилинах: 16 год 10 хв.", "answer": "970", "steps": []}
+{"id": "syn007867", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Переведи 172800 с у доби.", "answer": "2", "steps": []}
+{"id": "syn007869", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в годинах: 39 доби 6 год.", "answer": "942", "steps": []}
+{"id": "syn007871", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в годинах: 7 доби 9 год.", "answer": "177", "steps": []}
+{"id": "syn007872", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в хвилинах: 23 год 22 хв.", "answer": "1402", "steps": []}
+{"id": "syn007874", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в годинах: 21 доби 15 год.", "answer": "519", "steps": []}
+{"id": "syn007877", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в секундах: 6 хв 44 с.", "answer": "404", "steps": []}
+{"id": "syn007882", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в хвилинах: 36 год 3 хв.", "answer": "2163", "steps": []}
+{"id": "syn007885", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в хвилинах: 48 год 6 хв.", "answer": "2886", "steps": []}
+{"id": "syn007886", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в секундах: 15 хв 5 с.", "answer": "905", "steps": []}
+{"id": "syn007889", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Переведи 43 доби у хвилини.", "answer": "61920", "steps": []}
+{"id": "syn007892", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в хвилинах: 59 год 9 хв.", "answer": "3549", "steps": []}
+{"id": "syn007893", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Переведи 48 хв у секунди.", "answer": "2880", "steps": []}
+{"id": "syn007894", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в годинах: 46 доби 14 год.", "answer": "1118", "steps": []}
+{"id": "syn007895", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Переведи 43 год у секунди.", "answer": "154800", "steps": []}
+{"id": "syn007896", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в годинах: 11 доби 3 год.", "answer": "267", "steps": []}
+{"id": "syn007897", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Переведи 27360 хв у доби.", "answer": "19", "steps": []}
+{"id": "syn007898", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в годинах: 53 доби 23 год.", "answer": "1295", "steps": []}
+{"id": "syn007899", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в секундах: 36 хв 14 с.", "answer": "2174", "steps": []}
+{"id": "syn007905", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в секундах: 34 хв 8 с.", "answer": "2048", "steps": []}
+{"id": "syn007906", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в секундах: 36 хв 54 с.", "answer": "2214", "steps": []}
+{"id": "syn007907", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Переведи 22 доби у години.", "answer": "528", "steps": []}
+{"id": "syn007908", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Переведи 3240 с у хвилини.", "answer": "54", "steps": []}
+{"id": "syn007909", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в годинах: 42 доби 1 год.", "answer": "1009", "steps": []}
+{"id": "syn007910", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в хвилинах: 49 год 4 хв.", "answer": "2944", "steps": []}
+{"id": "syn007912", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Переведи 14 доби у хвилини.", "answer": "20160", "steps": []}
+{"id": "syn007914", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Переведи 43200 хв у доби.", "answer": "30", "steps": []}
+{"id": "syn007915", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в хвилинах: 29 год 51 хв.", "answer": "1791", "steps": []}
+{"id": "syn007916", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в хвилинах: 34 год 33 хв.", "answer": "2073", "steps": []}
+{"id": "syn007917", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в хвилинах: 14 год 16 хв.", "answer": "856", "steps": []}
+{"id": "syn007918", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в секундах: 59 хв 7 с.", "answer": "3547", "steps": []}
+{"id": "syn007923", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в секундах: 27 хв 6 с.", "answer": "1626", "steps": []}
+{"id": "syn007924", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Переведи 720 с у хвилини.", "answer": "12", "steps": []}
+{"id": "syn007925", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Переведи 34 хв у секунди.", "answer": "2040", "steps": []}
+{"id": "syn007928", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Переведи 20160 хв у доби.", "answer": "14", "steps": []}
+{"id": "syn007929", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в секундах: 55 хв 20 с.", "answer": "3320", "steps": []}
+{"id": "syn007931", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Переведи 8 хв у секунди.", "answer": "480", "steps": []}
+{"id": "syn007932", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в хвилинах: 14 год 49 хв.", "answer": "889", "steps": []}
+{"id": "syn007933", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Переведи 22 доби у хвилини.", "answer": "31680", "steps": []}
+{"id": "syn007934", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в годинах: 4 доби 11 год.", "answer": "107", "steps": []}
+{"id": "syn007935", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в секундах: 19 хв 5 с.", "answer": "1145", "steps": []}
+{"id": "syn007936", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в секундах: 43 хв 31 с.", "answer": "2611", "steps": []}
+{"id": "syn007937", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Переведи 360 хв у години.", "answer": "6", "steps": []}
+{"id": "syn007938", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в секундах: 5 хв 58 с.", "answer": "358", "steps": []}
+{"id": "syn007939", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в годинах: 30 доби 5 год.", "answer": "725", "steps": []}
+{"id": "syn007940", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в годинах: 52 доби 9 год.", "answer": "1257", "steps": []}
+{"id": "syn007941", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в хвилинах: 54 год 11 хв.", "answer": "3251", "steps": []}
+{"id": "syn007942", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Переведи 23 доби у години.", "answer": "552", "steps": []}
+{"id": "syn007943", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в годинах: 37 доби 22 год.", "answer": "910", "steps": []}
+{"id": "syn007944", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Переведи 1987200 с у доби.", "answer": "23", "steps": []}
+{"id": "syn007945", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в секундах: 27 хв 11 с.", "answer": "1631", "steps": []}
+{"id": "syn007947", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в хвилинах: 10 год 56 хв.", "answer": "656", "steps": []}
+{"id": "syn007949", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в секундах: 9 хв 42 с.", "answer": "582", "steps": []}
+{"id": "syn007950", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в годинах: 29 доби 23 год.", "answer": "719", "steps": []}
+{"id": "syn007952", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Переведи 36000 хв у доби.", "answer": "25", "steps": []}
+{"id": "syn007953", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в секундах: 49 хв 3 с.", "answer": "2943", "steps": []}
+{"id": "syn007954", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в годинах: 3 доби 22 год.", "answer": "94", "steps": []}
+{"id": "syn007956", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Переведи 59 доби у години.", "answer": "1416", "steps": []}
+{"id": "syn007957", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в секундах: 35 хв 53 с.", "answer": "2153", "steps": []}
+{"id": "syn007959", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в годинах: 49 доби 8 год.", "answer": "1184", "steps": []}
+{"id": "syn007960", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Переведи 96 год у доби.", "answer": "4", "steps": []}
+{"id": "syn007961", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в хвилинах: 39 год 10 хв.", "answer": "2350", "steps": []}
+{"id": "syn007963", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Переведи 5184000 с у доби.", "answer": "60", "steps": []}
+{"id": "syn007964", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Переведи 1320 год у доби.", "answer": "55", "steps": []}
+{"id": "syn007965", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Переведи 13 доби у години.", "answer": "312", "steps": []}
+{"id": "syn007967", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в хвилинах: 2 год 34 хв.", "answer": "154", "steps": []}
+{"id": "syn007968", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в хвилинах: 34 год 20 хв.", "answer": "2060", "steps": []}
+{"id": "syn007970", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в годинах: 20 доби 22 год.", "answer": "502", "steps": []}
+{"id": "syn007972", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Переведи 46 доби у секунди.", "answer": "3974400", "steps": []}
+{"id": "syn007973", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Переведи 7 год у секунди.", "answer": "25200", "steps": []}
+{"id": "syn007974", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в годинах: 56 доби 11 год.", "answer": "1355", "steps": []}
+{"id": "syn007975", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Переведи 17 год у хвилини.", "answer": "1020", "steps": []}
+{"id": "syn007976", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Переведи 23 доби у секунди.", "answer": "1987200", "steps": []}
+{"id": "syn007979", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в хвилинах: 4 год 4 хв.", "answer": "244", "steps": []}
+{"id": "syn007980", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в хвилинах: 8 год 29 хв.", "answer": "509", "steps": []}
+{"id": "syn007981", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Переведи 29 год у хвилини.", "answer": "1740", "steps": []}
+{"id": "syn007982", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Переведи 58 доби у хвилини.", "answer": "83520", "steps": []}
+{"id": "syn007983", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в годинах: 26 доби 2 год.", "answer": "626", "steps": []}
+{"id": "syn007988", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в хвилинах: 43 год 42 хв.", "answer": "2622", "steps": []}
+{"id": "syn007989", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в хвилинах: 8 год 53 хв.", "answer": "533", "steps": []}
+{"id": "syn007990", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в секундах: 19 хв 4 с.", "answer": "1144", "steps": []}
+{"id": "syn007991", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в годинах: 38 доби 20 год.", "answer": "932", "steps": []}
+{"id": "syn007993", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в годинах: 53 доби 22 год.", "answer": "1294", "steps": []}
+{"id": "syn007994", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Переведи 172800 с у години.", "answer": "48", "steps": []}
+{"id": "syn007995", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Переведи 1176 год у доби.", "answer": "49", "steps": []}
+{"id": "syn007996", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в хвилинах: 51 год 5 хв.", "answer": "3065", "steps": []}
+{"id": "syn007999", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в годинах: 2 доби 21 год.", "answer": "69", "steps": []}
+{"id": "syn008000", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в секундах: 19 хв 34 с.", "answer": "1174", "steps": []}
+{"id": "syn008001", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Переведи 11 доби у години.", "answer": "264", "steps": []}
+{"id": "syn008002", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в секундах: 28 хв 31 с.", "answer": "1711", "steps": []}
+{"id": "syn008003", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в секундах: 11 хв 56 с.", "answer": "716", "steps": []}
+{"id": "syn008005", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в хвилинах: 30 год 31 хв.", "answer": "1831", "steps": []}
+{"id": "syn008006", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Переведи 73440 хв у доби.", "answer": "51", "steps": []}
+{"id": "syn008007", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Переведи 14400 хв у доби.", "answer": "10", "steps": []}
+{"id": "syn008010", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в хвилинах: 24 год 8 хв.", "answer": "1448", "steps": []}
+{"id": "syn008014", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в секундах: 16 хв 36 с.", "answer": "996", "steps": []}
+{"id": "syn008017", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в хвилинах: 46 год 28 хв.", "answer": "2788", "steps": []}
+{"id": "syn008018", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Переведи 360 с у хвилини.", "answer": "6", "steps": []}
+{"id": "syn008019", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в годинах: 28 доби 17 год.", "answer": "689", "steps": []}
+{"id": "syn008020", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в годинах: 35 доби 11 год.", "answer": "851", "steps": []}
+{"id": "syn008022", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Переведи 22 доби у секунди.", "answer": "1900800", "steps": []}
+{"id": "syn008023", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Переведи 180 с у хвилини.", "answer": "3", "steps": []}
+{"id": "syn008024", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в секундах: 39 хв 43 с.", "answer": "2383", "steps": []}
+{"id": "syn008026", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в годинах: 43 доби 6 год.", "answer": "1038", "steps": []}
+{"id": "syn008027", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Переведи 8 доби у хвилини.", "answer": "11520", "steps": []}
+{"id": "syn008029", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Переведи 42 доби у секунди.", "answer": "3628800", "steps": []}
+{"id": "syn008030", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Переведи 18720 хв у доби.", "answer": "13", "steps": []}
+{"id": "syn008035", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в секундах: 9 хв 59 с.", "answer": "599", "steps": []}
+{"id": "syn008036", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Переведи 58 год у секунди.", "answer": "208800", "steps": []}
+{"id": "syn008037", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в секундах: 16 хв 42 с.", "answer": "1002", "steps": []}
+{"id": "syn008039", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в годинах: 5 доби 2 год.", "answer": "122", "steps": []}
+{"id": "syn008040", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Переведи 3628800 с у доби.", "answer": "42", "steps": []}
+{"id": "syn008041", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в хвилинах: 34 год 29 хв.", "answer": "2069", "steps": []}
+{"id": "syn008042", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в хвилинах: 37 год 29 хв.", "answer": "2249", "steps": []}
+{"id": "syn008043", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в хвилинах: 26 год 9 хв.", "answer": "1569", "steps": []}
+{"id": "syn008044", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Переведи 24 год у секунди.", "answer": "86400", "steps": []}
+{"id": "syn008048", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в хвилинах: 16 год 12 хв.", "answer": "972", "steps": []}
+{"id": "syn008049", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Переведи 2 доби у години.", "answer": "48", "steps": []}
+{"id": "syn008050", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в хвилинах: 31 год 16 хв.", "answer": "1876", "steps": []}
+{"id": "syn008051", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в хвилинах: 40 год 4 хв.", "answer": "2404", "steps": []}
+{"id": "syn008052", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в хвилинах: 55 год 14 хв.", "answer": "3314", "steps": []}
+{"id": "syn008053", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в хвилинах: 16 год 40 хв.", "answer": "1000", "steps": []}
+{"id": "syn008056", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Переведи 50 доби у секунди.", "answer": "4320000", "steps": []}
+{"id": "syn008057", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в хвилинах: 30 год 41 хв.", "answer": "1841", "steps": []}
+{"id": "syn008058", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в секундах: 37 хв 17 с.", "answer": "2237", "steps": []}
+{"id": "syn008059", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в секундах: 11 хв 33 с.", "answer": "693", "steps": []}
+{"id": "syn008060", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в годинах: 40 доби 5 год.", "answer": "965", "steps": []}
+{"id": "syn008061", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в хвилинах: 44 год 59 хв.", "answer": "2699", "steps": []}
+{"id": "syn008063", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в годинах: 51 доби 15 год.", "answer": "1239", "steps": []}
+{"id": "syn008064", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в секундах: 34 хв 10 с.", "answer": "2050", "steps": []}
+{"id": "syn008065", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в секундах: 3 хв 18 с.", "answer": "198", "steps": []}
+{"id": "syn008066", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в секундах: 8 хв 17 с.", "answer": "497", "steps": []}
+{"id": "syn008067", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в хвилинах: 41 год 56 хв.", "answer": "2516", "steps": []}
+{"id": "syn008068", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в секундах: 41 хв 7 с.", "answer": "2467", "steps": []}
+{"id": "syn008069", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Переведи 16 доби у секунди.", "answer": "1382400", "steps": []}
+{"id": "syn008070", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в годинах: 13 доби 21 год.", "answer": "333", "steps": []}
+{"id": "syn008071", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в хвилинах: 48 год 32 хв.", "answer": "2912", "steps": []}
+{"id": "syn008072", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в годинах: 4 доби 12 год.", "answer": "108", "steps": []}
+{"id": "syn008073", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в годинах: 48 доби 14 год.", "answer": "1166", "steps": []}
+{"id": "syn008075", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Переведи 7 хв у секунди.", "answer": "420", "steps": []}
+{"id": "syn008076", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в секундах: 2 хв 5 с.", "answer": "125", "steps": []}
+{"id": "syn008077", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Переведи 4406400 с у доби.", "answer": "51", "steps": []}
+{"id": "syn008078", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в секундах: 33 хв 18 с.", "answer": "1998", "steps": []}
+{"id": "syn008079", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в годинах: 16 доби 5 год.", "answer": "389", "steps": []}
+{"id": "syn008081", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в хвилинах: 51 год 27 хв.", "answer": "3087", "steps": []}
+{"id": "syn008083", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в хвилинах: 36 год 19 хв.", "answer": "2179", "steps": []}
+{"id": "syn008084", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в секундах: 3 хв 40 с.", "answer": "220", "steps": []}
+{"id": "syn008085", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в годинах: 55 доби 17 год.", "answer": "1337", "steps": []}
+{"id": "syn008088", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Переведи 57 доби у секунди.", "answer": "4924800", "steps": []}
+{"id": "syn008089", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Переведи 360 год у доби.", "answer": "15", "steps": []}
+{"id": "syn008090", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в секундах: 42 хв 51 с.", "answer": "2571", "steps": []}
+{"id": "syn008091", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в секундах: 57 хв 27 с.", "answer": "3447", "steps": []}
+{"id": "syn008092", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Переведи 100800 с у години.", "answer": "28", "steps": []}
+{"id": "syn008093", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Переведи 57600 хв у доби.", "answer": "40", "steps": []}
+{"id": "syn008094", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в хвилинах: 16 год 59 хв.", "answer": "1019", "steps": []}
+{"id": "syn008096", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Переведи 32 год у секунди.", "answer": "115200", "steps": []}
+{"id": "syn008097", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Запиши в секундах: 38 хв 37 с.", "answer": "2317", "steps": []}
+{"id": "syn008098", "skill": "U-TIME", "skill_title": "Одиниці часу: секунда, хвилина, година, доба", "statement": "Переведи 56160 хв у доби.", "answer": "39", "steps": []}

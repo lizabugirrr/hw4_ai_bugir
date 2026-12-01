@@ -290,6 +290,23 @@ Run only the setup cells and this cell (≈ 50 min on A100)."""),
 display(acc_table(['q4_sft_mamay_pot', 'q4_sft_mamay_pot_v2']))
 per_skill(['q4_sft_mamay_pot', 'q4_sft_mamay_pot_v2']).head(8)"""),
 
+    (M, """## 2c · v3: four more learned mistakes (N-ROUND, P-PCT, U-LEN, U-TIME)
+**Error analysis on my synthetic problems** (60 + ~250 per skill, never test): `round()` in Python rounds x.5 to the even
+neighbour (387745 → 387740 instead of 387750); "80% of the route is 260 km" answered by multiplying; 1 km = 100000 dm;
+1 day = 24 minutes. Same fix as in 2b: new teacher data for these skills (Qwen3-4B, laptop) where only the *teacher* sees
+a short reference note (`pot0t`: units, the percent rule, how `round()` behaves) and rounding programs that call
+`round(` are rejected; the student keeps the plain `pot0` prompt. These rows replace the four skills (and F-REDUCE, as in
+2b) in the earlier data. Afterwards the three models are compared per skill on the synthetic sets.
+
+Upload first: `data_qwen_fix4_train/sft.jsonl`, `data_qwen_fix4_synth/sft.jsonl` into `MyDrive/hw4/runs/`."""),
+    (C, """stage(
+    '!python -m hw4.sft --model mamay --data {R}/data_qwen8b_pot_train/sft.jsonl {R}/data_qwen8b_pot_synth/sft.jsonl --override {R}/data_qwen_freduce_train/sft.jsonl {R}/data_qwen_freduce_synth/sft.jsonl {R}/data_qwen_fix4_train/sft.jsonl {R}/data_qwen_fix4_synth/sft.jsonl --name sft_mamay_pot_v3',
+    '!python -m hw4.merge --run sft_mamay_pot_v3 --unless-exists {R}/gguf/sft_mamay_pot_v3-Q4_K_M.gguf',
+    '!python -m hw4.export_gguf --merged {W}/sft_mamay_pot_v3 --out {R}/gguf/sft_mamay_pot_v3-Q4_K_M.gguf',
+    'python -m hw4.serve --gguf {R}/gguf/sft_mamay_pot_v3-Q4_K_M.gguf -- python -m hw4.infer --backend llamacpp --model sft_mamay_pot_v3 --strategy pot0 --fallback cot --splits val test {R}/data_synth_eval/eval60.jsonl {R}/data_synth_eval/close4.jsonl --name q4_sft_mamay_pot_v3',
+)
+display(acc_table(['q4_sft_mamay_pot', 'q4_sft_mamay_pot_v2', 'q4_sft_mamay_pot_v3']))"""),
+
     (M, """## 4 · The same recipe on Gemma-3-4B-it
 Same data, same hyper-parameters — shows whether the Ukrainian continued pre-training of MamayLM still matters after
 fine-tuning."""),

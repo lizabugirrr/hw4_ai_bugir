@@ -1,0 +1,13 @@
+{
+ "problems": 966,
+ "kept": 959,
+ "solved": 0.9927536231884058,
+ "teacher_pass_rate": 0.9147688060731538,
+ "minutes": 42.6,
+ "per_skill_solved": {
+  "N-ROUND": 1.0,
+  "P-PCT": 0.973,
+  "U-LEN": 1.0,
+  "U-TIME": 1.0
+ }
+}

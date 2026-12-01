@@ -49,6 +49,17 @@ FRACTION_TIP2 = ("Не створюй Fraction для дробу з умови: 
 # pot0h3: hand-written demo of the code format for the gcd question (fraction 21/49 occurs in no data file)
 GCD_DEMO = ("На яке найбільше число можна скоротити дріб 21/49?", "```python\nimport math\nanswer = math.gcd(21, 49)\n```")
 
+# pot0t: facts shown ONLY to the teacher (Qwen3) when it writes training programs for skills where the fine-tuned
+# student made systematic mistakes on my synthetic problems; the student is trained on the plain pot0 prompt
+TEACHER_TIPS = {
+    "F-REDUCE": FRACTION_TIP,
+    "N-ROUND": ("Пам'ятай: round() у Python округлює x.5 до парного (round(2.5) == 2), а в школі 5 округлюють угору. "
+                "Не використовуй round(): для округлення до 10**k пиши math.floor(Fraction(n, 10**k) + Fraction(1, 2)) * 10**k."),
+    "P-PCT": "Пам'ятай: якщо p% числа дорівнює a, то все число дорівнює a * 100 / p.",
+    "U-LEN": "Довідка: 1 км = 1000 м = 10000 дм = 100000 см = 1000000 мм; 1 м = 10 дм = 100 см = 1000 мм; 1 дм = 10 см; 1 см = 10 мм.",
+    "U-TIME": "Довідка: 1 доба = 24 год = 1440 хв = 86400 с; 1 год = 60 хв = 3600 с; 1 хв = 60 с; 1 тиждень = 7 діб.",
+}
+
 # hand-written demonstrations of the *format* of a code answer (generic problems, not from the data)
 POT_SHOTS = [
     ("Обчисли: 12,5 - 3,75", "```python\nfrom fractions import Fraction\nanswer = Fraction('12.5') - Fraction('3.75')\n```"),
@@ -113,6 +124,8 @@ def build(strategy: str, row, pool: pd.DataFrame | None = None, k: int = 3, seed
         turns = [{"role": "user", "content": TEMPLATES["pot"].format(skill_title=row["skill_title"], statement=GCD_DEMO[0])},
                  {"role": "assistant", "content": GCD_DEMO[1]}]
         user += "\n" + FRACTION_TIP
+    if strategy == "pot0t" and row["skill"] in TEACHER_TIPS:
+        user += "\n" + TEACHER_TIPS[row["skill"]]
     if strategy in ("pot0h", "pot0h2") and row["skill"] == "F-REDUCE":  # the only skill asking for gcd of a/b
         user += "\n" + (FRACTION_TIP if strategy == "pot0h" else FRACTION_TIP2)
     msgs = turns + [{"role": "user", "content": user}]
@@ -120,4 +133,4 @@ def build(strategy: str, row, pool: pd.DataFrame | None = None, k: int = 3, seed
     return msgs
 
 
-STRATEGIES = ["zeroshot", "cot", "fewshot", "plan", "pot", "pot0", "pot0h", "pot0h2", "pot0h3", "potfs"]
+STRATEGIES = ["zeroshot", "cot", "fewshot", "plan", "pot", "pot0", "pot0h", "pot0h2", "pot0h3", "pot0t", "potfs"]
