@@ -1,0 +1,26 @@
+{
+ "model": "mamay",
+ "data": [
+  "/content/drive/MyDrive/hw4/runs/data_qwen8b_pot_train/sft.jsonl",
+  "/content/drive/MyDrive/hw4/runs/data_qwen8b_pot_synth/sft.jsonl"
+ ],
+ "name": "sft_mamay_pot_v3",
+ "max_per_skill": null,
+ "epochs": 2,
+ "lr": 0.0001,
+ "rank": 16,
+ "bs": 4,
+ "grad_accum": 4,
+ "max_length": 1024,
+ "no_merge": false,
+ "backend": "peft",
+ "seed": 0,
+ "override": [
+  "/content/drive/MyDrive/hw4/runs/data_qwen_freduce_train/sft.jsonl",
+  "/content/drive/MyDrive/hw4/runs/data_qwen_freduce_synth/sft.jsonl",
+  "/content/drive/MyDrive/hw4/runs/data_qwen_fix4_train/sft.jsonl",
+  "/content/drive/MyDrive/hw4/runs/data_qwen_fix4_synth/sft.jsonl"
+ ],
+ "base_dir": "/root/.cache/huggingface/hub/models--INSAIT-Institute--MamayLM-Gemma-3-4B-IT-v1.0/snapshots/d412311be458242624cf1206c0679fa2fd0defdb",
+ "n_train": 5769
+}

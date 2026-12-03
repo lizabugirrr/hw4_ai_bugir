@@ -45,6 +45,7 @@ def main():
     ap.add_argument("--model", required=True)
     ap.add_argument("--synth", default=None, help="synthetic problems jsonl (hw4.synth)")
     ap.add_argument("--synth-per-skill", type=int, default=60)
+    ap.add_argument("--skills", nargs="+", default=None, help="only train RL on these skills")
     ap.add_argument("--name", required=True)
     ap.add_argument("--max-steps", type=int, default=300)
     ap.add_argument("--lr", type=float, default=1e-5)
@@ -64,6 +65,8 @@ def main():
     if a.synth:
         syn = load_problems(a.synth).sample(frac=1, random_state=a.seed).groupby("skill").head(a.synth_per_skill)
         df = pd.concat([df, syn], ignore_index=True)
+    if a.skills:
+        df = df[df["skill"].isin(a.skills)]
     df = df.sample(frac=1, random_state=a.seed)
     ds = Dataset.from_list([{"prompt": build("pot0", r), "answer": r["answer"], "statement": r["statement"]}
                             for _, r in df.iterrows()])

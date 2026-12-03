@@ -1,0 +1,56 @@
+{
+ "runs": [
+  {
+   "label": "mamay",
+   "run": "q8_sft_mamay_pot_v3_sc5",
+   "weight": 1.0
+  },
+  {
+   "label": "gemma",
+   "run": "q8_sft_gemma_pot_v3_sc5",
+   "weight": 1.0
+  }
+ ],
+ "val_agree": 1.0,
+ "val_disagreements": 0,
+ "val_disagree_by_skill": {},
+ "val_acc": 1.0,
+ "val_n": 458,
+ "val_none": 0,
+ "per_skill": {
+  "AVG": 1.0,
+  "D-ADD": 1.0,
+  "D-MUL10": 1.0,
+  "D-SUB": 1.0,
+  "EQ-ADD-SUB": 1.0,
+  "EQ-MUL": 1.0,
+  "F-MIXED": 1.0,
+  "F-REDUCE": 1.0,
+  "G-AREA": 1.0,
+  "G-PERIM": 1.0,
+  "G-VOL": 1.0,
+  "MOTION": 1.0,
+  "N-ADD-MULTI": 1.0,
+  "N-DIV-MULTI": 1.0,
+  "N-DIVREM": 1.0,
+  "N-DIVTEST": 1.0,
+  "N-GCD": 1.0,
+  "N-LCM": 1.0,
+  "N-MUL-MULTI": 1.0,
+  "N-ORDER": 1.0,
+  "N-POWER": 1.0,
+  "N-ROUND": 1.0,
+  "N-SUB-MULTI": 1.0,
+  "P-PCT": 1.0,
+  "U-LEN": 1.0,
+  "U-MASS": 1.0,
+  "U-TIME": 1.0,
+  "WORD-1": 1.0,
+  "WORD-2": 1.0
+ },
+ "test_agree": 0.9994,
+ "test_disagreements": 2,
+ "test_disagree_by_skill": {
+  "P-PCT": 2
+ }
+}

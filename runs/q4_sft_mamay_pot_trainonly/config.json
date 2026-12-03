@@ -1,0 +1,27 @@
+{
+ "model": "sft_mamay_pot_trainonly",
+ "strategy": "pot0",
+ "splits": [
+  "val"
+ ],
+ "name": "q4_sft_mamay_pot_trainonly",
+ "n": 1,
+ "temperature": 0.0,
+ "greedy_first": false,
+ "pot_retries": 3,
+ "k": 3,
+ "max_tokens": 1024,
+ "max_model_len": 4096,
+ "dtype": "auto",
+ "tp": 0,
+ "lora": null,
+ "max_lora_rank": 64,
+ "fallback": "cot",
+ "limit": null,
+ "save_all": false,
+ "backend": "llamacpp",
+ "server": "http://127.0.0.1:8099",
+ "workers": 32,
+ "seed": 0,
+ "out": null
+}

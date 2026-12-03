@@ -4,3 +4,4 @@ mamay_potfs.csv,mamay_potfs,0.9803,0.96722,2026-11-30
 local_sft_mamay_pot.csv,local_sft_mamay_pot,0.9956,0.98689,2026-11-30
 local_sft_mamay_pot0h.csv,local_sft_mamay_pot0h,1.0,0.99625,2026-11-30
 routed_sft_mamay.csv,routed_sft_mamay,1.0,0.99719,2026-12-01
+q8_sft_mamay_pot_v3_sc5.csv,q8_sft_mamay_pot_v3_sc5,1.0,1.00000,2026-12-03

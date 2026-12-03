@@ -134,7 +134,7 @@ def run(cmd):
     m = re.search(r'--(?:name|run) (\\S+)', cmd) or re.search(r'-m (\\S+)', cmd)
     tag = m.group(1) if m else 'step'
     if 'hw4.merge' in cmd or 'hw4.export_gguf' in cmd:   # own log files: do not overwrite the training log
-        tag = ('merge_' if 'hw4.merge' in cmd else 'gguf_') + (re.search(r'--run (\\S+)', cmd) or re.search(r'/([^/ ]+)-Q4', cmd)).group(1)
+        tag = ('merge_' if 'hw4.merge' in cmd else 'gguf_') + re.search(r'--(?:run|merged) (?:\\S+/)?([^/ ]+)', cmd).group(1)
     print(f'▶ {tag}', flush=True); t0 = time.time()
     with open(f'{LOGS}/{tag}.log', 'w') as f:
         p = subprocess.Popen(cmd, shell=True, cwd='/content', env=env, text=True,
@@ -290,33 +290,35 @@ Run only the setup cells and this cell (≈ 50 min on A100)."""),
 display(acc_table(['q4_sft_mamay_pot', 'q4_sft_mamay_pot_v2']))
 per_skill(['q4_sft_mamay_pot', 'q4_sft_mamay_pot_v2']).head(8)"""),
 
-    (M, """## 2c · v3: four more learned mistakes (N-ROUND, P-PCT, U-LEN, U-TIME)
+    (M, """## 2c · v3: four more learned mistakes (N-ROUND, P-PCT, U-LEN, U-TIME) + Q8_0 + greedy-first SC5
 **Error analysis on my synthetic problems** (60 + ~250 per skill, never test): `round()` in Python rounds x.5 to the even
 neighbour (387745 → 387740 instead of 387750); "80% of the route is 260 km" answered by multiplying; 1 km = 100000 dm;
 1 day = 24 minutes. Same fix as in 2b: new teacher data for these skills (Qwen3-4B, laptop) where only the *teacher* sees
 a short reference note (`pot0t`: units, the percent rule, how `round()` behaves) and rounding programs that call
 `round(` are rejected; the student keeps the plain `pot0` prompt. These rows replace the four skills (and F-REDUCE, as in
-2b) in the earlier data. Afterwards the three models are compared per skill on the synthetic sets.
+2b) in the earlier data.
+
+To eliminate Q4_K_M quantization noise and single-sample slips, v3 is exported in `Q8_0` and evaluated with greedy-first
+self-consistency (`--n 5 --temperature 0.4 --greedy-first`) and `--pot-retries 3` before CoT fallback.
 
 Upload first: `data_qwen_fix4_train/sft.jsonl`, `data_qwen_fix4_synth/sft.jsonl` into `MyDrive/hw4/runs/`."""),
     (C, """stage(
     '!python -m hw4.sft --model mamay --data {R}/data_qwen8b_pot_train/sft.jsonl {R}/data_qwen8b_pot_synth/sft.jsonl --override {R}/data_qwen_freduce_train/sft.jsonl {R}/data_qwen_freduce_synth/sft.jsonl {R}/data_qwen_fix4_train/sft.jsonl {R}/data_qwen_fix4_synth/sft.jsonl --bs 4 --grad-accum 4 --name sft_mamay_pot_v3',
-    '!python -m hw4.merge --run sft_mamay_pot_v3 --unless-exists {R}/gguf/sft_mamay_pot_v3-Q4_K_M.gguf',
-    '!python -m hw4.export_gguf --merged {W}/sft_mamay_pot_v3 --out {R}/gguf/sft_mamay_pot_v3-Q4_K_M.gguf',
-    'python -m hw4.serve --gguf {R}/gguf/sft_mamay_pot_v3-Q4_K_M.gguf -- python -m hw4.infer --backend llamacpp --model sft_mamay_pot_v3 --strategy pot0 --fallback cot --splits val test {R}/data_synth_eval/eval60.jsonl {R}/data_synth_eval/close4.jsonl --name q4_sft_mamay_pot_v3',
+    '!python -m hw4.merge --run sft_mamay_pot_v3 --unless-exists {R}/gguf/sft_mamay_pot_v3-Q8_0.gguf',
+    '!python -m hw4.export_gguf --merged {W}/sft_mamay_pot_v3 --quant Q8_0 --out {R}/gguf/sft_mamay_pot_v3-Q8_0.gguf',
+    'python -m hw4.serve --gguf {R}/gguf/sft_mamay_pot_v3-Q8_0.gguf -- python -m hw4.infer --backend llamacpp --model sft_mamay_pot_v3 --strategy pot0 --n 5 --temperature 0.4 --greedy-first --pot-retries 3 --fallback cot --splits val test {R}/data_synth_eval/eval60.jsonl {R}/data_synth_eval/close4.jsonl --name q8_sft_mamay_pot_v3_sc5',
 )
-display(acc_table(['q4_sft_mamay_pot', 'q4_sft_mamay_pot_v2', 'q4_sft_mamay_pot_v3']))"""),
+display(acc_table(['q4_sft_mamay_pot', 'q4_sft_mamay_pot_v2', 'q8_sft_mamay_pot_v3_sc5']))"""),
 
-    (M, """## 4 · The same recipe on Gemma-3-4B-it
-Same data, same hyper-parameters — shows whether the Ukrainian continued pre-training of MamayLM still matters after
-fine-tuning."""),
+    (M, """## 4 · The same v3 recipe on Gemma-3-4B-it
+Same clean v3 data, same hyper-parameters, `Q8_0` + greedy-first SC5 — provides an independent second model family for ensembling."""),
     (C, """stage(
-    'python -m hw4.sft --model gemma --data {R}/data_qwen8b_pot_train/sft.jsonl {R}/data_qwen8b_pot_synth/sft.jsonl --name sft_gemma_pot',
-    'python -m hw4.merge --run sft_gemma_pot --unless-exists {R}/gguf/sft_gemma_pot-Q4_K_M.gguf',
-    'python -m hw4.export_gguf --merged {W}/sft_gemma_pot --out {R}/gguf/sft_gemma_pot-Q4_K_M.gguf',
-    'python -m hw4.serve --gguf {R}/gguf/sft_gemma_pot-Q4_K_M.gguf -- python -m hw4.infer --backend llamacpp --model sft_gemma_pot --strategy pot0 --fallback cot --splits val test --name q4_sft_gemma_pot',
+    'python -m hw4.sft --model gemma --data {R}/data_qwen8b_pot_train/sft.jsonl {R}/data_qwen8b_pot_synth/sft.jsonl --override {R}/data_qwen_freduce_train/sft.jsonl {R}/data_qwen_freduce_synth/sft.jsonl {R}/data_qwen_fix4_train/sft.jsonl {R}/data_qwen_fix4_synth/sft.jsonl --bs 4 --grad-accum 4 --name sft_gemma_pot_v3',
+    'python -m hw4.merge --run sft_gemma_pot_v3 --unless-exists {R}/gguf/sft_gemma_pot_v3-Q8_0.gguf',
+    'python -m hw4.export_gguf --merged {W}/sft_gemma_pot_v3 --quant Q8_0 --out {R}/gguf/sft_gemma_pot_v3-Q8_0.gguf',
+    'python -m hw4.serve --gguf {R}/gguf/sft_gemma_pot_v3-Q8_0.gguf -- python -m hw4.infer --backend llamacpp --model sft_gemma_pot_v3 --strategy pot0 --n 5 --temperature 0.4 --greedy-first --pot-retries 3 --fallback cot --splits val test {R}/data_synth_eval/eval60.jsonl {R}/data_synth_eval/close4.jsonl --name q8_sft_gemma_pot_v3_sc5',
 )
-display(acc_table(['q4_sft_gemma_pot', 'q4_sft_mamay_pot']))"""),
+display(acc_table(['q8_sft_gemma_pot_v3_sc5', 'q8_sft_mamay_pot_v3_sc5']))"""),
 
     (M, """## 5 · Ablations
 * **Synthetic data:** the same SFT with the train-side solutions only — the measured effect of my synthetic problems.
@@ -334,48 +336,85 @@ display(acc_table(['q4_sft_gemma_pot', 'q4_sft_mamay_pot']))"""),
 )
 display(acc_table(['q4_sft_mamay_cot', 'q4_sft_mamay_pot_trainonly', 'q4_sft_mamay_pot']))"""),
 
-    (M, """## 7 · DPO on the model's own mistakes
-The SFT model samples 8 programs per train-side problem. A pair = (a correct sample — or the verified teacher solution —,
+    (M, """## 7 · DPO on the v3 model's own mistakes
+The v3 SFT model samples 8 programs per train-side problem. A pair = (a correct sample — or the verified teacher solution —,
 a wrong sample). Wrong samples whose value equals one of the problem's **`typical_errors`** (a known pupil
-misconception) are used first, as the assignment suggests. LoRA DPO (β = 0.1) on top of the SFT model."""),
+misconception) are used first, as the assignment suggests. LoRA DPO (β = 0.1) on top of `sft_mamay_pot_v3`."""),
     (C, """from hw4 import dpo
 show(dpo.make_pairs)"""),
     (C, """stage(
-    'python -m hw4.serve --gguf {R}/gguf/sft_mamay_pot-Q4_K_M.gguf -- python -m hw4.infer --backend llamacpp --model sft_mamay_pot --strategy pot0 --splits train --n 8 --temperature 0.8 --save-all --name samples_sft_mamay_train',
-    'python -m hw4.merge --run sft_mamay_pot',
-    'python -m hw4.dpo --model {W}/sft_mamay_pot --samples samples_sft_mamay_train --teacher-data {R}/data_qwen8b_pot_train/sft.jsonl --name dpo_mamay_pot',
-    'python -m hw4.merge --run dpo_mamay_pot --unless-exists {R}/gguf/dpo_mamay_pot-Q4_K_M.gguf',
-    'python -m hw4.export_gguf --merged {W}/dpo_mamay_pot --out {R}/gguf/dpo_mamay_pot-Q4_K_M.gguf',
-    'python -m hw4.serve --gguf {R}/gguf/dpo_mamay_pot-Q4_K_M.gguf -- python -m hw4.infer --backend llamacpp --model dpo_mamay_pot --strategy pot0 --fallback cot --splits val test --name q4_dpo_mamay_pot',
+    'python -m hw4.serve --gguf {R}/gguf/sft_mamay_pot_v3-Q8_0.gguf -- python -m hw4.infer --backend llamacpp --model sft_mamay_pot_v3 --strategy pot0 --splits train --n 8 --temperature 0.8 --save-all --name samples_sft_mamay_v3_train',
+    'python -m hw4.merge --run sft_mamay_pot_v3',
+    'python -m hw4.dpo --model {W}/sft_mamay_pot_v3 --samples samples_sft_mamay_v3_train --teacher-data {R}/data_qwen8b_pot_train/sft.jsonl {R}/data_qwen_freduce_train/sft.jsonl {R}/data_qwen_fix4_train/sft.jsonl --name dpo_mamay_pot_v3',
+    'python -m hw4.merge --run dpo_mamay_pot_v3 --unless-exists {R}/gguf/dpo_mamay_pot_v3-Q8_0.gguf',
+    'python -m hw4.export_gguf --merged {W}/dpo_mamay_pot_v3 --quant Q8_0 --out {R}/gguf/dpo_mamay_pot_v3-Q8_0.gguf',
+    'python -m hw4.serve --gguf {R}/gguf/dpo_mamay_pot_v3-Q8_0.gguf -- python -m hw4.infer --backend llamacpp --model dpo_mamay_pot_v3 --strategy pot0 --n 5 --temperature 0.4 --greedy-first --pot-retries 3 --fallback cot --splits val test --name q8_dpo_mamay_pot_v3_sc5',
 )
-p = f'{RUNS}/dpo_mamay_pot/pairs.csv'
+p = f'{RUNS}/dpo_mamay_pot_v3/pairs.csv'
 if os.path.exists(p):
     pr = pd.read_csv(p); print(len(pr), 'pairs;', int(pr.rejected_typical.sum()), 'rejected answers are typical misconceptions')
-display(acc_table(['q4_sft_mamay_pot', 'q4_dpo_mamay_pot']))"""),
+display(acc_table(['q8_sft_mamay_pot_v3_sc5', 'q8_dpo_mamay_pot_v3_sc5']))"""),
 
-    (M, """## 8 · Bonus: GRPO with a verifiable reward
-Reinforcement learning on the SFT model: 8 programs per problem, reward 1 if executing the program gives the reference
-answer (+0.1 for a well-formed code block), group-relative advantages, no KL term. Problems: train side + synthetic."""),
+    (M, """## 8 · Bonus: GRPO with a verifiable reward (focused on hard skills)
+Reinforcement learning on `sft_mamay_pot_v3`: 8 programs per problem, reward 1 if executing the program gives the reference
+answer (+0.1 for a well-formed code block), group-relative advantages, no KL term. Focused on the hardest skills (`--skills`)."""),
     (C, """from hw4 import grpo
 show(grpo.reward_correct)"""),
     (C, """stage(
-    'python -m hw4.merge --run sft_mamay_pot',
-    'python -m hw4.grpo --model {W}/sft_mamay_pot --synth {R}/data_synth/problems.jsonl --max-steps 120 --no-vllm --name grpo_mamay_pot',
-    'python -m hw4.merge --run grpo_mamay_pot --unless-exists {R}/gguf/grpo_mamay_pot-Q4_K_M.gguf',
-    'python -m hw4.export_gguf --merged {W}/grpo_mamay_pot --out {R}/gguf/grpo_mamay_pot-Q4_K_M.gguf',
-    'python -m hw4.serve --gguf {R}/gguf/grpo_mamay_pot-Q4_K_M.gguf -- python -m hw4.infer --backend llamacpp --model grpo_mamay_pot --strategy pot0 --fallback cot --splits val test --name q4_grpo_mamay_pot',
+    'python -m hw4.merge --run sft_mamay_pot_v3',
+    'python -m hw4.grpo --model {W}/sft_mamay_pot_v3 --synth {R}/data_synth/problems.jsonl --skills N-ROUND P-PCT U-LEN U-TIME WORD-1 WORD-2 MOTION F-REDUCE --max-steps 120 --no-vllm --name grpo_mamay_pot_v3',
+    'python -m hw4.merge --run grpo_mamay_pot_v3 --unless-exists {R}/gguf/grpo_mamay_pot_v3-Q8_0.gguf',
+    'python -m hw4.export_gguf --merged {W}/grpo_mamay_pot_v3 --quant Q8_0 --out {R}/gguf/grpo_mamay_pot_v3-Q8_0.gguf',
+    'python -m hw4.serve --gguf {R}/gguf/grpo_mamay_pot_v3-Q8_0.gguf -- python -m hw4.infer --backend llamacpp --model grpo_mamay_pot_v3 --strategy pot0 --n 5 --temperature 0.4 --greedy-first --pot-retries 3 --fallback cot --splits val test --name q8_grpo_mamay_pot_v3_sc5',
 )
-m = metrics('grpo_mamay_pot')
+m = metrics('grpo_mamay_pot_v3')
 if m:
     r = [(e['step'], e['reward']) for e in m['log'] if 'reward' in e]
     if r:
         plt.figure(figsize=(6, 3)); plt.plot(*zip(*r)); plt.xlabel('step'); plt.ylabel('mean reward'); plt.show()
-display(acc_table(['q4_sft_mamay_pot', 'q4_grpo_mamay_pot']))"""),
+display(acc_table(['q8_sft_mamay_pot_v3_sc5', 'q8_grpo_mamay_pot_v3_sc5']))"""),
+
+    (M, """## 9 · Ensemble & submission
+Weighted majority vote over all available v3 `Q8_0` SC5 runs (MamayLM v3 + Gemma v3 + optional DPO/GRPO), exported to CSV."""),
+    (C, """candidates = [
+    ('mamay', 'q8_sft_mamay_pot_v3_sc5', 1.0),
+    ('gemma', 'q8_sft_gemma_pot_v3_sc5', 1.0),
+    ('dpo', 'q8_dpo_mamay_pot_v3_sc5', 1.0),
+    ('grpo', 'q8_grpo_mamay_pot_v3_sc5', 1.0),
+]
+avail = [(lab, run_name, w) for lab, run_name, w in candidates if os.path.exists(f'{RUNS}/{run_name}/test_preds.parquet')]
+if len(avail) >= 2:
+    run_flags = ' '.join(f'--run {lab}:{run_name}:{w}' for lab, run_name, w in avail)
+    stage(
+        f'python -m hw4.ensemble {run_flags} --mode votes --splits val test --name ens_v3_sc5',
+        'python -m hw4.submission --run ens_v3_sc5 --out {R}/ens_v3_sc5/submission.csv',
+    )
+    display(acc_table([r for _, r, _ in avail] + ['ens_v3_sc5']))"""),
+
+    (M, """## 10 · Optional final submission retrain on 100% of `train.csv`
+Disabled by default (`RUN_FULL_TRAIN = False`) so validation comparisons stay strict. When enabled for the final Kaggle
+submission, trains both MamayLM and Gemma on 100% of `train.csv` (`full_train`) + clean synthetic data and ensembles them."""),
+    (C, f"""RUN_FULL_TRAIN = False
+if RUN_FULL_TRAIN:
+    stage(
+        '!python -m hw4.teacher {T8} --source full_train --style pot --n 4 --name data_qwen8b_pot_fulltrain',
+        '!python -m hw4.sft --model mamay --data {{R}}/data_qwen8b_pot_fulltrain/sft.jsonl {{R}}/data_qwen8b_pot_synth/sft.jsonl --override {{R}}/data_qwen_freduce_train/sft.jsonl {{R}}/data_qwen_freduce_synth/sft.jsonl {{R}}/data_qwen_fix4_train/sft.jsonl {{R}}/data_qwen_fix4_synth/sft.jsonl --bs 4 --grad-accum 4 --name sft_mamay_pot_v3_full',
+        '!python -m hw4.merge --run sft_mamay_pot_v3_full --unless-exists {{R}}/gguf/sft_mamay_pot_v3_full-Q8_0.gguf',
+        '!python -m hw4.export_gguf --merged {{W}}/sft_mamay_pot_v3_full --quant Q8_0 --out {{R}}/gguf/sft_mamay_pot_v3_full-Q8_0.gguf',
+        'python -m hw4.serve --gguf {{R}}/gguf/sft_mamay_pot_v3_full-Q8_0.gguf -- python -m hw4.infer --backend llamacpp --model sft_mamay_pot_v3_full --strategy pot0 --n 5 --temperature 0.4 --greedy-first --pot-retries 3 --fallback cot --splits test --name q8_sft_mamay_pot_v3_full_sc5',
+        '!python -m hw4.sft --model gemma --data {{R}}/data_qwen8b_pot_fulltrain/sft.jsonl {{R}}/data_qwen8b_pot_synth/sft.jsonl --override {{R}}/data_qwen_freduce_train/sft.jsonl {{R}}/data_qwen_freduce_synth/sft.jsonl {{R}}/data_qwen_fix4_train/sft.jsonl {{R}}/data_qwen_fix4_synth/sft.jsonl --bs 4 --grad-accum 4 --name sft_gemma_pot_v3_full',
+        '!python -m hw4.merge --run sft_gemma_pot_v3_full --unless-exists {{R}}/gguf/sft_gemma_pot_v3_full-Q8_0.gguf',
+        '!python -m hw4.export_gguf --merged {{W}}/sft_gemma_pot_v3_full --quant Q8_0 --out {{R}}/gguf/sft_gemma_pot_v3_full-Q8_0.gguf',
+        'python -m hw4.serve --gguf {{R}}/gguf/sft_gemma_pot_v3_full-Q8_0.gguf -- python -m hw4.infer --backend llamacpp --model sft_gemma_pot_v3_full --strategy pot0 --n 5 --temperature 0.4 --greedy-first --pot-retries 3 --fallback cot --splits test --name q8_sft_gemma_pot_v3_full_sc5',
+        'python -m hw4.ensemble --run mamay:q8_sft_mamay_pot_v3_full_sc5:1.0 --run gemma:q8_sft_gemma_pot_v3_full_sc5:1.0 --mode votes --splits test --name ens_v3_full_sc5',
+        'python -m hw4.submission --run ens_v3_full_sc5 --out {{R}}/ens_v3_full_sc5/submission.csv',
+    )"""),
 
     (M, """## Summary
-All val accuracies (4-bit GGUF via llama.cpp, 458 problems; ±1–2 pp is within noise). Test predictions of the runs with `test`
-in their splits are in `MyDrive/hw4/runs/<run>/test_preds.parquet`; 4-bit GGUFs in `runs/gguf/`."""),
-    (C, """allr = acc_table(sorted(os.path.basename(os.path.dirname(m)) for m in glob.glob(f'{RUNS}/q4_*/metrics.json')))
+All val accuracies (458 problems; ±1–2 pp is within noise). Test predictions of the runs with `test`
+in their splits are in `MyDrive/hw4/runs/<run>/test_preds.parquet`; GGUFs in `runs/gguf/`."""),
+    (C, """names = sorted({os.path.basename(os.path.dirname(m)) for pat in ('q4_*', 'q8_*', 'ens_*') for m in glob.glob(f'{RUNS}/{pat}/metrics.json')})
+allr = acc_table(names)
 if len(allr):
     display(allr.sort_values('val acc', ascending=False).reset_index(drop=True))
     allr.sort_values('val acc').plot.barh(x='run', y='val acc', figsize=(7, 4), legend=False, xlim=(0.5, 1))

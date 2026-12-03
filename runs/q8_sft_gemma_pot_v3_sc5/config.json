@@ -1,0 +1,30 @@
+{
+ "model": "sft_gemma_pot_v3",
+ "strategy": "pot0",
+ "splits": [
+  "val",
+  "test",
+  "/content/drive/MyDrive/hw4/runs/data_synth_eval/eval60.jsonl",
+  "/content/drive/MyDrive/hw4/runs/data_synth_eval/close4.jsonl"
+ ],
+ "name": "q8_sft_gemma_pot_v3_sc5",
+ "n": 5,
+ "temperature": 0.4,
+ "greedy_first": true,
+ "pot_retries": 3,
+ "k": 3,
+ "max_tokens": 1024,
+ "max_model_len": 4096,
+ "dtype": "auto",
+ "tp": 0,
+ "lora": null,
+ "max_lora_rank": 64,
+ "fallback": "cot",
+ "limit": null,
+ "save_all": false,
+ "backend": "llamacpp",
+ "server": "http://127.0.0.1:8099",
+ "workers": 32,
+ "seed": 0,
+ "out": null
+}

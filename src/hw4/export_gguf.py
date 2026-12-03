@@ -23,12 +23,14 @@ def sh(cmd: str):
     subprocess.run(cmd, shell=True, check=True)
 
 
-def setup() -> tuple[Path, Path]:
+def setup(need_quant: bool = True) -> tuple[Path, Path | None]:
     src = WORK / "src"
     if not (src / "convert_hf_to_gguf.py").exists():
         sh(f"git clone -q --depth 1 --branch {TAG} https://github.com/ggml-org/llama.cpp {src}")
         # convert_hf_to_gguf.py imports gguf from its own gguf-py/ folder; it needs torch, transformers, sentencepiece
         sh(f"{sys.executable} -m pip install -q sentencepiece 2>/dev/null || true")
+    if not need_quant:
+        return src / "convert_hf_to_gguf.py", None
     q = glob.glob(f"{WORK}/bin/**/llama-quantize", recursive=True)
     if not q:
         url = f"https://github.com/ggml-org/llama.cpp/releases/download/{TAG}/llama-{TAG}-bin-ubuntu-x64.tar.gz"
@@ -47,13 +49,17 @@ def main():
     if Path(a.out).exists():
         print("exists:", a.out)
         return
-    conv, quant = setup()
-    f16 = Path("/tmp") / (Path(a.out).stem + "-f16.gguf")
-    sh(f"{sys.executable} {conv} {a.merged} --outtype f16 --outfile {f16}")
+    unquantized = a.quant.lower() in ("f16", "bf16")
+    conv, quant = setup(need_quant=not unquantized)
     Path(a.out).parent.mkdir(parents=True, exist_ok=True)
-    env = f"LD_LIBRARY_PATH={quant.parent}:$LD_LIBRARY_PATH"
-    sh(f"{env} {quant} {f16} {a.out} {a.quant}")
-    f16.unlink()
+    if unquantized:
+        sh(f"{sys.executable} {conv} {a.merged} --outtype {a.quant.lower()} --outfile {a.out}")
+    else:
+        f16 = Path("/tmp") / (Path(a.out).stem + "-f16.gguf")
+        sh(f"{sys.executable} {conv} {a.merged} --outtype f16 --outfile {f16}")
+        env = f"LD_LIBRARY_PATH={quant.parent}:$LD_LIBRARY_PATH"
+        sh(f"{env} {quant} {f16} {a.out} {a.quant}")
+        f16.unlink()
     print("wrote", a.out, f"{Path(a.out).stat().st_size / 2**30:.2f} GB", flush=True)
 
 

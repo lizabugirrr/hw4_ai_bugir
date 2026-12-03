@@ -1,0 +1,15 @@
+{
+ "model": "mamay+gemma",
+ "strategy": "ensemble (votes)",
+ "runs": [
+  "mamay:q8_sft_mamay_pot_v3_sc5:1.0",
+  "gemma:q8_sft_gemma_pot_v3_sc5:1.0"
+ ],
+ "mode": "votes",
+ "normalize_votes": false,
+ "splits": [
+  "val",
+  "test"
+ ],
+ "name": "ens_v3_sc5"
+}

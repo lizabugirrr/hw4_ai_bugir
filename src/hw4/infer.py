@@ -67,7 +67,7 @@ def make_llm(a):
 
 
 def generate_llamacpp(convs: list[list[dict]], url: str, n: int, temperature: float, max_tokens: int, seed: int,
-                      workers: int = 8, extra: dict | None = None) -> list[list[str]]:
+                      workers: int = 8, extra: dict | None = None, greedy_first: bool = False) -> list[list[str]]:
     """Same interface as vLLM generation, via a llama-server (OpenAI API) running a GGUF model on the laptop GPU.
     The server batches the concurrent requests (one slot per request)."""
     import urllib.request
@@ -77,7 +77,8 @@ def generate_llamacpp(convs: list[list[dict]], url: str, n: int, temperature: fl
 
     def one(job):
         conv, k = job
-        body = {"messages": conv, "temperature": temperature, "top_p": 1.0 if temperature == 0 else 0.95,
+        t = 0.0 if (greedy_first and k == 0) else temperature
+        body = {"messages": conv, "temperature": t, "top_p": 1.0 if t == 0 else 0.95,
                 "max_tokens": max_tokens, "seed": seed + k, **(extra or {})}
         req = urllib.request.Request(url.rstrip("/") + "/v1/chat/completions", json.dumps(body).encode(),
                                      {"Content-Type": "application/json"})
@@ -99,24 +100,36 @@ def generate_llamacpp(convs: list[list[dict]], url: str, n: int, temperature: fl
     return [flat[i * n:(i + 1) * n] for i in range(len(convs))]
 
 
-def generate(llm, convs: list[list[dict]], a, n: int, temperature: float) -> list[list[str]]:
+def generate(llm, convs: list[list[dict]], a, n: int, temperature: float, greedy_first: bool = False) -> list[list[str]]:
     if a.backend == "llamacpp":
-        return generate_llamacpp(convs, a.server, n, temperature, a.max_tokens, a.seed, a.workers)
+        return generate_llamacpp(convs, a.server, n, temperature, a.max_tokens, a.seed, a.workers,
+                                 greedy_first=greedy_first)
     from vllm import SamplingParams
-    sp = SamplingParams(n=n, temperature=temperature, top_p=1.0 if temperature == 0 else 0.95,
-                        max_tokens=a.max_tokens, seed=a.seed)
     lora = None
     if a.lora:
         from vllm.lora.request import LoRARequest
         lora = LoRARequest("adapter", 1, a.lora)
+    if greedy_first and n > 1 and temperature > 0:
+        sp_g = SamplingParams(n=1, temperature=0.0, top_p=1.0, max_tokens=a.max_tokens, seed=a.seed)
+        sp_s = SamplingParams(n=n - 1, temperature=temperature, top_p=0.95, max_tokens=a.max_tokens, seed=a.seed)
+        outs_g = llm.chat(convs, sp_g, use_tqdm=True, lora_request=lora)
+        outs_s = llm.chat(convs, sp_s, use_tqdm=True, lora_request=lora)
+        return [[g.outputs[0].text] + [c.text for c in s.outputs] for g, s in zip(outs_g, outs_s)]
+    sp = SamplingParams(n=n, temperature=temperature, top_p=1.0 if temperature == 0 else 0.95,
+                        max_tokens=a.max_tokens, seed=a.seed)
     outs = llm.chat(convs, sp, use_tqdm=True, lora_request=lora)
     return [[c.text for c in o.outputs] for o in outs]
 
 
-def values(texts: list[str], strategy: str) -> list:
+def values_and_errors(texts: list[str], strategy: str) -> tuple[list, list[str]]:
     if strategy.startswith("pot"):
-        return [v for v, _ in run_many(texts)]
-    return [extract_answer(t) for t in texts]
+        res = run_many(texts)
+        return [v for v, _ in res], [e for _, e in res]
+    return [extract_answer(t) for t in texts], [""] * len(texts)
+
+
+def values(texts: list[str], strategy: str) -> list:
+    return values_and_errors(texts, strategy)[0]
 
 
 def vote(cands: list[str | None]) -> str | None:
@@ -126,18 +139,50 @@ def vote(cands: list[str | None]) -> str | None:
 
 def run_split(llm, df: pd.DataFrame, pool: pd.DataFrame, a) -> pd.DataFrame:
     convs = [build(a.strategy, r, pool, k=a.k, seed=a.seed) for _, r in df.iterrows()]
-    outs = generate(llm, convs, a, a.n, a.temperature)
+    outs = generate(llm, convs, a, a.n, a.temperature, greedy_first=getattr(a, "greedy_first", False))
     flat = [t for o in outs for t in o]
-    vals = values(flat, a.strategy)
-    rows, i = [], 0
+    vals, errs = values_and_errors(flat, a.strategy)
+    rows, first_errs, i = [], [], 0
     for (_, r), o in zip(df.iterrows(), outs):
         cands = [canonical(v, r["statement"]) for v in vals[i:i + len(o)]]
+        row_errs = errs[i:i + len(o)]
         i += len(o)
+        first_errs.append(row_errs[0] if row_errs else "")
         rows.append({"id": r["id"], "skill": r["skill"], "pred": vote(cands), "votes": json.dumps(cands),
                      "raw": o[0], "source": a.strategy})
         if a.save_all:
             rows[-1]["outputs"] = json.dumps(o, ensure_ascii=False)
     res = pd.DataFrame(rows)
+    pot_retries = getattr(a, "pot_retries", 0)
+    if a.strategy.startswith("pot") and pot_retries > 0:
+        miss = res["pred"].isna()
+        if miss.any():
+            miss_idx = res.index[miss].tolist()
+            repair_convs = [
+                convs[idx] + [
+                    {"role": "assistant", "content": res.loc[idx, "raw"]},
+                    {"role": "user", "content": (
+                        f"Код завершився з помилкою ({first_errs[idx] or 'не задано answer'}) "
+                        "або не зберіг число у змінній answer. Виправ програму і дай лише один блок ```python ... ```."
+                    )},
+                ]
+                for idx in miss_idx
+            ]
+            re_outs = generate(llm, repair_convs, a, pot_retries, 0.5, greedy_first=False)
+            re_flat = [t for o in re_outs for t in o]
+            re_vals, _ = values_and_errors(re_flat, a.strategy)
+            k = 0
+            for idx, o in zip(miss_idx, re_outs):
+                st = df.iloc[idx]["statement"]
+                cands = [canonical(v, st) for v in re_vals[k:k + len(o)]]
+                k += len(o)
+                voted = vote(cands)
+                if voted is not None:
+                    first_ok = next((t for t, c in zip(o, cands) if c is not None), o[0])
+                    res.loc[idx, "pred"] = voted
+                    res.loc[idx, "votes"] = json.dumps(cands)
+                    res.loc[idx, "raw"] = first_ok
+                    res.loc[idx, "source"] = f"{a.strategy}_retry"
     if a.fallback:
         miss = res["pred"].isna()
         if miss.any():
@@ -161,6 +206,8 @@ def main():
     ap.add_argument("--name", required=True)
     ap.add_argument("--n", type=int, default=1)
     ap.add_argument("--temperature", type=float, default=0.0)
+    ap.add_argument("--greedy-first", action="store_true", help="when n > 1, run sample 0 at temperature=0.0")
+    ap.add_argument("--pot-retries", type=int, default=3, help="PoT repair attempts on code failure before --fallback")
     ap.add_argument("--k", type=int, default=3, help="few-shot examples")
     ap.add_argument("--max-tokens", type=int, default=1024)
     ap.add_argument("--max-model-len", type=int, default=4096)

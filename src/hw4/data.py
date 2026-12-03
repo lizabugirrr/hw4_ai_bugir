@@ -37,9 +37,11 @@ def make_split() -> pd.DataFrame:
 
 
 def load_split(which: str) -> pd.DataFrame:
-    """which: train | val | test. train/val are the two sides of train.csv."""
+    """which: train | val | test | full_train. train/val are the two sides of train.csv."""
     if which == "test":
         return load("test")
+    if which == "full_train":
+        return load("train")
     tr = load("train")
     split = pd.read_csv(SPLIT, dtype=str)
     ids = set(split.loc[split["split"] == which, "id"])
