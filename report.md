@@ -2,94 +2,93 @@
 title: Homework 4 -- Ukrainian School Math with Small LLMs
 author: Yelyzaveta Bugir
 course: Artificial Intelligence · UCU
-date: 2026-12-03
+date: 2026-12-11
 ---
 
 ## 1. Summary
 
-We solve Ukrainian grade-5 math word problems using only the permitted 4B open models (**MamayLM-Gemma-3-4B-IT** and **Gemma-3-4B-it**). Combining **Program-of-Thought (PoT)** execution in an isolated Python sandbox, **execution-verified synthetic teacher data**, **targeted iterative error fixing (`v1 → v2 → v3`)**, **`Q8_0` inference**, and **greedy-first self-consistency (`n=5`)** pushed performance from `0.7860` (base CoT) to **`1.0000` on validation (458/458)**, **`1.0000` on 2,769 held-out synthetic stress-test problems**, and **`1.00000` on the Kaggle Public Leaderboard**. An independently fine-tuned **Gemma-3-4B-it** agrees with **MamayLM-4B** on **99.94% (3,559/3,561)** of test problems, and their 10-vote ensemble reproduces the exact `1.00000` submission.
+The task is grade-5 math word problems in Ukrainian, answered only by **MamayLM-Gemma-3-4B-IT** or **Gemma-3-4B-it**. The final system is MamayLM fine-tuned (LoRA) to write a short Python program that we execute: **val 1.000 (458/458), Kaggle public LB 1.00000**, up from 0.786 for base chain-of-thought (CoT).
+
+**Selected final submissions:** `q8_sft_mamay_pot_v3_sc5.csv` (main, LB 1.00000) and `routed_sft_mamay.csv` (backup, LB 0.99719). Model: [HF adapter](https://huggingface.co/lizabugir/mamaylm-4b-ukr-school-math-pot). Code: [GitHub](https://github.com/lizabugirrr/hw4_ai_bugir).
+
+## 2. Method
+
+**Data and format.** One fixed stratified split of `train.csv` (1,068 train / 458 val, seed 42) is used for every comparison; few-shot examples and teacher data come only from the train side. Answers are normalized to the competition format (a decimal only if the statement contains a decimal, otherwise a reduced fraction); this rule reproduces all 1,526 train answers.
+
+**Prompting.** Eight strategies were run on both base models (4-bit GGUF, llama.cpp; Table A1): zero-shot, CoT, few-shot, plan-then-solve, three program-of-thought (PoT) variants and self-consistency. In PoT the model writes Python, which runs in an isolated interpreter with a 5 s timeout; if it fails, the same model answers with CoT.
+
+**Training data.** My own generators for all 29 skills produce new problems with exact answers (statements equal to train/test ones are dropped). **Qwen3-8B**, used only as an offline teacher, wrote programs for train and synthetic problems; a program is kept only if it reproduces the reference answer (base data: 1,029 train and 4,166 synthetic solutions). For skills with diagnosed errors the rows were later replaced by **Qwen3-4B** programs with a teacher-only hint.
+
+**Fine-tuning.** LoRA SFT (r=16, α=32, dropout 0.05, language model only, bf16, lr 1e-4 cosine, 2 epochs, effective batch 16, loss on the completion). The final run has 5,769 examples.
+
+## 3. Results
+
+| Step (MamayLM) | val | public LB |
+|---|---:|---:|
+| Base, CoT | 0.786 | -- |
+| Base, best prompting (PoT + 3 retrieved same-skill programs) | 0.980 | 0.96722 |
+| SFT v1, train problems only | 0.989 | -- |
+| SFT v1, train + synthetic | 0.996 | 0.98689 |
+| SFT v1 + one-line hint about `Fraction` | 1.000 | 0.99625 |
+| SFT v1/v2 routed per skill | 1.000 | 0.99719 |
+| **SFT v3, Q8_0, self-consistency n=5** | **1.000** | **1.00000** |
+
+**Prompting.** Tool use matters most: it removes the multi-digit arithmetic slips that dominate CoT errors, and verified same-skill demonstrations take MamayLM to 0.980 (Gemma 0.961). Few-shot CoT *hurt* MamayLM (0.692 vs 0.786) but helped Gemma, and self-consistency on base PoT added almost nothing.
+
+**Synthetic data** raised SFT val accuracy from 0.989 to 0.996.
+
+**Error-driven iteration.** Val saturated at 1.000, so I built two synthetic stress sets: `eval60` (1,740 problems) and `close4` (1,029, four hardest skills). Routing between models was decided on these sets only; the fraction bug below first showed up on val (Figure A3).
+
+1. **v1:** 16 of 18 `eval60` errors were "largest number by which a/b can be reduced": the student wrapped `Fraction(a, b)` (auto-reducing) before `gcd` and answered 1.
+2. **v2:** cleaner data for that skill fixed it but was worse on `close4` (33 errors vs 15), so v1 and v2 were routed per skill.
+3. **v3:** new data for four skills: rounding (Python's `round()` is half-to-even), percentages, length and time units. With Q8_0 weights, greedy-first sampling and up to 3 PoT retries on errors it makes 0 errors on both stress sets.
+
+I also counted code patterns (e.g. `round(`) in the programs generated for test statements, as a descriptive check without labels.
+
+**Gemma vs MamayLM.** Gemma fine-tuned with the same v3 recipe also gets val 1.000 but makes 8 errors on the stress sets (all in unit conversions) against 0 for MamayLM. The two agree on 3,559/3,561 test answers; their 10-vote ensemble gives a file identical to the MamayLM one.
+
+**Did not work / limits.** vLLM on Colab L4 produced garbled Gemma 3 output (val 0.28 for the untouched base model), so evaluation moved to llama.cpp. Stronger hints and gcd demonstrations for the fraction skill did not beat the one-line hint. DPO and GRPO were attempted on Colab, but both crashed at the start of training (GRPO ran out of GPU memory), so there are no results for them. Val (458 problems) cannot separate the last steps, and the public LB covers only 30% of test.
+
+## 4. How to run
+
+Full commands are in [RUNNING.md](https://github.com/lizabugirrr/hw4_ai_bugir/blob/main/RUNNING.md). Training: `kernels/colab_00_all_a100.ipynb`. Final prediction: merge the adapter, export to Q8_0 GGUF, then run `hw4.infer --strategy pot0 --n 5 --temperature 0.4 --greedy-first --pot-retries 3 --fallback cot`.
 
 ---
 
-## 2. Data, Split & Canonical Formatting
+## Appendix
 
-The dataset contains **1,526 training** and **3,561 test** problems stratified across **29 math skills** (arithmetic, decimals, fractions, rounding, percentages, unit conversions, geometry, equations, motion, and 1–2 step word problems). We fix a single stratified **70/30 validation split** (`1,068` train / `458` val, seed 42); all few-shot pools, teacher solutions, and SFT runs use strictly the train side.
+**Table A1. Validation accuracy of the base models by prompting strategy.**
 
-![Problems per skill](images/eda_skills.png)
+| Strategy | Gemma-3-4B | MamayLM-4B |
+|---|---:|---:|
+| zero-shot | 0.659 | 0.683 |
+| CoT | 0.751 | 0.786 |
+| few-shot CoT (3 same-skill) | 0.810 | 0.692 |
+| plan-then-solve | 0.902 | 0.856 |
+| PoT, no demos | 0.786 | 0.797 |
+| PoT, 3 generic demos | 0.819 | 0.904 |
+| PoT + self-consistency (n=5) | 0.817 | 0.906 |
+| PoT, 3 retrieved same-skill demos | **0.961** | **0.980** |
 
-Exact-match evaluation requires canonical formatting (`hw4.answers.canonical`): integers without spaces (`1220`), finite decimals with a dot and no trailing zeros (`17.7`) **if and only if** the problem statement itself contains a decimal number, and reduced fractions `a/b` otherwise (`207 : 10 → 207/10`, `1,012 : 1000 → 0.001012`). This deterministic formatting rule reproduces **1,526 / 1,526 (100%)** training answers with zero mismatches and never alters the numeric value produced by the model.
+**Table A2. Weakest skills (val accuracy) and typical errors.** A "typical" error equals one of the problem's `typical_errors` values.
 
----
+| Run | Weakest skills | Errors (typical) |
+|---|---|---|
+| Gemma CoT | multi-digit subtraction 0.28, division with remainder 0.29, decimal addition 0.31 | 114 (22) |
+| MamayLM CoT | decimal subtraction 0.39, multi-digit division 0.41, multiplication 0.44 | 98 (10) |
+| Gemma PoT | -- | 83 (11) |
+| MamayLM PoT | -- | 44 (16) |
+| Gemma retrieved PoT | mixed numbers 0.80; fraction reduction, units 0.88 | 18 (6) |
+| MamayLM retrieved PoT | mixed numbers 0.60; mass units 0.88 | 9 (2) |
 
-## 3. Prompting Baselines: Gemma-3-4B vs MamayLM-4B
+CoT errors are mostly arithmetic slips; with PoT the typical ones are wrong-operation misconceptions (divide instead of multiply, forgotten step). The final fine-tuned model is correct on every val problem of all 29 skills. Details: `notebooks/02_prompting.ipynb`.
 
-We first evaluated both base 4B models (`Q4_K_M` via `llama.cpp`, greedy decoding) across eight prompting strategies on the fixed 458-problem validation split:
+![Figure A1. Prompting strategies](images/prompting_strategies.png)
 
-| Strategy | Description | Gemma-3-4B val | MamayLM-4B val | MamayLM Public LB |
-|---|---|---:|---:|---:|
-| `zeroshot` | Direct answer only | 0.6594 | 0.6834 | — |
-| `cot` | Step-by-step Ukrainian CoT | 0.7511 | 0.7860 | — |
-| `fewshot` | CoT + 3 same-skill train examples | 0.8100 | 0.6921 | — |
-| `plan` | Plan-then-solve CoT | 0.9017 | 0.8559 | — |
-| `pot0` | Zero-shot Python program (`Fraction`) | 0.7860 | 0.7969 | — |
-| `pot` | PoT + 3 generic format demos | 0.8188 | 0.9039 | 0.87546 |
-| `pot_sc5` | PoT + self-consistency (`n=5, T=0.7`) | 0.8166 | 0.9061 | — |
-| **`potfs`** | **PoT + 3 retrieved verified same-skill demos** | **0.9607** | **0.9803** | **0.96722** |
+![Figure A2. Per-skill validation accuracy](images/per_skill.png)
 
-![Prompting strategies comparison](images/prompting_strategies.png)
+![Figure A3. Errors on the synthetic stress sets](images/synth_error_analysis.png)
 
-Offloading calculation to an isolated Python interpreter (`fractions.Fraction`, 5 s timeout, CoT fallback on crash) eliminates multi-digit arithmetic errors, which dominate CoT failures. Adding 3 verified same-skill program demonstrations (`potfs`) raises zero-training MamayLM accuracy to `0.9803` (`0.96722` LB), and shows a consistent ~2 pp advantage for Ukrainian-pretrained MamayLM over base Gemma-3-4B.
+![Figure A4. Validation and public LB progression](images/lb_progression.png)
 
-![Per-skill validation accuracy](images/per_skill.png)
-
----
-
-## 4. Teacher Distillation, LoRA SFT & Iterative Error Diagnosis
-
-To internalize program generation into the 4B students without long few-shot prompts, we built programmatic generators (`hw4.synth`) for all 29 skills (deduplicated against all train/test statements). Open **Qwen3-8B / Qwen3-4B** teachers (non-thinking mode, used offline only on train + synthetic problems) generated candidate Python programs, and **execution-verified rejection sampling** kept only programs reproducing the exact reference answer.
-
-We fine-tuned **MamayLM-4B** with LoRA (`r=16, α=32`, dropout `0.05`, all language-model attention and MLP projections, `bf16`, cosine LR `1e-4`, 2 epochs, effective batch 16, completion-only loss) on the plain zero-shot `pot0` prompt.
-
-Because `val` (458 problems) quickly saturated at `1.0000`, we created two fresh, held-out synthetic stress-test sets — **`eval60`** (1,740 problems, 60/skill) and **`close4`** (1,029 problems targeting the 4 hardest skills) — to diagnose subtle systematic bugs without touching test labels:
-
-1. **SFT v1 (`0.9956` val, `0.98689` LB):** Made `18` errors on `eval60`, of which `16` were in `F-REDUCE` (*"by which largest number can $a/b$ be reduced?"*). The student copied a teacher habit of wrapping `Fraction(a, b)` first — which auto-reduces — and then calling `gcd(f.numerator, f.denominator)`, always returning `1`. Adding a one-sentence library note (`pot0h`) raised val to `1.0000` and Public LB to `0.99625`.
-2. **SFT v2 (`1.0000` val, `0.99719` LB routed):** Replaced `F-REDUCE` training rows with clean teacher programs (rejecting `Fraction` inside gcd solutions), eliminating all `F-REDUCE` errors (`100%` on `eval60`). Per-skill routing between v1 and v2 based strictly on `eval60`/`close4` reached `0.99719` LB (~3 errors on public test). However, stress-testing on `close4` exposed 4 remaining systematic errors:
-   - **`N-ROUND`:** All `140/140` test solutions used Python's `round()`, which applies banker's rounding (half-to-even, e.g. `387745 → 387740` instead of `387750`).
-   - **`P-PCT`:** Occasional multiplication instead of division on inverse percentage word problems.
-   - **`U-LEN` & `U-TIME`:** Rare unit conversion slips (e.g. `1 km = 100000 dm`, `1 day = 24 min`).
-3. **SFT v3 + `Q8_0` + Greedy-First SC5 (`1.0000` val, `1.0000` eval60, `1.0000` close4, `1.00000` LB):** Regenerated teacher data for `N-ROUND`, `P-PCT`, `U-LEN`, `U-TIME` with teacher-only reference notes (`pot0t`) and rejected any `N-ROUND` solution calling `round(` (`5,769` total examples, final training loss `0.0945`). At inference we replaced `Q4_K_M` with **`Q8_0`** GGUF via `llama.cpp`, used **greedy-first self-consistency** (`n=5`: sample 0 at `T=0.0` for deterministic tie-breaking, samples 1–4 at `T=0.4`), and added **PoT-retry** with `stderr` feedback prior to CoT fallback. On `test`:
-   - `round()` calls in `N-ROUND` dropped from **140/140 to 0/140**.
-   - CoT fallbacks dropped to **0/3,561** (`100%` clean Python execution).
-   - Relative to `routed_sft_mamay` (`0.99719` LB), exactly 6 test predictions changed (`P-PCT: 3`, `N-ROUND: 2`, `U-LEN: 1`), raising Public LB to **`1.00000`**.
-
-![Validation and Public LB progression](images/lb_progression.png)
-
-![Synthetic stress-test error reduction](images/synth_error_analysis.png)
-
----
-
-## 5. Ablations & Cross-Family Verification
-
-| Run | Model | Precision / Decoding | `val` (458) | `eval60` (1,740) | `close4` (1,029) | Public LB |
-|---|---|---|---:|---:|---:|---:|
-| `q4_sft_mamay_pot_trainonly` | MamayLM (no synth) | Q4_K_M, greedy | 0.9891 | — | — | — |
-| `local_sft_mamay_pot` | MamayLM SFT v1 | Q4_K_M, greedy | 0.9956 | 0.9897 (18 err) | 0.9854 (15 err) | 0.98689 |
-| `local_sft_mamay_pot0h` | MamayLM SFT v1 + tip | Q4_K_M, greedy | 1.0000 | — | — | 0.99625 |
-| `routed_sft_mamay` | MamayLM v1/v2 routed | Q4_K_M, greedy | 1.0000 | 0.9989 (2 err) | 0.9854 (15 err) | 0.99719 |
-| `q8_sft_gemma_pot_v3_sc5` | Gemma-3-4B SFT v3 | Q8_0, SC5 | 1.0000 | 0.9989 (2 err) | 0.9942 (6 err) | — |
-| **`q8_sft_mamay_pot_v3_sc5`** | **MamayLM SFT v3** | **Q8_0, SC5** | **1.0000** | **1.0000 (0 err)** | **1.0000 (0 err)** | **1.00000** |
-| **`ens_v3_sc5`** | **MamayLM + Gemma v3** | **Q8_0, 10-vote** | **1.0000** | — | — | **1.00000*** |
-
-*\*`ens_v3_sc5` produces byte-identical predictions to `q8_sft_mamay_pot_v3_sc5` across all 3,561 test rows.*
-
-- **Effect of synthetic data:** Training on the 1,068 real train problems alone (`q4_sft_mamay_pot_trainonly`) drops validation accuracy to **`0.9891`** (5 errors in `F-REDUCE`, `U-MASS`, `U-LEN`), confirming that execution-verified synthetic problems are essential for coverage across all 29 skills.
-- **Effect of Ukrainian continued pre-training (MamayLM vs Gemma-3-4B):** Trained on the exact same `v3` data and evaluated with the exact same `Q8_0` SC5 pipeline, both models achieve `1.0000` on `val`, but **MamayLM makes 0/2,769 errors** on `eval60 + close4` whereas **Gemma-3-4B makes 8/2,769 errors** — all 8 in Ukrainian measurement-unit conversions (`U-LEN: 2`, `U-TIME: 6`).
-- **Cross-family test agreement:** Across the entire 3,561-row test set, `MamayLM v3` and `Gemma v3` agree on **3,559 / 3,561 (99.94%)** problems (`100.00%` on `val`). On the only 2 disagreements (both in `P-PCT`), the 10-vote ensemble resolves both in favor of `MamayLM v3`, giving high confidence for Private LB generalization.
-
----
-
-## 6. Rules Compliance & Reproducibility
-
-- **Permitted models only:** Every validation and test prediction is generated exclusively by **MamayLM-Gemma-3-4B-IT** or **Gemma-3-4B-it**. `Qwen3` was used strictly offline as a teacher on train-side and synthetic problems; no proprietary models were used.
-- **No leakage:** Validation (`458` rows) and test (`3,561` rows) were never used for teacher data, few-shot pools, synthetic generation, or model selection (routing and error diagnosis used only our own synthetic sets `eval60` and `close4`).
-- **Code & artifacts:** Full modular pipeline in `src/hw4/`, reproducible Colab notebook in `kernels/colab_00_all_a100.ipynb`, experiment logs in `results/experiments.csv` and `results/leaderboard.csv`, and published LoRA adapter at [lizabugir/mamaylm-4b-ukr-school-math-pot](https://huggingface.co/lizabugir/mamaylm-4b-ukr-school-math-pot).
+![Figure A5. Problems per skill](images/eda_skills.png)
