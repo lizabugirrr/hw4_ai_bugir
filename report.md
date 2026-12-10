@@ -49,7 +49,12 @@ I also counted code patterns (e.g. `round(`) in the programs generated for test 
 
 **Did not work / limits.** vLLM on Colab L4 produced garbled Gemma 3 output (val 0.28 for the untouched base model), so evaluation moved to llama.cpp. Stronger hints and gcd demonstrations for the fraction skill did not beat the one-line hint. DPO and GRPO were attempted on Colab, but both crashed at the start of training (GRPO ran out of GPU memory), so there are no results for them. Val (458 problems) cannot separate the last steps, and the public LB covers only 30% of test.
 
-## 4. How to run
+## 4. Bonus items
+
+- **Synthetic training data:** my own generators for all 29 skills, programs verified by execution. Measured effect (SFT v1, same prompt and quantization): val 0.989 with train problems only vs 0.996 with synthetic data added (5 vs 2 errors, a small difference on 458 problems).
+- **Distillation from Qwen3:** the 4B students were fine-tuned on Qwen3 programs that reproduce the reference answer. I did not train a no-teacher control, so the teacher's separate effect is not measured.
+
+## 5. How to run
 
 Full commands are in [RUNNING.md](https://github.com/lizabugirrr/hw4_ai_bugir/blob/main/RUNNING.md). Training: `kernels/colab_00_all_a100.ipynb`. Final prediction: merge the adapter, export to Q8_0 GGUF, then run `hw4.infer --strategy pot0 --n 5 --temperature 0.4 --greedy-first --pot-retries 3 --fallback cot`.
 
