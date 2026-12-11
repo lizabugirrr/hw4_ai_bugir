@@ -1,0 +1,7 @@
+split,model,problems,errors
+val,SFT v1,458,2
+val,SFT v1 + GRPO,458,1
+eval60,SFT v1,1632,16
+eval60,SFT v1 + GRPO,1632,13
+close4,SFT v1,1029,18
+close4,SFT v1 + GRPO,1029,10

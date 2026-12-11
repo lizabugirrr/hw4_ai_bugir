@@ -1,0 +1,17 @@
+{
+ "model": "/content/weights/sft_mamay_pot",
+ "synth": "/content/drive/MyDrive/hw4/runs/data_synth/problems.jsonl",
+ "synth_per_skill": 60,
+ "skills": ["F-REDUCE", "N-ROUND", "P-PCT", "U-LEN", "U-TIME"],
+ "name": "grpo_mamay_pot_v1",
+ "max_steps": 150,
+ "lr": 1e-05,
+ "rank": 16,
+ "num_generations": 8,
+ "bs": 8,
+ "max_completion": 256,
+ "beta": 0.0,
+ "no_vllm": true,
+ "seed": 0,
+ "n_problems": 497
+}
